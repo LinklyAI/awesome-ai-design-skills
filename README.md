@@ -1,12 +1,12 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Agent skills for Claude Code, Codex, Cursor and other AI agents that help with UI, slides, diagrams, charts, images, video and other visual work.
+> Design skills for Claude Code, Codex, Cursor and other AI agents, from any author, ranked by how many people install them and updated every week.
 
-[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](data/skills.json) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#how-this-list-is-maintained) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
 **English** | [简体中文](docs/README.zh-CN.md) | [日本語](docs/README.ja.md) | [Español](docs/README.es.md) | [Français](docs/README.fr.md) | [Русский](docs/README.ru.md)
 
-A design skill is a `SKILL.md` file (often with scripts and references) that gives an AI agent rules and examples for visual work. This list collects widely installed design skills, grouped by what they help you make.
+Left alone, an agent gives every page the same look: Inter, a purple gradient, a centered hero and three cards in a row. A design skill is a `SKILL.md` file that gives the agent rules, references and a way to check its own work. This list covers 11 kinds of work, from websites and slides to diagrams, video and 3D. Each entry shows its GitHub stars and install count. New skills are collected and the numbers refreshed every week. The rules for what gets in are written down below, and skills we checked but left out are listed with reasons in `data/candidates.json`.
 
 ## How to install a skill
 

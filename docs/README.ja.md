@@ -1,12 +1,12 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Claude Code、Codex、CursorなどのAIエージェント向けに、UI、スライド、図、チャート、画像、動画などの視覚的な制作を補助するスキルを集めたリストです。
+> Claude Code、Codex、CursorなどのAIエージェント向けデザインスキルを、作者を問わずインストール数順にランキングし、毎週更新しています。
 
-[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
+[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#リストの更新方法) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | **日本語** | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
-デザインスキルは、視覚的な制作のためのルールや具体例をAIエージェントに与える `SKILL.md` ファイルです（スクリプトや参考資料を含むこともあります）。このリストでは、広くインストールされているデザインスキルを制作物の種類ごとにまとめています。
+放っておくと、エージェントはどのページも同じ見た目にしてしまいます。Inter、紫のグラデーション、中央揃えのヒーロー、横並びの3枚のカードです。デザインスキルとは、エージェントにルールやリファレンス、自身の成果物をチェックする方法を与える`SKILL.md`ファイルです。このリストは、Webサイトやスライドから図表、動画、3Dまで、11種類の分野をカバーしています。各項目にはGitHubのスター数とインストール数が表示されます。新しいスキルの収集と数値の更新は毎週行われます。掲載のルールは以下に記載しており、確認のうえ掲載を見送ったスキルは理由とともに`data/candidates.json`にリストアップしています。
 
 ## スキルのインストール方法
 
