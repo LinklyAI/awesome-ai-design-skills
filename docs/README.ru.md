@@ -2,6 +2,8 @@
 
 > Скиллы для агентов, с которыми веб-страницы, слайды, диаграммы, изображения и видео от Claude Code, Codex, Cursor и других ИИ-агентов выглядят продуманно, а не шаблонно.
 
+[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
+
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | **Русский**
 
 ИИ-агенты пишут рабочий фронтенд-код, но без подсказок каждый раз делают одно и то же: шрифт Inter, фиолетовый градиент, заголовок по центру и три карточки в ряд. Дизайн-скилл — это файл `SKILL.md` (часто со скриптами и справочными материалами), который даёт агенту вкус, правила и способ проверить собственную работу. В этом списке собраны дизайн-скиллы, которые действительно устанавливают, сгруппированные по тому, что они помогают создавать.

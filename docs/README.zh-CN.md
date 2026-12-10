@@ -2,6 +2,8 @@
 
 > 让 Claude Code、Codex、Cursor 等 AI Agent 做出来的网页、幻灯片、图示、图片和视频更有设计感、不再千篇一律的 Agent Skill 合集。
 
+[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
+
 [English](../README.md) | **简体中文** | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
 AI Agent 写得出能跑的前端代码，但放任不管时，它每次都会做出同一个样子：Inter 字体、紫色渐变、居中的大标题、一排三张卡片。设计类 skill 是一个 `SKILL.md` 文件（常附带脚本和参考资料），给 Agent 审美、规则，以及检查自己作品的方法。这份清单收录大家真正在装的设计类 skill，按它们帮你做的东西分类。

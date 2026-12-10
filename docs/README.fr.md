@@ -2,6 +2,8 @@
 
 > Des skills d'agent qui donnent aux pages web, présentations, diagrammes, images et vidéos créés par Claude Code, Codex, Cursor et d'autres agents IA un vrai design, pas un rendu générique.
 
+[![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
+
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | **Français** | [Русский](README.ru.md)
 
 Les agents IA écrivent du code frontend qui fonctionne, mais livrés à eux-mêmes ils produisent toujours le même rendu : la police Inter, un dégradé violet, un titre centré et trois cartes alignées. Une skill de design est un fichier `SKILL.md` (souvent accompagné de scripts et de références) qui donne à l'agent du goût, des règles et un moyen de vérifier son propre travail. Cette liste rassemble les skills de design réellement installées, classées selon ce qu'elles vous aident à créer.
