@@ -4,9 +4,9 @@ Thanks for helping improve this list.
 
 ## Suggesting a skill
 
-Open an issue or a pull request with a link to the skill folder (the directory that holds `SKILL.md`) and one sentence on what it makes or improves. Include a screenshot or a link to example output if you have one.
+Please suggest new skills by opening an issue, not a pull request. Include a link to the skill folder (the directory that holds `SKILL.md`) and one sentence on what it makes or improves, plus a screenshot or a link to example output if you have one. We go through the issues, review the suggested skills and add the ones that fit.
 
-A weekly job searches skills.sh and ClawHub. Check `data/candidates.json` first to see if a skill was already checked and why it was not listed. A maintainer can still add a skill that the automatic rules missed.
+We search skills.sh and ClawHub every week, so check `data/candidates.json` first to see whether a skill was already checked and why it was not listed. We review every suggestion by hand and can add a skill that our rules missed.
 
 A skill fits this list when:
 
@@ -17,8 +17,10 @@ A skill fits this list when:
 
 Skills that work through a hosted service and need an account are listed, with a note on the entry.
 
-## Editing the list
+## Fixing a listed skill
 
-The lists between `<!-- LIST:START -->` and `<!-- LIST:END -->` are generated from [data/skills.json](data/skills.json), which holds every field for each entry. To add or change a skill, edit `data/skills.json` or open an issue instead of editing the generated part. Text outside those markers can be edited directly.
+Pull requests that fix a description or other details of a listed skill are welcome.
 
-Star and install counts refresh weekly. Stars belong to the repository, and install counts come from each registry without being added across registries. Entries inside a section are ordered by a score from installs, installs in the last week, stars and how recently the skill changed. Write descriptions in English. Translations are generated.
+The tables between `<!-- LIST:START -->` and `<!-- LIST:END -->` are built from [data/skills.json](data/skills.json), which holds every field for each entry. To fix an entry, edit `data/skills.json` instead of the tables. Text outside those markers can be edited directly.
+
+Star and install counts refresh weekly. Stars belong to the repository, and install counts come from each registry without being added across registries. Entries inside a section are ordered by popularity, which the README explains. Write descriptions in English; we translate them into the other languages.
