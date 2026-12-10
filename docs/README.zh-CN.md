@@ -33,120 +33,148 @@ npx skills add <owner>/<repo> --skill <skill-name>
 
 ## 网站与前端界面
 
-- [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) - Anthropic's skill for distinctive, intentional visual design when building or reshaping a UI. ★ 207k，安装 1.2M。
-- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max) - Searchable library of UI styles, color palettes, font pairings and UX rules for web and mobile. ★ 162k，安装 499k。
-- [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill) - Gives coding agents art direction, reference images and a browser check so websites stop looking AI-generated. ★ 128k，安装 881k。
-- [emil-design-eng](https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng) - Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. ★ 64.4k，安装 521k。
-- [impeccable](https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable) - Designs, critiques, audits and polishes frontends, with 20+ commands and checks for AI design tells. ★ 125k，安装 471k。
-- [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn) - Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. ★ 130k，安装 272k。
-- [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering) - Builds production-quality, accessible, responsive user-facing UIs. ★ 124k，安装 95.9k。
-- [web-artifacts-builder](https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder) - Builds multi-component HTML artifacts with React, Tailwind and shadcn/ui. ★ 207k，安装 129k。
-- [higgsfield-websites](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-websites) - Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website …`). ★ 2.2k，安装 203k。
-- [uizze-ui](https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui) - Builds and improves UI with your project's code and assets, using Uizze references. ★ 369，安装 409k。
-- [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling) - Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual… ★ 162k。
-- [huashu-design](https://github.com/alchaincyf/huashu-design) - HTML-based high-fidelity prototypes, slides, animations and visualizations with expert review; always offers three design directions first. ★ 32.1k，安装 46.7k。
-- [design-shotgun](https://github.com/garrytan/gstack/tree/HEAD/design-shotgun) - Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. ★ 143k。
-- [stitch-loop](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop) - Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern. ★ 17.7k，安装 55.5k。
-- [shadcn-ui](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui) - Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices. ★ 17.7k，安装 52.6k。
-- [image-to-ui](https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui) - Recreate an image, screenshot, or mockup as a 1:1 UI implementation. ★ 369，安装 153k。
-- [brand-landingpage](https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage) - Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via… ★ 43.4k，安装 38.1k。
-- [frontend-skill](https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill) - OpenAI's frontend skill, mirrored in Open Design: strong landing pages and app UIs with restrained composition. ★ 112k。
-- [better-ui](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui) - Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states. ★ 13.9k。
-- [image-to-code](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code) - Generates a website design as an image first, then builds it in code. ★ 10k。
-- [landing-page-design](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design) - Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus strict visual rules… ★ 17.5k。
-- [design-first-ui-prompting](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting) - Writes design-first, spec-driven prompts for UI generation. ★ 10k。
-- [frontend-app-builder](https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder) - OpenAI's skill for new frontend apps, dashboards, games and visually driven UI built from scratch. ★ 8.6k。
+- [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) - Anthropic 推出的技能，用于在构建或重塑 UI 时进行有辨识度、有明确意图的视觉设计。 ★ 207k，安装 1.2M。
+- [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill) - 为编程代理提供艺术指导、参考图片和浏览器检查，使网站不再显得像是由AI生成的。 ★ 128k，安装 881k。
+- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max) - 可搜索的库，收录适用于网页和移动端的界面风格、配色方案、字体搭配和用户体验规则。 ★ 162k，安装 503k。
+- [impeccable](https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable) - 设计、评审、审计并打磨前端界面，提供20多个命令和检查，用于识别AI设计痕迹。 ★ 125k，安装 476k。
+- [emil-design-eng](https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng) - Emil Kowalski的设计工程理念，涵盖UI打磨、组件设计、动画决策，以及让软件体验出色的那些不易察觉的细节。 ★ 64.4k，安装 526k。
+- [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn) - 管理 shadcn 组件和项目，涵盖添加、搜索、修复、调试、样式设置以及 UI 组合，包括聊天界面。 ★ 130k，安装 451k。
+- [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering) - 构建生产级、无障碍且响应式的面向用户 UI。 ★ 124k，安装 95.9k。
+- [web-artifacts-builder](https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder) - 使用 React、Tailwind 和 shadcn/ui 构建由多个组件组成的 HTML 产物。 ★ 207k，安装 130k。
+- [huashu-design](https://github.com/alchaincyf/huashu-design) - 基于 HTML 的高保真原型、幻灯片、动画与可视化，附带专家评审；始终先提供三种设计方向。 ★ 32.1k，安装 56.7k。
+- [stitch-loop](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop) - 教导智能体借助 Stitch，以自主接力式循环模式迭代构建网站。需要第三方服务的账号。 ★ 17.7k，安装 62.4k。
+- [shadcn-ui](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui) - 为集成和构建使用 shadcn/ui 组件的应用程序提供专业指导，涵盖组件发现、安装、定制以及最佳实践。 ★ 17.7k，安装 59.8k。
+- [uizze-ui](https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui) - 借助 Uizze 参考资料，利用项目现有的代码和素材构建并改进用户界面。 ★ 379，安装 409k。
+- [better-ui](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui) - 打磨界面表面与图标，使用精确的圆角半径、光学对齐、阴影和图标状态数值。 ★ 13.9k，安装 58.7k。
+- [better-typography](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-typography) - 设定并审查文本的渲染方式，涵盖字号层级、间距、字体特性、换行、截断与标点。 ★ 13.9k，安装 54k。
+- [image-to-ui](https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui) - 将图片、截图或设计稿还原为 1:1 的 UI 实现。 ★ 379，安装 153k。
+- [brand-landingpage](https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage) - 以品牌为先的落地页设计师——通过品牌识别访谈（颜色、字体、形状语言）确定风格，然后生成并迭代一个精致的落地页，通过……。 ★ 43.4k，安装 38.1k。
+- [design-shotgun](https://github.com/garrytan/gstack/tree/HEAD/design-shotgun) - 生成AI设计变体，打开对比看板，收集反馈并持续迭代。 ★ 143k。
+- [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling) - 创建美观且无障碍的用户界面，使用基于 Radix UI + Tailwind 构建的 shadcn/ui 组件、Tailwind CSS 实用优先样式以及基于 canvas 的视觉… ★ 162k。
+- [frontend-skill](https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill) - OpenAI 的前端技能，已镜像到 Open Design 中，可用克制的版面构图打造出色的落地页和应用界面。 ★ 112k，安装 3.5k。
+- [interface-design](https://github.com/dammyjay93/interface-design/tree/HEAD/.claude/skills/interface-design) - 提升仪表盘、管理后台和设置页等产品界面的视觉层级、设计令牌、状态处理与设计系统一致性。 ★ 6.1k，安装 37.3k。
+- [stageshow](https://github.com/benjitaylor/skills/tree/HEAD/stageshow) - 为营销页面和功能卡片构建看起来像真实产品的仿制界面，可作为静态插图或带光标的动态演示，使用 React 和 CSS 实现。 ★ 4.6k，安装 29.9k。
+- [image-to-code](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code) - 先生成网站设计图，再将其用代码实现。 ★ 10k。
+- [landing-page-design](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design) - 用于构建高转化率落地页的完整体系，涵盖需求访谈问题、页面结构、版式选择、转化文案、SEO，以及严格的视觉规则。 ★ 17.5k。
+- [design-first-ui-prompting](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting) - 编写以设计为先、基于规格的 UI 生成提示词。 ★ 10k，安装 3.1k。
+- [frontend-app-builder](https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder) - OpenAI 推出的技能，用于从零开始构建新的前端应用、仪表盘、游戏和以视觉为主的用户界面。 ★ 8.6k，安装 534。
 
 ## 设计评审与打磨
 
-- [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines) - Vercel's skill that reviews UI code against its Web Interface Guidelines, accessibility included. ★ 35.8k，安装 959k。
-- [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) - Designer's eye QA: finds and fixes visual, spacing, hierarchy issues; --build checks UI while you build it. ★ 143k。
-- [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better) - Design engineering principles for making interfaces feel polished. ★ 4.6k，安装 80.2k。
-- [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) - Keeps color, layout, components and motion away from the usual AI-generated look. ★ 11.2k。
+- [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines) - Vercel 推出的技能，依据其 Web 界面指南审查 UI 代码，并包括无障碍检查。 ★ 35.8k，安装 964k。
+- [better-interface](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-interface) - 审查屏幕、流程或界面的无障碍、布局、文案、排版、颜色、视觉打磨和动效，并输出一份按严重程度排序的报告。 ★ 13.9k，安装 46.7k。
+- [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better) - 用于让界面看起来更精致的设计工程原则。 ★ 4.6k，安装 80.2k。
+- [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) - 设计师视角的质检：发现并修复视觉、间距和层级问题；--build 在你构建界面时同步检查。 ★ 143k。
+- [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) - 让配色、布局、组件和动效远离常见的 AI 生成风格。 ★ 11.2k，安装 13.6k。
 
 ## 设计系统与品牌
 
-- [brand-guidelines](https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines) - Applies a brand's colors and typography to any artifact; ships with Anthropic's own brand as the example. ★ 207k，安装 129k。
-- [theme-factory](https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory) - Styles slides, docs, reports and landing pages with ready-made or custom themes. ★ 207k，安装 113k。
-- [higgsfield-brandkit](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit) - Create and extend complete visual brand systems through the Higgsfield CLI and bundled deterministic local tooling: palettes, SVG logo marks, typography, mockups… ★ 2.2k，安装 170k。
-- [tailwind-design-system](https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system) - Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. ★ 43.4k，安装 74.6k。
-- [design-md](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md) - Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files. ★ 17.7k，安装 65.8k。
-- [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system) - Three-layer design tokens, component specs and slide generation, from the UI UX Pro Max project. ★ 162k。
-- [brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/brand) - Brand voice, visual identity and consistency checks, from the UI UX Pro Max project. ★ 162k。
-- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - DESIGN.md files extracted from well-known brands' websites; drop one into a project to borrow its look. ★ 139k。
-- [better-colors](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors) - Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. ★ 13.9k。
-- [design.md](https://github.com/google-labs-code/design.md) - Google's open format for describing a visual identity to coding agents, with a linter and token export. ★ 29.9k。
+- [theme-factory](https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory) - 为幻灯片、文档、报告和落地页套用现成或自定义的主题样式。 ★ 207k，安装 113k。
+- [brand-guidelines](https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines) - 将品牌的配色和字体应用于任何成果物；附带 Anthropic 自身的品牌作为示例。 ★ 207k，安装 129k。
+- [higgsfield-brandkit](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit) - 通过 Higgsfield CLI 和随附的确定性本地工具，创建并扩展完整的视觉品牌体系：调色板、SVG 标志图形、字体排印、样机… ★ 2.2k，安装 172k。
+- [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system) - 三层设计令牌、组件规范与幻灯片生成，来自 UI UX Pro Max 项目。 ★ 162k，安装 69.6k。
+- [design-md](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md) - 分析 Stitch 项目，并将其综合为语义化设计系统，输出到 DESIGN.md 文件中。 ★ 17.7k，安装 72.3k。
+- [tailwind-design-system](https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system) - 使用 Tailwind CSS v4、设计令牌、组件库和响应式模式构建可扩展的设计系统。 ★ 43.4k，安装 78.3k。
+- [better-colors](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors) - 通过生成调色板、命名语义化令牌、在不同格式之间转换以及测量对比度来构建和检查配色系统。 ★ 13.9k，安装 49.9k。
+- [bmad-agent-ux-designer](https://github.com/bmad-code-org/bmad-method/tree/HEAD/skills/method/bmad-agent-ux-designer) - 创建用户体验策略、品牌标识套件、视觉方向、网站设计和界面审计，并输出 DESIGN.md、EXPERIENCE.md 和 BRAND.md 约定文件。 ★ 56.5k，安装 29.4k。
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - 从知名品牌网站中提取的 DESIGN.md 文件；将其放入项目中即可借用该品牌的外观。 ★ 139k。
+- [expo-design-system](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-design-system) - 为 Expo 应用创建或扩展设计令牌和可复用组件，并审计硬编码的颜色、间距和字体是否偏离体系。 ★ 4.4k，安装 27.1k。
+- [design.md](https://github.com/google-labs-code/design.md) - Google 推出的开放格式，用于向编码智能体描述视觉识别系统，并提供代码检查工具和令牌导出功能。 ★ 29.9k。
 
 ## 动画与动效
 
-- [review-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations) - Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. ★ 64.4k，安装 370k。
-- [improve-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations) - Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents… ★ 64.4k，安装 332k。
-- [animate](https://github.com/emilkowalski/skills/tree/HEAD/skills/animate) - Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which… ★ 64.4k，安装 285k。
-- [slack-gif-creator](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) - Creates animated GIFs sized and validated for Slack. ★ 207k，安装 88.1k。
-- [gsap-core](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core) - Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). ★ 19.8k，安装 110k。
-- [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger) - Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. ★ 19.8k，安装 105k。
-- [gsap-timeline](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline) - Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. ★ 19.8k，安装 102k。
-- [transitions](https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev) - Production-ready CSS transitions for web apps. ★ 6.8k。
-- [motion-design](https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design) - Applies motion design principles to create emotionally-driven, technically sound animations and transitions. ★ 4.4k。
+- [review-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations) - 依据 Emil Kowalski 的设计工程理念所确立的较高工艺标准，审查动画与动效代码。 ★ 64.4k，安装 373k。
+- [improve-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations) - 以高级动效顾问的视角审查代码库中的动画与运动代码，然后为其他智能体生成按优先级排列的审计报告和可独立执行的实施方案。 ★ 64.4k，安装 336k。
+- [animate](https://github.com/emilkowalski/skills/tree/HEAD/skills/animate) - 从零开始构建动画，按决定动效是否自然的先后顺序做出决策，包括是否需要动画、动画的目的、选用哪种工具以及其他关键选择。 ★ 64.4k，安装 288k。
+- [slack-gif-creator](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) - 创建符合 Slack 尺寸要求并通过校验的动画 GIF。 ★ 207k，安装 88.5k。
+- [gsap-core](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core) - GSAP官方核心API技能，涵盖gsap.to()、from()、fromTo()、easing、duration、stagger、defaults以及gsap.matchMedia()（响应式与prefers-reduced-motion）。 ★ 19.8k，安装 112k。
+- [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger) - GSAP 官方 ScrollTrigger 技能，涵盖滚动联动动画、固定元素（pinning）、scrub 与触发器。 ★ 19.8k，安装 107k。
+- [gsap-timeline](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline) - GSAP 官方时间线技能，涵盖 gsap.timeline()、position 参数、嵌套与播放控制。 ★ 19.8k，安装 103k。
+- [gsap-plugins](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-plugins) - 帮助编写和审查使用 GSAP 插件的代码，涵盖插件注册、滚动、Flip、Draggable、SVG、文本和缓动插件。 ★ 19.8k，安装 99.1k。
+- [motion-design](https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design) - 应用动效设计原则，创建情感驱动、技术上可靠的动画和过渡效果。 ★ 4.4k，安装 34.9k。
+- [expo-animation](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-animation) - 构建运行在 UI 线程上的 React Native 与 Expo 动画，涵盖手势、底部面板、页面转场和触觉反馈。 ★ 4.4k，安装 25.7k。
+- [transitions](https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev) - 面向生产环境的 Web 应用 CSS 过渡效果。 ★ 6.8k。
 
 ## 幻灯片与文档
 
-- [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) - Creates, reads and edits PowerPoint files, including layouts, templates and speaker notes. ★ 207k，安装 274k。
-- [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) - AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals, creating reusable Brand/Style/Layout/Deck workspaces… ★ 83.7k。
-- [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) - Generates single-file HTML slide decks with WebGL backgrounds and presenter view, in two styles: e-magazine/e-ink (serif, warm) and Swiss International (sans, grid). ★ 31.2k。
-- [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) - HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. ★ 9.4k。
-- [ppt](https://clawhub.ai/zhj7860/ppt) - Turns a talk script into a minimalist, single-file vertical HTML presentation. SkillHub 安装 6.4k。
-- [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) - Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, animations, and interactive features. ★ 49.8k。
-- [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) - Apple Keynote-quality slides, one card per screen, with keyboard left/right navigation. ★ 112k。
-- [frontend-slides](https://github.com/zarazhangrui/frontend-slides) - Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. ★ 34.3k。
+- [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) - 用于创建、读取和编辑 PowerPoint 文件，包括版式、模板和演讲者备注。 ★ 207k，安装 275k。
+- [lark-slides](https://github.com/larksuite/cli/tree/HEAD/skills/lark-slides) - 创建和编辑飞书幻灯片演示文稿，支持页面的增删、读取和局部替换。 ★ 18.4k，安装 457k。
+- [ppt](https://clawhub.ai/zhj7860/ppt) - 将演讲稿转换为极简的单文件竖向 HTML 演示文稿。 ClawHub 下载 10.7k。
+- [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) - 生成可编辑的PPTX演示文稿，重建页面视觉效果，填充原生模板，并增强已有的PPTX文件。 ★ 83.7k，安装 27k。
+- [powerpoint-pptx](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) - 帮助创建、检查和编辑 PowerPoint 演示文稿，提升版式、模板、占位符、备注、图表和视觉质检的可靠性。 ClawHub 下载 58.8k。
+- [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) - 生成单文件 HTML 横向翻页幻灯片，含 WebGL 背景、演讲者视图和讲稿备注，提供杂志风与瑞士风两种风格。 ★ 31.2k，安装 30.2k。
+- [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) - 用于生成可编辑 PPTX 演示文稿和幻灯片、重建页面视觉效果，并创建可复用的 Brand/Style/Layout/Deck 工作区的 AI 驱动演示工作流。 ★ 83.7k。
+- [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) - 使用 Slidev 通过 Markdown、Vue 组件、代码高亮、动画和交互功能，为开发者创建并演示基于网页的幻灯片。 ★ 49.8k，安装 14.8k。
+- [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) - Apple Keynote 品质的幻灯片，每屏一张卡片，并支持用键盘左右键导航。 ★ 112k，安装 3.2k。
+- [html-ppt](https://github.com/lewislulu/html-ppt-skill) - 用 36 种主题、多种版式和动画生成静态 HTML 演示文稿，支持键盘翻页和演讲者模式。 ★ 9.4k，安装 22.3k。
+- [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) - 生成单文件 HTML 幻灯片，带 WebGL 背景和演讲者视图，提供两种风格：电子杂志/电子墨水风格（衬线体、暖色调）和 Swiss International 风格（无衬线体、网格布局）。 ★ 31.2k。
+- [frontend-slides](https://github.com/zarazhangrui/frontend-slides) - 从零开始或通过转换 PowerPoint 文件，创建极具视觉冲击力、动画丰富的 HTML 演示文稿。 ★ 34.3k。
+- [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) - 创建多种风格、版式和动画的专业静态 HTML 演示文稿，全部由模板驱动。 ★ 9.4k。
+- [html-slides](https://github.com/claude-office-skills/skills/tree/HEAD/html-slides) - 生成基于 reveal.js 的 HTML 演示文稿，支持分步动画、演讲者备注、代码高亮和主题设置。 ★ 611，安装 21.3k。
 
 ## 图示与流程图
 
-- [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) - Generates and edits diagrams through the mcp-diagram-generator server. ClawHub 下载 32.6k。
-- [json-canvas](https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas) - Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. ★ 57.8k，安装 82.6k。
-- [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design) - Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant… ★ 81.3k。
-- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) - Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF. ★ 12.2k。
-- [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) - Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files. ★ 11.2k。
+- [archify](https://github.com/tt-a1i/archify/tree/HEAD/archify) - 生成经过校验的架构、时序、ERD、时间线等图表，输出为独立 HTML，并可分析代码仓库的耦合与重构范围。 ★ 107k，安装 203k。
+- [json-canvas](https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas) - 创建和编辑带有节点、边、分组和连接的 JSON Canvas 文件（.canvas）。 ★ 57.8k，安装 82.9k。
+- [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design) - 创建带品牌样式的架构图、架构变更图、IT现状图、流程图、时序图、状态机图、ER/数据模型图、步骤图、时间线、git 图、泳道图和象限图。 ★ 81.3k，安装 43.5k。
+- [anatomy](https://github.com/wheresryan22/anatomy) - 构建精细的交互式等轴测 SVG 图示，用真实机械的工作部件解释技术概念。 ★ 31.1k，安装 45.3k。
+- [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) - 根据自然语言描述生成 Excalidraw 图表，如流程图、思维导图和架构图，并输出为 .excalidraw 文件。 ★ 42k，安装 35.4k。
+- [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) - 生成并编辑图表，通过 mcp-diagram-generator 服务器完成。 ClawHub 下载 32.6k。
+- [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) - 创建和编辑 draw.io/diagrams.net 图表，并输出可编辑的 `.drawio` 文件。 ★ 11.2k，安装 9.5k。
+- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) - 创建精确的 SVG 技术图表，导出 PNG 或离线 HTML，并将受支持的语义化 SVG 制作成 GIF 动画。 ★ 12.2k。
+- [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) - 生成可离线打开的静态 D3 拉取请求导览站点，提供四个可切换的画布视图，帮助评审者快速把握变更。 ★ 774，安装 29.2k。
 
 ## 图片、海报与 Logo
 
-- [canvas-design](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) - Creates posters and visual art as PNG or PDF from a written design philosophy. ★ 207k，安装 150k。
-- [higgsfield-product-photoshoot](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot) - Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2. ★ 2.2k，安装 265k。
-- [higgsfield-youtube-thumbnail](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail) - Create high-click-through YouTube thumbnails and vertical video covers through the Higgsfield CLI. ★ 2.2k，安装 170k。
-- [algorithmic-art](https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art) - Creates algorithmic art with p5.js, seeded randomness and interactive parameters. ★ 207k，安装 105k。
-- [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image) - Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. ★ 28.3k。
-- [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic) - Generate professional infographics with 21 layout types and 22 visual styles. ★ 28.3k。
-- [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator) - Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. ★ 28.3k。
-- [poster-hero](https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero) - Vertical poster or Moments-style share image with strong visual impact. ★ 112k。
-- [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) - Professional logo and brand-mark design, from brief to production files. ★ 9k。
+- [canvas-design](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) - 根据书面设计理念创建海报和视觉艺术作品，输出为 PNG 或 PDF 格式。 ★ 207k，安装 151k。
+- [algorithmic-art](https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art) - 使用 p5.js 创建算法艺术，包含带种子的随机性和可交互的参数。 ★ 207k，安装 105k。
+- [higgsfield-product-photoshoot](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot) - 通过 Higgsfield 产品摄影提示词增强功能，在 GPT Image 2 / gpt_image_2 上生成品牌级产品图片。需要第三方服务的账号。 ★ 2.2k，安装 265k。
+- [higgsfield-youtube-thumbnail](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail) - 通过 Higgsfield CLI 创建高点击率的 YouTube 缩略图和竖版视频封面。需要第三方服务的账号。 ★ 2.2k，安装 170k。
+- [baoyu-image-gen](https://github.com/jimliu/baoyu-skills/tree/HEAD/skills/baoyu-image-gen) - 通过多个 AI 服务商生成图片，支持参考图、宽高比，以及基于已保存提示词文件的批量生成。需要第三方服务的账号。 ★ 28.3k，安装 35.2k。
+- [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic) - 生成专业信息图，提供21种布局类型和22种视觉风格。 ★ 28.3k，安装 34.5k。
+- [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image) - 生成文章封面图，从类型、配色、渲染、文字和情绪五个维度出发，结合11种配色方案和7种渲染风格。 ★ 28.3k，安装 33.4k。
+- [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator) - 分析文章结构，找出需要配图的位置，并通过 Type × Style × Palette 三维方法生成插图。 ★ 28.3k，安装 33.2k。
+- [poster-hero](https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero) - 竖版海报或朋友圈风格的分享图片，具有强烈的视觉冲击力。 ★ 112k，安装 3.3k。
+- [story-cover](https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover) - 为小说构建封面提示词，并生成包含书名、笔名且匹配题材和平台尺寸的封面图。 ★ 9.3k，安装 19.9k。
+- [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) - 专业的标志与品牌标识设计，从需求简报到生产文件。 ★ 9k。
 
 ## 视频
 
-- [hyperframes](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes) - Makes, edits and renders videos written as HTML: launch films, explainers, captions, charts and title cards. ★ 98.2k，安装 1.8M。
-- [slideshow](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow) - Builds a HyperFrames slideshow to present live, with fragment reveals, hotspots and presenter mode. ★ 98.2k，安装 640k。
-- [figma](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma) - Brings Figma assets, brand tokens and storyboard frames into a HyperFrames video. ★ 98.2k，安装 550k。
-- [remotion-best-practices](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices) - Entry point to the Remotion skills for building videos in React. ★ 9.1k，安装 1M。
-- [style-sampling](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling) - Makes a new video in a proven HyperFrames style, such as collage, finance or science explainers. ★ 98.2k，安装 375k。
-- [remotion-render](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render) - Exports a Remotion video, still image or editable timeline. ★ 9.1k，安装 543k。
-- [remotion-create](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create) - Starts a new Remotion video project. ★ 9.1k，安装 540k。
-- [remotion-captions](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions) - Transcribes, displays and animates captions in Remotion videos. ★ 9.1k，安装 539k。
-- [remotion](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion) - Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays. ★ 17.7k，安装 38.9k。
-- [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) - Creates and edits videos with OpenMotion, and builds playable browser games with OpenGame. ★ 19.5k。
-- [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) - Art-direction-driven short animations and explainer films: 36 tested styles, 16 transferable recipes, local rendering. ★ 8.5k。
+- [hyperframes](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes) - 制作、编辑并渲染以 HTML 编写的视频，包括发布影片、解说视频、字幕、图表和片头标题卡。 ★ 98.3k，安装 1.9M。
+- [slideshow](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow) - 构建一个用于现场演示的 HyperFrames 幻灯片，包含分步显示、热点区域和演讲者模式。 ★ 98.3k，安装 646k。
+- [figma](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma) - 将 Figma 素材、品牌设计令牌和分镜画面导入 HyperFrames 视频中。需要第三方服务的账号。 ★ 98.3k，安装 556k。
+- [style-sampling](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling) - 用经过验证的 HyperFrames 风格制作新视频，例如拼贴、金融或科普讲解类视频。需要第三方服务的账号。 ★ 98.3k，安装 388k。
+- [remotion-best-practices](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices) - Remotion 技能的入口，用于在 React 中构建视频。 ★ 9.1k，安装 1M。
+- [remotion-render](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render) - 导出 Remotion 视频、静态图片或可编辑的时间线。需要第三方服务的账号。 ★ 9.1k，安装 554k。
+- [remotion-captions](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions) - 转录、显示并为 Remotion 视频中的字幕添加动画。 ★ 9.1k，安装 550k。
+- [remotion-create](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create) - 启动一个新的 Remotion 视频项目。 ★ 9.1k，安装 550k。
+- [video](https://clawhub.ai/coreyhaines31/skills/video) - 帮助使用 AI 生成模型、AI 数字人以及 Remotion、Hyperframes 等程序化框架制作营销视频。 ClawHub 下载 109k。
+- [remotion](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion) - 使用 Remotion 从 Stitch 项目生成演示视频，带有平滑转场、缩放和文字叠加效果。 ★ 17.7k，安装 47.2k。
+- [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) - 使用 OpenMotion 创建和编辑视频，并使用 OpenGame 构建可在浏览器中运行的游戏。需要第三方服务的账号。 ★ 19.5k。
+- [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) - 提供使用 Remotion 和 React 以编程方式制作视频的规则，涵盖动画、渲染、字幕、图表和媒体处理。 ClawHub 下载 23.9k。
+- [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) - 由美术指导驱动的短动画与解说影片：提供36种经过测试的风格、16套可复用的配方，并支持本地渲染。 ★ 8.5k。
 
 ## Apple 风格与移动端界面
 
-- [apple-design](https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design) - Apple's approach to interface design and fluid, physical motion, translated for the web. ★ 64.4k，安装 366k。
+- [apple-design](https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design) - 将苹果公司的界面设计与流畅、贴近物理规律的动效方法移植到网页中。 ★ 64.4k，安装 370k。
+- [swiftui-expert-skill](https://github.com/avdlee/swiftui-agent-skill/tree/HEAD/skills/swiftui-expert-skill) - 指导编写、审查和重构 iOS 与 macOS 的 SwiftUI 代码，涵盖状态管理、布局、性能、动画和 API 迁移。 ★ 4k，安装 38.2k。
+- [mobile-ios-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/mobile-ios-design) - 指导使用 SwiftUI 构建符合 Apple Human Interface Guidelines 的原生 iOS 界面。 ★ 43.4k，安装 26.1k。
 
 ## 图表与数据可视化
 
-- [frame-data-chart-nyt](https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt) - NYT-newsroom typography, staggered reveal animation, and editorial-grade charts (line, bar, or range band). ★ 112k。
+- [frame-data-chart-nyt](https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt) - NYT新闻编辑室排版、错落显现动画以及编辑级图表（折线图、柱状图或区间带）。 ★ 112k，安装 3k。
 
 ## 3D 与建模
 
-- [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) - Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the text-to-cad viewer. ★ 28.4k。
-- [img2threejs](https://github.com/img2threejs/img2threejs) - Turn reference images into textured GLBs with a generator, Blender cleanup and host-model likeness review. ★ 23k。
-- [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) - Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. ★ 6.6k。
+- [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) - 设计并编辑3D CAD模型，包括参数化零件、装配体、机构和2D切割轮廓，以build123d Python代码编写，并在text-to-cad查看器中实时显示。 ★ 28.4k，安装 16.4k。
+- [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) - 为WebGL或WebGPU上的three.js场景添加关键帧、骨骼与变形目标动画、程序化运动以及动画片段混合功能。 ★ 5.1k，安装 41k。
+- [threejs-fundamentals](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals) - 为 Three.js 场景搭建基础结构，涵盖 WebGL 或 WebGPU 渲染、雾效、相机、色调映射、动画循环、对象层级与变换。 ★ 5.1k，安装 37.6k。
+- [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/godot/godot-3d-essentials) - 为 Godot 4.7 三维场景配置摄像机、灯光、环境、材质和 GridMap，并以无头模式检查画面变暗或网格缺失的问题。 ★ 14.3k，安装 20.9k。
+- [img2threejs](https://github.com/img2threejs/img2threejs) - 将参考图像通过生成器、Blender 清理和宿主模型相似度审查，转换为带纹理的 GLB 模型。 ★ 23k，安装 3.9k。
+- [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) - 为 three.js r187 场景设置标准、物理和无光照材质、光源、阴影、HDR 环境光与色调映射，使表面显示正确。 ★ 14.3k，安装 19.2k。
+- [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) - 为 three.js 编写自定义 GLSL 顶点和片段着色器，涵盖 uniform、varying、实例化以及 WebGPU 上的 TSL 节点材质。 ★ 5.1k，安装 35.1k。
+- [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) - 帮助选择并配置 three.js 材质，涵盖无光照、PBR、卡通、点和线材质，以及 WebGPU 节点材质与 TSL 的对应写法。 ★ 5.1k，安装 34.4k。
+- [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) - Blender 核心建模专家，涵盖编辑模式、修改器、集合、精确建模与场景组织。 ★ 6.6k。
 
 <sub>星数和安装量每周更新，最近一次：2026-12-10。</sub>
 <!-- LIST:END -->
