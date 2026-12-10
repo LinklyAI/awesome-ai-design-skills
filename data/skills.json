@@ -1,0 +1,2573 @@
+{
+  "updated": "2026-12-10",
+  "lists": [
+    "frontend",
+    "review",
+    "design-system",
+    "animation",
+    "slides",
+    "diagrams",
+    "images",
+    "video",
+    "apple",
+    "dataviz",
+    "3d"
+  ],
+  "skills": [
+    {
+      "id": "heygen-com/hyperframes/hyperframes",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes",
+      "description": {
+        "en": "Makes, edits and renders videos written as HTML: launch films, explainers, captions, charts and title cards."
+      },
+      "lists": [
+        "animation",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 98226,
+      "installs": {
+        "skills_sh": 1844345,
+        "skills_sh_week": 86351,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
+      ],
+      "demo": "https://hyperframes.studio",
+      "score": 95.4
+    },
+    {
+      "id": "anthropics/skills/frontend-design",
+      "name": "frontend-design",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill frontend-design",
+      "description": {
+        "en": "Anthropic's skill for distinctive, intentional visual design when building or reshaping a UI."
+      },
+      "lists": [
+        "frontend",
+        "review"
+      ],
+      "primary": "frontend",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 1227103,
+        "skills_sh_week": 31105,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-09-03",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 89.5
+    },
+    {
+      "id": "heygen-com/hyperframes/slideshow",
+      "name": "slideshow",
+      "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add https://github.com/heygen-com/hyperframes --skill slideshow",
+      "description": {
+        "en": "Builds a HyperFrames slideshow to present live, with fragment reveals, hotspots and presenter mode."
+      },
+      "lists": [
+        "slides",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 98226,
+      "installs": {
+        "skills_sh": 640443,
+        "skills_sh_week": 30714,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-02",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
+      ],
+      "demo": "https://hyperframes.studio",
+      "score": 87.2
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
+      "description": {
+        "en": "Searchable library of UI styles, color palettes, font pairings and UX rules for web and mobile."
+      },
+      "lists": [
+        "frontend",
+        "design-system",
+        "apple"
+      ],
+      "primary": "frontend",
+      "stars": 162040,
+      "installs": {
+        "skills_sh": 499409,
+        "skills_sh_week": 14389,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/desktop-1440.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/laptop-1024.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-360.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-390.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/tablet-768.png"
+      ],
+      "demo": "https://www.uupm.cc/",
+      "score": 86.9
+    },
+    {
+      "id": "heygen-com/hyperframes/figma",
+      "name": "figma",
+      "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add https://github.com/heygen-com/hyperframes --skill figma",
+      "description": {
+        "en": "Brings Figma assets, brand tokens and storyboard frames into a HyperFrames video."
+      },
+      "lists": [
+        "video"
+      ],
+      "primary": "video",
+      "stars": 98226,
+      "installs": {
+        "skills_sh": 549776,
+        "skills_sh_week": 29803,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-26",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
+      ],
+      "demo": "https://hyperframes.studio",
+      "score": 86.0
+    },
+    {
+      "id": "Leonxlnx/taste-skill/taste-skill",
+      "name": "taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill taste-skill",
+      "description": {
+        "en": "Gives coding agents art direction, reference images and a browser check so websites stop looking AI-generated."
+      },
+      "lists": [
+        "frontend",
+        "review",
+        "design-system",
+        "images",
+        "apple"
+      ],
+      "primary": "frontend",
+      "stars": 127863,
+      "installs": {
+        "skills_sh": 880550,
+        "skills_sh_week": 28875,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-07",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2/coffee-storefront.webp",
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2/night-dates.webp",
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2/coffee-roast.webp",
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2/coffee-questions.webp"
+      ],
+      "demo": "https://tasteskill.dev",
+      "score": 85.3
+    },
+    {
+      "id": "remotion-dev/skills/remotion-best-practices",
+      "name": "remotion-best-practices",
+      "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices",
+      "repo": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-best-practices",
+      "description": {
+        "en": "Entry point to the Remotion skills for building videos in React."
+      },
+      "lists": [
+        "animation",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 9097,
+      "installs": {
+        "skills_sh": 1036429,
+        "skills_sh_week": 64544,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 84.1
+    },
+    {
+      "id": "vercel-labs/agent-skills/web-design-guidelines",
+      "name": "web-design-guidelines",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "install": "npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines",
+      "description": {
+        "en": "Vercel's skill that reviews UI code against its Web Interface Guidelines, accessibility included."
+      },
+      "lists": [
+        "frontend",
+        "review"
+      ],
+      "primary": "review",
+      "stars": 35766,
+      "installs": {
+        "skills_sh": 959270,
+        "skills_sh_week": 28828,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-09",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 81.2
+    },
+    {
+      "id": "heygen-com/hyperframes/style-sampling",
+      "name": "style-sampling",
+      "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add https://github.com/heygen-com/hyperframes --skill style-sampling",
+      "description": {
+        "en": "Makes a new video in a proven HyperFrames style, such as collage, finance or science explainers."
+      },
+      "lists": [
+        "design-system",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 98226,
+      "installs": {
+        "skills_sh": 374898,
+        "skills_sh_week": 78946,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
+      ],
+      "demo": "https://hyperframes.studio",
+      "score": 80.7
+    },
+    {
+      "id": "emilkowalski/skills/emil-design-eng",
+      "name": "emil-design-eng",
+      "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills add https://github.com/emilkowalski/skills --skill emil-design-eng",
+      "description": {
+        "en": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great."
+      },
+      "lists": [
+        "frontend",
+        "review",
+        "animation"
+      ],
+      "primary": "frontend",
+      "stars": 64373,
+      "installs": {
+        "skills_sh": 520766,
+        "skills_sh_week": 20566,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47"
+      ],
+      "demo": "https://aiforui.dev/skills",
+      "score": 80.0
+    },
+    {
+      "id": "pbakaus/impeccable/impeccable",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "install": "npx skills add https://github.com/pbakaus/impeccable --skill impeccable",
+      "description": {
+        "en": "Designs, critiques, audits and polishes frontends, with 20+ commands and checks for AI design tells."
+      },
+      "lists": [
+        "frontend",
+        "review",
+        "design-system",
+        "animation"
+      ],
+      "primary": "frontend",
+      "stars": 124848,
+      "installs": {
+        "skills_sh": 471276,
+        "skills_sh_week": 19667,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-02",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp",
+        "https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-with.webp",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-without.webp"
+      ],
+      "demo": "https://impeccable.style",
+      "score": 79.3
+    },
+    {
+      "id": "remotion-dev/skills/remotion-render",
+      "name": "remotion-render",
+      "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render",
+      "repo": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-render",
+      "description": {
+        "en": "Exports a Remotion video, still image or editable timeline."
+      },
+      "lists": [
+        "video"
+      ],
+      "primary": "video",
+      "stars": 9097,
+      "installs": {
+        "skills_sh": 542989,
+        "skills_sh_week": 60686,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 78.1
+    },
+    {
+      "id": "remotion-dev/skills/remotion-create",
+      "name": "remotion-create",
+      "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create",
+      "repo": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-create",
+      "description": {
+        "en": "Starts a new Remotion video project."
+      },
+      "lists": [
+        "video"
+      ],
+      "primary": "video",
+      "stars": 9097,
+      "installs": {
+        "skills_sh": 539696,
+        "skills_sh_week": 60484,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 76.6
+    },
+    {
+      "id": "remotion-dev/skills/remotion-captions",
+      "name": "remotion-captions",
+      "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions",
+      "repo": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-captions",
+      "description": {
+        "en": "Transcribes, displays and animates captions in Remotion videos."
+      },
+      "lists": [
+        "video"
+      ],
+      "primary": "video",
+      "stars": 9097,
+      "installs": {
+        "skills_sh": 539130,
+        "skills_sh_week": 60687,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 76.6
+    },
+    {
+      "id": "emilkowalski/skills/review-animations",
+      "name": "review-animations",
+      "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills add https://github.com/emilkowalski/skills --skill review-animations",
+      "description": {
+        "en": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy."
+      },
+      "lists": [
+        "review",
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 64373,
+      "installs": {
+        "skills_sh": 369976,
+        "skills_sh_week": 17595,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47"
+      ],
+      "demo": "https://aiforui.dev/skills",
+      "score": 74.1
+    },
+    {
+      "id": "emilkowalski/skills/apple-design",
+      "name": "apple-design",
+      "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills add https://github.com/emilkowalski/skills --skill apple-design",
+      "description": {
+        "en": "Apple's approach to interface design and fluid, physical motion, translated for the web."
+      },
+      "lists": [
+        "frontend",
+        "apple"
+      ],
+      "primary": "apple",
+      "stars": 64373,
+      "installs": {
+        "skills_sh": 365505,
+        "skills_sh_week": 18543,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-09",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47"
+      ],
+      "demo": "https://aiforui.dev/skills",
+      "score": 73.8
+    },
+    {
+      "id": "emilkowalski/skills/improve-animations",
+      "name": "improve-animations",
+      "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills add https://github.com/emilkowalski/skills --skill improve-animations",
+      "description": {
+        "en": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents…"
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 64373,
+      "installs": {
+        "skills_sh": 332342,
+        "skills_sh_week": 16563,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47"
+      ],
+      "demo": "https://aiforui.dev/skills",
+      "score": 71.8
+    },
+    {
+      "id": "emilkowalski/skills/animate",
+      "name": "animate",
+      "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/animate",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills add https://github.com/emilkowalski/skills --skill animate",
+      "description": {
+        "en": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which…"
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 64373,
+      "installs": {
+        "skills_sh": 285126,
+        "skills_sh_week": 17482,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47"
+      ],
+      "demo": "https://aiforui.dev/skills",
+      "score": 70.9
+    },
+    {
+      "id": "anthropics/skills/pptx",
+      "name": "pptx",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/pptx",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill pptx",
+      "description": {
+        "en": "Creates, reads and edits PowerPoint files, including layouts, templates and speaker notes."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 274218,
+        "skills_sh_week": 5467,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-16",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 68.5
+    },
+    {
+      "id": "shadcn-ui/ui/shadcn",
+      "name": "shadcn",
+      "url": "https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn",
+      "repo": "https://github.com/shadcn-ui/ui",
+      "install": "npx skills add https://github.com/shadcn-ui/ui --skill shadcn",
+      "description": {
+        "en": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces."
+      },
+      "lists": [
+        "frontend",
+        "design-system"
+      ],
+      "primary": "frontend",
+      "stars": 130421,
+      "installs": {
+        "skills_sh": 271677,
+        "skills_sh_week": 0,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/authentication-dark.png",
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/authentication-light.png",
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/cards-dark.png",
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/cards-light.png",
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/dashboard-dark.png",
+        "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/dashboard-light.png"
+      ],
+      "demo": "https://ui.shadcn.com",
+      "score": 57.2
+    },
+    {
+      "id": "hugohe3/ppt-master",
+      "name": "ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master",
+      "repo": "https://github.com/hugohe3/ppt-master",
+      "install": "npx skills add https://github.com/hugohe3/ppt-master",
+      "description": {
+        "en": "AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals, creating reusable Brand/Style/Layout/Deck workspaces…"
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 83722,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/hugohe3/ppt-master/main/docs/assets/screenshots/preview_pixel_breakfast_atlas.webp",
+        "https://raw.githubusercontent.com/hugohe3/ppt-master/main/docs/assets/screenshots/preview_attention_is_all_you_need.webp",
+        "https://raw.githubusercontent.com/hugohe3/ppt-master/main/docs/assets/screenshots/preview_china_telecom_2025.webp",
+        "https://raw.githubusercontent.com/ai-nuts/Storage/main/ResearchStudio/ResearchStudio-Reel/docs/figures/reel_demo.gif",
+        "https://raw.githubusercontent.com/ai-nuts/Storage/main/ResearchStudio/ResearchStudio-Reel/docs/examples/latent_diffusion_landscape/poster.png",
+        "https://raw.githubusercontent.com/hugohe3/ppt-master/main/docs/assets/screenshots/archive/preview_academic_medical.png"
+      ],
+      "demo": "https://hugohe3.github.io/ppt-master-examples/",
+      "score": 53.2
+    },
+    {
+      "id": "anthropics/skills/canvas-design",
+      "name": "canvas-design",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill canvas-design",
+      "description": {
+        "en": "Creates posters and visual art as PNG or PDF from a written design philosophy."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 149716,
+        "skills_sh_week": 5144,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 51.2
+    },
+    {
+      "id": "addyosmani/agent-skills/frontend-ui-engineering",
+      "name": "frontend-ui-engineering",
+      "url": "https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering",
+      "repo": "https://github.com/addyosmani/agent-skills",
+      "install": "npx skills add https://github.com/addyosmani/agent-skills --skill frontend-ui-engineering",
+      "description": {
+        "en": "Builds production-quality, accessible, responsive user-facing UIs."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 123902,
+      "installs": {
+        "skills_sh": 95935,
+        "skills_sh_week": 3973,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-21",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 50.0
+    },
+    {
+      "id": "higgsfield-ai/skills/higgsfield-product-photoshoot",
+      "name": "higgsfield-product-photoshoot",
+      "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot",
+      "repo": "https://github.com/higgsfield-ai/skills",
+      "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-product-photoshoot",
+      "description": {
+        "en": "Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 2174,
+      "installs": {
+        "skills_sh": 264851,
+        "skills_sh_week": 11030,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-27",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 49.4
+    },
+    {
+      "id": "op7418/guizang-ppt-skill",
+      "name": "guizang-ppt-skill",
+      "url": "https://github.com/op7418/guizang-ppt-skill",
+      "repo": "https://github.com/op7418/guizang-ppt-skill",
+      "install": "npx skills add https://github.com/op7418/guizang-ppt-skill",
+      "description": {
+        "en": "Generates single-file HTML slide decks with WebGL backgrounds and presenter view, in two styles: e-magazine/e-ink (serif, warm) and Swiss International (sans, grid)."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 31173,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-30",
+      "license": "AGPL-3.0",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/5dc316a2-401c-4e37-9123-ea081b6ae470",
+        "https://github.com/user-attachments/assets/8960e78c-69bb-4b7e-aa95-6fad64b70314",
+        "https://github.com/user-attachments/assets/95db62b5-65bb-40af-ac0b-1d415682af88",
+        "https://github.com/user-attachments/assets/81138fad-31b9-49ab-8e38-23b2bc48edc4",
+        "https://github.com/user-attachments/assets/df21dbcb-5fe4-4852-a91a-a9cf00aceeb4",
+        "https://github.com/user-attachments/assets/99ce0fd2-72a6-4368-a75a-a8e21657a537"
+      ],
+      "demo": null,
+      "score": 49.4
+    },
+    {
+      "id": "anthropics/skills/web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill web-artifacts-builder",
+      "description": {
+        "en": "Builds multi-component HTML artifacts with React, Tailwind and shadcn/ui."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 129373,
+        "skills_sh_week": 2759,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 48.0
+    },
+    {
+      "id": "anthropics/skills/brand-guidelines",
+      "name": "brand-guidelines",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill brand-guidelines",
+      "description": {
+        "en": "Applies a brand's colors and typography to any artifact; ships with Anthropic's own brand as the example."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 128784,
+        "skills_sh_week": 2575,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 46.8
+    },
+    {
+      "id": "higgsfield-ai/skills/higgsfield-websites",
+      "name": "higgsfield-websites",
+      "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-websites",
+      "repo": "https://github.com/higgsfield-ai/skills",
+      "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-websites",
+      "description": {
+        "en": "Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield website …`)."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 2174,
+      "installs": {
+        "skills_sh": 202984,
+        "skills_sh_week": 10933,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-27",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 46.7
+    },
+    {
+      "id": "higgsfield-ai/skills/higgsfield-youtube-thumbnail",
+      "name": "higgsfield-youtube-thumbnail",
+      "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail",
+      "repo": "https://github.com/higgsfield-ai/skills",
+      "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-youtube-thumbnail",
+      "description": {
+        "en": "Create high-click-through YouTube thumbnails and vertical video covers through the Higgsfield CLI."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 2174,
+      "installs": {
+        "skills_sh": 170378,
+        "skills_sh_week": 11111,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-27",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 46.6
+    },
+    {
+      "id": "anthropics/skills/theme-factory",
+      "name": "theme-factory",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill theme-factory",
+      "description": {
+        "en": "Styles slides, docs, reports and landing pages with ready-made or custom themes."
+      },
+      "lists": [
+        "design-system",
+        "slides"
+      ],
+      "primary": "design-system",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 112808,
+        "skills_sh_week": 2897,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 46.4
+    },
+    {
+      "id": "higgsfield-ai/skills/higgsfield-brandkit",
+      "name": "higgsfield-brandkit",
+      "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit",
+      "repo": "https://github.com/higgsfield-ai/skills",
+      "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-brandkit",
+      "description": {
+        "en": "Create and extend complete visual brand systems through the Higgsfield CLI and bundled deterministic local tooling: palettes, SVG logo marks, typography, mockups…"
+      },
+      "lists": [
+        "design-system",
+        "images"
+      ],
+      "primary": "design-system",
+      "stars": 2174,
+      "installs": {
+        "skills_sh": 169590,
+        "skills_sh_week": 10951,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-27",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 45.2
+    },
+    {
+      "id": "clawhub:diagram-generator",
+      "name": "diagram-generator",
+      "url": "https://clawhub.ai/matthewyin/diagram-generator",
+      "repo": null,
+      "install": "openclaw skills install @matthewyin/diagram-generator",
+      "description": {
+        "en": "Generates and edits diagrams through the mcp-diagram-generator server."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": null,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": 32627,
+        "skillhub": 992
+      },
+      "updated": "2026-07-19",
+      "license": null,
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 45.2
+    },
+    {
+      "id": "anthropics/skills/algorithmic-art",
+      "name": "algorithmic-art",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill algorithmic-art",
+      "description": {
+        "en": "Creates algorithmic art with p5.js, seeded randomness and interactive parameters."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 104855,
+        "skills_sh_week": 2649,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 43.5
+    },
+    {
+      "id": "uizze/uizze/uizze-ui",
+      "name": "uizze-ui",
+      "url": "https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui",
+      "repo": "https://github.com/uizze/uizze",
+      "install": "npx skills add https://github.com/uizze/uizze --skill uizze-ui",
+      "description": {
+        "en": "Builds and improves UI with your project's code and assets, using Uizze references."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 369,
+      "installs": {
+        "skills_sh": 408621,
+        "skills_sh_week": 240,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-12",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/d7ee2275-8e7f-474c-a2e4-b45759b86996"
+      ],
+      "demo": "https://uizze.com",
+      "score": 43.3
+    },
+    {
+      "id": "anthropics/skills/slack-gif-creator",
+      "name": "slack-gif-creator",
+      "url": "https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "npx skills add https://github.com/anthropics/skills --skill slack-gif-creator",
+      "description": {
+        "en": "Creates animated GIFs sized and validated for Slack."
+      },
+      "lists": [
+        "animation",
+        "images"
+      ],
+      "primary": "animation",
+      "stars": 206608,
+      "installs": {
+        "skills_sh": 88103,
+        "skills_sh_week": 2062,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-20",
+      "license": null,
+      "official": true,
+      "images": [],
+      "demo": null,
+      "score": 41.1
+    },
+    {
+      "id": "obsidianmd/obsidian-skills/json-canvas",
+      "name": "json-canvas",
+      "url": "https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas",
+      "repo": "https://github.com/obsidianmd/obsidian-skills",
+      "install": "npx skills add https://github.com/obsidianmd/obsidian-skills --skill json-canvas",
+      "description": {
+        "en": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 57819,
+      "installs": {
+        "skills_sh": 82608,
+        "skills_sh_week": 1602,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-06",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 40.6
+    },
+    {
+      "id": "greensock/gsap-skills/gsap-core",
+      "name": "gsap-core",
+      "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core",
+      "repo": "https://github.com/greensock/gsap-skills",
+      "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-core",
+      "description": {
+        "en": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion)."
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 19766,
+      "installs": {
+        "skills_sh": 110166,
+        "skills_sh_week": 6461,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-03-09",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 39.4
+    },
+    {
+      "id": "greensock/gsap-skills/gsap-scrolltrigger",
+      "name": "gsap-scrolltrigger",
+      "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger",
+      "repo": "https://github.com/greensock/gsap-skills",
+      "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-scrolltrigger",
+      "description": {
+        "en": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers."
+      },
+      "lists": [
+        "frontend",
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 19766,
+      "installs": {
+        "skills_sh": 105230,
+        "skills_sh_week": 6062,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-03-09",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 37.6
+    },
+    {
+      "id": "wshobson/agents/tailwind-design-system",
+      "name": "tailwind-design-system",
+      "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "repo": "https://github.com/wshobson/agents",
+      "install": "npx skills add https://github.com/wshobson/agents --skill tailwind-design-system",
+      "description": {
+        "en": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns."
+      },
+      "lists": [
+        "frontend",
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 43415,
+      "installs": {
+        "skills_sh": 74629,
+        "skills_sh_week": 1064,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-09-28",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 37.4
+    },
+    {
+      "id": "greensock/gsap-skills/gsap-timeline",
+      "name": "gsap-timeline",
+      "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline",
+      "repo": "https://github.com/greensock/gsap-skills",
+      "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-timeline",
+      "description": {
+        "en": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback."
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 19766,
+      "installs": {
+        "skills_sh": 101889,
+        "skills_sh_week": 6132,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-03-09",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 36.7
+    },
+    {
+      "id": "lewislulu/html-ppt-skill",
+      "name": "html-ppt-skill",
+      "url": "https://github.com/lewislulu/html-ppt-skill",
+      "repo": "https://github.com/lewislulu/html-ppt-skill",
+      "install": "npx skills add https://github.com/lewislulu/html-ppt-skill",
+      "description": {
+        "en": "HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 9404,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-09-14",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 35.6
+    },
+    {
+      "id": "JimLiu/baoyu-skills/baoyu-cover-image",
+      "name": "baoyu-cover-image",
+      "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image",
+      "repo": "https://github.com/JimLiu/baoyu-skills",
+      "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-cover-image",
+      "description": {
+        "en": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 28343,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-02",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/update-plugins.png",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/cute.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/fresh.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/warm.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/bold.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/minimal.webp"
+      ],
+      "demo": null,
+      "score": 35.0
+    },
+    {
+      "id": "google-labs-code/stitch-skills/design-md",
+      "name": "design-md",
+      "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill design-md",
+      "description": {
+        "en": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 17682,
+      "installs": {
+        "skills_sh": 65794,
+        "skills_sh_week": 641,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": true,
+      "images": [],
+      "demo": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "score": 34.5
+    },
+    {
+      "id": "skillhub:ppt",
+      "name": "ppt",
+      "url": "https://clawhub.ai/zhj7860/ppt",
+      "repo": null,
+      "install": "openclaw skills install @zhj7860/ppt",
+      "description": {
+        "en": "Turns a talk script into a minimalist, single-file vertical HTML presentation."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": null,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": 6371
+      },
+      "updated": "2026-12-09",
+      "license": null,
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 34.0
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill/design-system",
+      "name": "design-system",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill design-system",
+      "description": {
+        "en": "Three-layer design tokens, component specs and slide generation, from the UI UX Pro Max project."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 162040,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-08",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/desktop-1440.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/laptop-1024.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-360.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-390.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/tablet-768.png"
+      ],
+      "demo": "https://www.uupm.cc/",
+      "score": 33.7
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill/brand",
+      "name": "brand",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/brand",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill brand",
+      "description": {
+        "en": "Brand voice, visual identity and consistency checks, from the UI UX Pro Max project."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 162040,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-27",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/desktop-1440.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/laptop-1024.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-360.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-390.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/tablet-768.png"
+      ],
+      "demo": "https://www.uupm.cc/",
+      "score": 33.7
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-styling",
+      "name": "ui-styling",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling",
+      "description": {
+        "en": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual…"
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 162040,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/desktop-1440.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/laptop-1024.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-360.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/mobile-390.png",
+        "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/stack/examples/juniper-audit/screenshots/tablet-768.png"
+      ],
+      "demo": "https://www.uupm.cc/",
+      "score": 33.7
+    },
+    {
+      "id": "alchaincyf/huashu-design/huashu-design",
+      "name": "huashu-design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "repo": "https://github.com/alchaincyf/huashu-design",
+      "install": "npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design",
+      "description": {
+        "en": "HTML-based high-fidelity prototypes, slides, animations and visualizations with expert review; always offers three design directions first."
+      },
+      "lists": [
+        "frontend",
+        "animation",
+        "slides",
+        "images"
+      ],
+      "primary": "frontend",
+      "stars": 32056,
+      "installs": {
+        "skills_sh": 46726,
+        "skills_sh_week": 621,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-22",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://www.huasheng.ai/skills/huashu-design/",
+      "score": 33.6
+    },
+    {
+      "id": "garrytan/gstack/design-review",
+      "name": "design-review",
+      "url": "https://github.com/garrytan/gstack/tree/HEAD/design-review",
+      "repo": "https://github.com/garrytan/gstack",
+      "install": "npx skills add https://github.com/garrytan/gstack --skill design-review",
+      "description": {
+        "en": "Designer's eye QA: finds and fixes visual, spacing, hierarchy issues; --build checks UI while you build it."
+      },
+      "lists": [
+        "review"
+      ],
+      "primary": "review",
+      "stars": 143288,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-08",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 33.1
+    },
+    {
+      "id": "garrytan/gstack/design-shotgun",
+      "name": "design-shotgun",
+      "url": "https://github.com/garrytan/gstack/tree/HEAD/design-shotgun",
+      "repo": "https://github.com/garrytan/gstack",
+      "install": "npx skills add https://github.com/garrytan/gstack --skill design-shotgun",
+      "description": {
+        "en": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 143288,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-08",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 33.1
+    },
+    {
+      "id": "VoltAgent/awesome-design-md",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "repo": "https://github.com/VoltAgent/awesome-design-md",
+      "install": "npx skills add https://github.com/VoltAgent/awesome-design-md",
+      "description": {
+        "en": "DESIGN.md files extracted from well-known brands' websites; drop one into a project to borrow its look."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 138525,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-06",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://getdesign.md/design-md-pro",
+      "score": 32.7
+    },
+    {
+      "id": "google-labs-code/stitch-skills/stitch-loop",
+      "name": "stitch-loop",
+      "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill stitch-loop",
+      "description": {
+        "en": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 17682,
+      "installs": {
+        "skills_sh": 55463,
+        "skills_sh_week": 495,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": true,
+      "images": [],
+      "demo": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "score": 32.5
+    },
+    {
+      "id": "google-labs-code/stitch-skills/shadcn-ui",
+      "name": "shadcn-ui",
+      "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill shadcn-ui",
+      "description": {
+        "en": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 17682,
+      "installs": {
+        "skills_sh": 52567,
+        "skills_sh_week": 481,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-07",
+      "license": "Apache-2.0",
+      "official": true,
+      "images": [],
+      "demo": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "score": 31.6
+    },
+    {
+      "id": "skillhub:processon-diagram-generator",
+      "name": "processon-diagram-generator",
+      "url": null,
+      "repo": null,
+      "install": null,
+      "description": {
+        "en": "Generates flowcharts, swimlanes, architecture diagrams, org charts and timelines with ProcessOn."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": null,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": 348
+      },
+      "updated": "2026-12-09",
+      "license": null,
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 31.6
+    },
+    {
+      "id": "uizze/uizze/image-to-ui",
+      "name": "image-to-ui",
+      "url": "https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui",
+      "repo": "https://github.com/uizze/uizze",
+      "install": "npx skills add https://github.com/uizze/uizze --skill image-to-ui",
+      "description": {
+        "en": "Recreate an image, screenshot, or mockup as a 1:1 UI implementation."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 369,
+      "installs": {
+        "skills_sh": 153120,
+        "skills_sh_week": 224,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-09",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://github.com/user-attachments/assets/d7ee2275-8e7f-474c-a2e4-b45759b86996"
+      ],
+      "demo": "https://uizze.com",
+      "score": 31.0
+    },
+    {
+      "id": "cathrynlavery/diagram-design/diagram-design",
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design",
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "install": "npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design",
+      "description": {
+        "en": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant…"
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 81257,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/import-drawio.webp",
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/demo.gif",
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/architecture.webp",
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/it-state.webp",
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/flowchart.webp",
+        "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/sequence.webp"
+      ],
+      "demo": "https://diagramdesign.dev",
+      "score": 30.7
+    },
+    {
+      "id": "google-labs-code/stitch-skills/remotion",
+      "name": "remotion",
+      "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill remotion",
+      "description": {
+        "en": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays."
+      },
+      "lists": [
+        "video"
+      ],
+      "primary": "video",
+      "stars": 17682,
+      "installs": {
+        "skills_sh": 38873,
+        "skills_sh_week": 385,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": true,
+      "images": [],
+      "demo": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "score": 29.9
+    },
+    {
+      "id": "slidevjs/slidev/slidev",
+      "name": "slidev",
+      "url": "https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev",
+      "repo": "https://github.com/slidevjs/slidev",
+      "install": "npx skills add https://github.com/slidevjs/slidev --skill slidev",
+      "description": {
+        "en": "Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, animations, and interactive features."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 49792,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-27",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/covers.png",
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/integrated-editor.png",
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/navbar.png",
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/presenter-mode.png",
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/recording.png",
+        "https://raw.githubusercontent.com/slidevjs/slidev/main/assets/screenshots/slides-overview.png"
+      ],
+      "demo": "https://sli.dev",
+      "score": 29.2
+    },
+    {
+      "id": "jakubkrehel/make-interfaces-feel-better/make-interfaces-feel-better",
+      "name": "make-interfaces-feel-better",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better",
+      "repo": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+      "install": "npx skills add https://github.com/jakubkrehel/make-interfaces-feel-better --skill make-interfaces-feel-better",
+      "description": {
+        "en": "Design engineering principles for making interfaces feel polished."
+      },
+      "lists": [
+        "frontend",
+        "review",
+        "animation"
+      ],
+      "primary": "review",
+      "stars": 4580,
+      "installs": {
+        "skills_sh": 80171,
+        "skills_sh_week": 1239,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-07-24",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://jakub.kr/writing/details-that-make-interfaces-feel-better",
+      "score": 27.7
+    },
+    {
+      "id": "earthtojake/text-to-cad/cad",
+      "name": "cad",
+      "url": "https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad",
+      "repo": "https://github.com/earthtojake/text-to-cad",
+      "install": "npx skills add https://github.com/earthtojake/text-to-cad --skill cad",
+      "description": {
+        "en": "Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the text-to-cad viewer."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 28411,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-09",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/earthtojake/text-to-cad/main/apps/docs/public/screenshots/codex-w16-engine.webp"
+      ],
+      "demo": "https://www.texttocad.dev",
+      "score": 26.8
+    },
+    {
+      "id": "wshobson/agents/brand-landingpage",
+      "name": "brand-landingpage",
+      "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage",
+      "repo": "https://github.com/wshobson/agents",
+      "install": "npx skills add https://github.com/wshobson/agents --skill brand-landingpage",
+      "description": {
+        "en": "Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via…"
+      },
+      "lists": [
+        "frontend",
+        "design-system"
+      ],
+      "primary": "frontend",
+      "stars": 43415,
+      "installs": {
+        "skills_sh": 38081,
+        "skills_sh_week": 934,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-05-22",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 26.3
+    },
+    {
+      "id": "nexu-io/open-design/frontend-skill",
+      "name": "frontend-skill",
+      "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill",
+      "repo": "https://github.com/nexu-io/open-design",
+      "install": "npx skills add https://github.com/nexu-io/open-design --skill frontend-skill",
+      "description": {
+        "en": "OpenAI's frontend skill, mirrored in Open Design: strong landing pages and app UIs with restrained composition."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 111795,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-08-18",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-slides-2026.png"
+      ],
+      "demo": "https://open-design.ai",
+      "score": 26.3
+    },
+    {
+      "id": "nexu-io/open-design/ppt-keynote",
+      "name": "ppt-keynote",
+      "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote",
+      "repo": "https://github.com/nexu-io/open-design",
+      "install": "npx skills add https://github.com/nexu-io/open-design --skill ppt-keynote",
+      "description": {
+        "en": "Apple Keynote-quality slides, one card per screen, with keyboard left/right navigation."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 111795,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-07-18",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-slides-2026.png"
+      ],
+      "demo": "https://open-design.ai",
+      "score": 26.3
+    },
+    {
+      "id": "img2threejs/img2threejs/img2threejs",
+      "name": "img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "repo": "https://github.com/img2threejs/img2threejs",
+      "install": "npx skills add https://github.com/img2threejs/img2threejs --skill img2threejs",
+      "description": {
+        "en": "Turn reference images into textured GLBs with a generator, Blender cleanup and host-model likeness review."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 22967,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": "https://img2threejs.io",
+      "score": 26.2
+    },
+    {
+      "id": "nexu-io/openmotion/openmotion",
+      "name": "openmotion",
+      "url": "https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion",
+      "repo": "https://github.com/nexu-io/openmotion",
+      "install": "npx skills add https://github.com/nexu-io/openmotion --skill openmotion",
+      "description": {
+        "en": "Creates and edits videos with OpenMotion, and builds playable browser games with OpenGame."
+      },
+      "lists": [
+        "animation",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 19489,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-10",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": "https://open-design.ai/motion/",
+      "score": 25.7
+    },
+    {
+      "id": "jakubkrehel/skills/better-ui",
+      "name": "better-ui",
+      "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui",
+      "repo": "https://github.com/jakubkrehel/skills",
+      "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-ui",
+      "description": {
+        "en": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
+      },
+      "lists": [
+        "frontend",
+        "review"
+      ],
+      "primary": "frontend",
+      "stars": 13932,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-18",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://jakub.kr/skills",
+      "score": 24.3
+    },
+    {
+      "id": "jakubkrehel/skills/better-colors",
+      "name": "better-colors",
+      "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors",
+      "repo": "https://github.com/jakubkrehel/skills",
+      "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-colors",
+      "description": {
+        "en": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 13932,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-17",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://jakub.kr/skills",
+      "score": 24.3
+    },
+    {
+      "id": "yizhiyanhua-ai/fireworks-tech-graph",
+      "name": "fireworks-tech-graph",
+      "url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+      "repo": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+      "install": "npx skills add https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+      "description": {
+        "en": "Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 12167,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-26",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/showcase-12-styles.gif",
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/sample-style1-flat.gif",
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/sample-style2-dark.gif",
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/sample-style3-blueprint.gif",
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/sample-style4-notion.gif",
+        "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/main/assets/samples/sample-style5-glass.gif"
+      ],
+      "demo": "https://yizhiyanhua-ai.github.io/fireworks-tech-graph/",
+      "score": 23.9
+    },
+    {
+      "id": "Agents365-ai/drawio-skill/drawio-skill",
+      "name": "drawio-skill",
+      "url": "https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill",
+      "repo": "https://github.com/Agents365-ai/drawio-skill",
+      "install": "npx skills add https://github.com/Agents365-ai/drawio-skill --skill drawio-skill",
+      "description": {
+        "en": "Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 11234,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-05",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/assets/hero-demo.gif",
+        "https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/assets/microservices-example.png",
+        "https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/assets/demo-star.png",
+        "https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/assets/demo-layered.png",
+        "https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/assets/demo-ring.png"
+      ],
+      "demo": "https://agents365-ai.github.io/drawio-skill/",
+      "score": 23.8
+    },
+    {
+      "id": "JimLiu/baoyu-skills/baoyu-infographic",
+      "name": "baoyu-infographic",
+      "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic",
+      "repo": "https://github.com/JimLiu/baoyu-skills",
+      "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-infographic",
+      "description": {
+        "en": "Generate professional infographics with 21 layout types and 22 visual styles."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 28343,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-01",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/update-plugins.png",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/cute.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/fresh.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/warm.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/bold.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/minimal.webp"
+      ],
+      "demo": null,
+      "score": 23.8
+    },
+    {
+      "id": "JimLiu/baoyu-skills/baoyu-article-illustrator",
+      "name": "baoyu-article-illustrator",
+      "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator",
+      "repo": "https://github.com/JimLiu/baoyu-skills",
+      "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-article-illustrator",
+      "description": {
+        "en": "Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 28343,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-01",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/update-plugins.png",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/cute.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/fresh.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/warm.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/bold.webp",
+        "https://raw.githubusercontent.com/JimLiu/baoyu-skills/main/screenshots/xhs-images-styles/minimal.webp"
+      ],
+      "demo": null,
+      "score": 23.8
+    },
+    {
+      "id": "miqdadbadjuber/anti-slop/antislop-ui",
+      "name": "antislop-ui",
+      "url": "https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui",
+      "repo": "https://github.com/miqdadbadjuber/anti-slop",
+      "install": "npx skills add https://github.com/miqdadbadjuber/anti-slop --skill antislop-ui",
+      "description": {
+        "en": "Keeps color, layout, components and motion away from the usual AI-generated look."
+      },
+      "lists": [
+        "review"
+      ],
+      "primary": "review",
+      "stars": 11198,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-06",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/miqdadbadjuber/anti-slop/main/assets/compare/copywriting/before.png",
+        "https://raw.githubusercontent.com/miqdadbadjuber/anti-slop/main/assets/compare/copywriting/after.png",
+        "https://raw.githubusercontent.com/miqdadbadjuber/anti-slop/main/assets/compare/human/before.png"
+      ],
+      "demo": "https://antislop.ai.id",
+      "score": 23.7
+    },
+    {
+      "id": "MengTo/Skills/image-to-code",
+      "name": "image-to-code",
+      "url": "https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code",
+      "repo": "https://github.com/MengTo/Skills",
+      "install": "npx skills add https://github.com/MengTo/Skills --skill image-to-code",
+      "description": {
+        "en": "Generates a website design as an image first, then builds it in code."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 9955,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-12-02",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/MengTo/Skills/main/SCREENSHOTS-preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-cloth-material/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-construction-sequence/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-feature-objects/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-harbour-water/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-kasumidera-ultra-realism/demo/preview.jpg"
+      ],
+      "demo": null,
+      "score": 23.6
+    },
+    {
+      "id": "nexu-io/open-design/poster-hero",
+      "name": "poster-hero",
+      "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero",
+      "repo": "https://github.com/nexu-io/open-design",
+      "install": "npx skills add https://github.com/nexu-io/open-design --skill poster-hero",
+      "description": {
+        "en": "Vertical poster or Moments-style share image with strong visual impact."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": 111795,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-05-22",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-slides-2026.png"
+      ],
+      "demo": "https://open-design.ai",
+      "score": 23.3
+    },
+    {
+      "id": "nexu-io/open-design/frame-data-chart-nyt",
+      "name": "frame-data-chart-nyt",
+      "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt",
+      "repo": "https://github.com/nexu-io/open-design",
+      "install": "npx skills add https://github.com/nexu-io/open-design --skill frame-data-chart-nyt",
+      "description": {
+        "en": "NYT-newsroom typography, staggered reveal animation, and editorial-grade charts (line, bar, or range band)."
+      },
+      "lists": [
+        "dataviz"
+      ],
+      "primary": "dataviz",
+      "stars": 111795,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-05-22",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-prototype-2026.webp",
+        "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/studio-slides-2026.png"
+      ],
+      "demo": "https://open-design.ai",
+      "score": 23.3
+    },
+    {
+      "id": "kaankiziltug/logo-design-skill",
+      "name": "logo-design-skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design",
+      "repo": "https://github.com/kaankiziltug/logo-design-skill",
+      "install": "npx skills add https://github.com/kaankiziltug/logo-design-skill",
+      "description": {
+        "en": "Professional logo and brand-mark design, from brief to production files."
+      },
+      "lists": [
+        "design-system",
+        "images"
+      ],
+      "primary": "images",
+      "stars": 9038,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-13",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://designway.md/logo",
+      "score": 22.4
+    },
+    {
+      "id": "alchaincyf/huashu-art-motion",
+      "name": "huashu-art-motion",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "repo": "https://github.com/alchaincyf/huashu-art-motion",
+      "install": "npx skills add https://github.com/alchaincyf/huashu-art-motion",
+      "description": {
+        "en": "Art-direction-driven short animations and explainer films: 36 tested styles, 16 transferable recipes, local rendering."
+      },
+      "lists": [
+        "animation",
+        "video"
+      ],
+      "primary": "video",
+      "stars": 8541,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-15",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/hero.png",
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/mario-claude.gif",
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/mario-combo.gif",
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/mario-pipe.gif",
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/clawd-vangogh.gif",
+        "https://raw.githubusercontent.com/alchaincyf/huashu-art-motion/main/assets/showcase/clawd-trex.gif"
+      ],
+      "demo": "https://www.huasheng.ai/skills/huashu-art-motion/",
+      "score": 22.0
+    },
+    {
+      "id": "elayadesign/ai-design-skills/landing-page-design",
+      "name": "landing-page-design",
+      "url": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design",
+      "repo": "https://github.com/elayadesign/ai-design-skills",
+      "install": "npx skills add https://github.com/elayadesign/ai-design-skills --skill landing-page-design",
+      "description": {
+        "en": "Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus strict visual rules…"
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 17490,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-10-30",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 21.9
+    },
+    {
+      "id": "Jakubantalik/transitions.dev/transitions",
+      "name": "transitions",
+      "url": "https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev",
+      "repo": "https://github.com/Jakubantalik/transitions.dev",
+      "install": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions",
+      "description": {
+        "en": "Production-ready CSS transitions for web apps."
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 6812,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-24",
+      "license": "NOASSERTION",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 19.52.25.png",
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 19.52.55.png",
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 19.53.15.png",
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 19.58.27.png",
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 19.59.07.png",
+        "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/assets/proto-images/Screenshot 2026-05-17 at 20.01.38.png"
+      ],
+      "demo": "https://transitions.dev/",
+      "score": 21.5
+    },
+    {
+      "id": "LottieFiles/motion-design-skill/motion-design",
+      "name": "motion-design",
+      "url": "https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design",
+      "repo": "https://github.com/LottieFiles/motion-design-skill",
+      "install": "npx skills add https://github.com/LottieFiles/motion-design-skill --skill motion-design",
+      "description": {
+        "en": "Applies motion design principles to create emotionally-driven, technically sound animations and transitions."
+      },
+      "lists": [
+        "animation"
+      ],
+      "primary": "animation",
+      "stars": 4394,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-11-17",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 20.6
+    },
+    {
+      "id": "zarazhangrui/frontend-slides",
+      "name": "frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "repo": "https://github.com/zarazhangrui/frontend-slides",
+      "install": "npx skills add https://github.com/zarazhangrui/frontend-slides",
+      "description": {
+        "en": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 34253,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-05-26",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/soft-editorial-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/soft-editorial-6.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/soft-editorial-10.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/editorial-forest-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/editorial-forest-2.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/main/screenshots/editorial-forest-5.png"
+      ],
+      "demo": null,
+      "score": 18.5
+    },
+    {
+      "id": "google-labs-code/design.md",
+      "name": "design.md",
+      "url": "https://github.com/google-labs-code/design.md",
+      "repo": "https://github.com/google-labs-code/design.md",
+      "install": "npx skills add https://github.com/google-labs-code/design.md",
+      "description": {
+        "en": "Google's open format for describing a visual identity to coding agents, with a linter and token export."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 29861,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-04-13",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": "https://stitch.withgoogle.com/docs/design-md/specification",
+      "score": 18.1
+    },
+    {
+      "id": "MengTo/Skills/design-first-ui-prompting",
+      "name": "design-first-ui-prompting",
+      "url": "https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting",
+      "repo": "https://github.com/MengTo/Skills",
+      "install": "npx skills add https://github.com/MengTo/Skills --skill design-first-ui-prompting",
+      "description": {
+        "en": "Writes design-first, spec-driven prompts for UI generation."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 9955,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-07-18",
+      "license": "MIT",
+      "official": false,
+      "images": [
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/design-first-ui-prompting/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/SCREENSHOTS-preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-cloth-material/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-construction-sequence/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-feature-objects/demo/preview.jpg",
+        "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/3d/3d-harbour-water/demo/preview.jpg"
+      ],
+      "demo": null,
+      "score": 17.6
+    },
+    {
+      "id": "arjun988/blender-skills/blender",
+      "name": "blender",
+      "url": "https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler",
+      "repo": "https://github.com/arjun988/blender-skills",
+      "install": "npx skills add https://github.com/arjun988/blender-skills --skill blender",
+      "description": {
+        "en": "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 6588,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-07-05",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": "https://blender-skills.vercel.app",
+      "score": 15.4
+    },
+    {
+      "id": "openai/plugins/frontend-app-builder",
+      "name": "frontend-app-builder",
+      "url": "https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder",
+      "repo": "https://github.com/openai/plugins",
+      "install": "npx skills add https://github.com/openai/plugins --skill frontend-app-builder",
+      "description": {
+        "en": "OpenAI's skill for new frontend apps, dashboards, games and visually driven UI built from scratch."
+      },
+      "lists": [
+        "frontend"
+      ],
+      "primary": "frontend",
+      "stars": 8637,
+      "installs": {
+        "skills_sh": null,
+        "skills_sh_week": null,
+        "clawhub": null,
+        "skillhub": null
+      },
+      "updated": "2026-05-06",
+      "license": null,
+      "official": true,
+      "images": [
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/dropbox/assets/screenshot-1.png",
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/dropbox/assets/screenshot-2.png",
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/dropbox/assets/screenshot-3.png",
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/mixpanel-headless/assets/screenshot-1.png",
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/mixpanel-headless/assets/screenshot-2.png",
+        "https://raw.githubusercontent.com/openai/plugins/main/plugins/mixpanel-headless/assets/screenshot-3.png"
+      ],
+      "demo": null,
+      "score": 13.3
+    }
+  ]
+}
