@@ -1580,33 +1580,6 @@
       "score": 31.6
     },
     {
-      "id": "skillhub:processon-diagram-generator",
-      "name": "processon-diagram-generator",
-      "url": null,
-      "repo": null,
-      "install": null,
-      "description": {
-        "en": "Generates flowcharts, swimlanes, architecture diagrams, org charts and timelines with ProcessOn."
-      },
-      "lists": [
-        "diagrams"
-      ],
-      "primary": "diagrams",
-      "stars": null,
-      "installs": {
-        "skills_sh": null,
-        "skills_sh_week": null,
-        "clawhub": null,
-        "skillhub": 348
-      },
-      "updated": "2026-12-09",
-      "license": null,
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 31.6
-    },
-    {
       "id": "uizze/uizze/image-to-ui",
       "name": "image-to-ui",
       "url": "https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui",
