@@ -132,7 +132,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | Создаёт и демонстрирует веб-презентации для разработчиков в Slidev с использованием Markdown, компонентов Vue, подсветки кода, анимаций и интерактивных функций. | 49.8k | 14.9k | 38 |
 | [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | Создаёт или улучшает академический PPTX на китайском по научной статье или конспектам, с исходными рисунками и заметками докладчика. | 57.1k | 19.2k | 35 |
 | [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | Рабочий процесс создания презентаций с помощью ИИ для генерации редактируемых презентаций PPTX и слайдов, воссоздания визуального оформления страниц и создания пригодных для повторного использования рабочих пространств Brand/Style/Layout/Deck. | 84.4k |  | 30 |
-| [nature-image2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-image2ppt) | Восстанавливает изображения слайдов, скриншоты, отсканированные PDF и PPTX из одних изображений в редактируемый PowerPoint с отдельными объектами. | 57.1k | 10k | 27 |
 | [html-ppt](https://github.com/lewislulu/html-ppt-skill) | Создаёт статические HTML-презентации с 36 темами, макетами и анимациями, с навигацией с клавиатуры и режимом докладчика. | 9.4k | 22.4k | 27 |
 | [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Слайды уровня Apple Keynote, по одной карточке на экран, с навигацией стрелками влево и вправо на клавиатуре. | 112k | 3.2k | 23 |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | Создаёт HTML-презентации в одном файле с фоном на WebGL и режимом докладчика в двух стилях: электронный журнал/электронные чернила (с засечками, тёплые тона) и Swiss International (без засечек, сетка). | 31.3k |  | 21 |
@@ -152,7 +151,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | Создаёт диаграммы Excalidraw, например блок-схемы, интеллект-карты и схемы архитектуры, по описаниям на естественном языке в виде файлов .excalidraw. | 42.1k | 35.4k | 41 |
 | [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | Генерирует и редактирует диаграммы через сервер mcp-diagram-generator. |  | 32.7k (ClawHub) | 35 |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | Создаёт и редактирует диаграммы draw.io/diagrams.net в виде редактируемых файлов `.drawio`. | 11.3k | 9.6k | 23 |
-| [plantuml-ascii](https://github.com/github/awesome-copilot/tree/HEAD/skills/plantuml-ascii) | Создаёт текстовые диаграммы в формате ASCII и Unicode с помощью PlantUML для терминалов, README и документации в системе контроля версий. | 42.1k | 9.8k | 22 |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | Создаёт статичный интерактивный обзор pull request на D3 с четырьмя переключаемыми канвас-представлениями для ориентации ревьюера. | 779 | 29.3k | 20 |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Создаёт точные технические диаграммы в SVG, экспортирует их в PNG или автономный HTML и превращает поддерживаемые семантические SVG в анимацию GIF. | 12.2k |  | 19 |
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | Создаёт диаграммы в формате JSON .excalidraw, которые визуально показывают связи и поток, а не просто подписанные блоки. | 5.4k | 9.4k | 10 |
@@ -192,7 +190,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | Предоставляет правила создания видео программно с помощью Remotion и React, включая анимацию, рендеринг, субтитры, графики и работу с медиа. |  | 24k (ClawHub) | 26 |
 | [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | Создаёт и редактирует видео с помощью OpenMotion, а также разрабатывает играемые браузерные игры с OpenGame. Нужен аккаунт во внешнем сервисе. | 19.8k |  | 22 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Короткие анимации и обучающие ролики, созданные по художественной концепции: 36 проверенных стилей, 16 переносимых рецептов и локальный рендеринг. | 8.7k |  | 16 |
-| [video-generation-cellcog](https://clawhub.ai/cellcog/skills/video-generation-cellcog) | Создаёт видео длиной до 4 минут по одному запросу, включая сценарий, озвучку, музыку, ролики с говорящим персонажем с синхронизацией губ и монтаж. Нужен аккаунт во внешнем сервисе. |  | 10.7k (ClawHub) | 6 |
 
 ## Стиль Apple и мобильные интерфейсы
 
@@ -227,7 +224,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | Помогает выбирать и настраивать материалы three.js: от материалов без освещения и PBR до toon, точек и линий, а также их аналоги node-материалов WebGPU и TSL. | 5.2k | 37.5k | 33 |
 | [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | Настраивает освещение и тени сцен three.js r187: стандартные, физические и материалы без освещения, HDR-освещение окружения и тональную компрессию. | 15.1k | 20.6k | 31 |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Преобразует эталонные изображения в текстурированные GLB с помощью генератора, очистки в Blender и проверки сходства с моделью-хостом. | 23.2k | 4k | 26 |
-| [hairline-adopt](https://github.com/lucasmarkes/hairline/tree/HEAD/skills/hairline-adopt) | Пересобирает SVG-рисунок как изометрическую линейную фигуру на движке Hairline и добавляет жест, реагирующий на указатель. | 4.9k | 8k | 14 |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Ключевой специалист по моделированию в Blender: режим редактирования, модификаторы, коллекции, точное моделирование и организация сцены. | 7.5k |  | 9 |
 
 <sub>Звёзды и установки обновляются каждую неделю. Последнее обновление: 2026-12-14.</sub>

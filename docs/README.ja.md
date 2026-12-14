@@ -132,7 +132,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | 開発者向けに、Slidev を使い、Markdown、Vue コンポーネント、コードハイライト、アニメーション、インタラクティブ機能を備えたWebスライドを作成し、発表する。 | 49.8k | 14.9k | 38 |
 | [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | 科学論文や読書メモから、原典の図と発表者ノート付きの中国語学術PPTXを作成・改善します。 | 57.1k | 19.2k | 35 |
 | [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 編集可能な PPTX のプレゼンテーションやスライドを生成し、ページのビジュアルを再構築し、再利用可能な Brand/Style/Layout/Deck ワークスペースを作成する、AI駆動のプレゼンテーションワークフロー。 | 84.4k |  | 30 |
-| [nature-image2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-image2ppt) | スライド画像、スクリーンショット、スキャンPDF、画像のみのPPTXを、オブジェクト単位で編集可能なPowerPointに再構成します。 | 57.1k | 10k | 27 |
 | [html-ppt](https://github.com/lewislulu/html-ppt-skill) | 36 のテーマ、レイアウト、アニメーションを使った静的な HTML プレゼンテーションを作成し、キーボード操作と発表者モードに対応します。 | 9.4k | 22.4k | 27 |
 | [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Apple Keynote 品質のスライドを、画面ごとに1枚のカードで表示し、キーボードの左右キーで移動できるようにします。 | 112k | 3.2k | 23 |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一ファイルの HTML スライドを生成し、WebGL 背景とプレゼンター表示を備えます。スタイルは2種類あり、電子雑誌／電子インク風（セリフ体、暖色調）と Swiss International 風（サンセリフ体、グリッド）から選べます。 | 31.3k |  | 21 |
@@ -152,7 +151,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | 自然言語の説明から、フローチャート、マインドマップ、アーキテクチャ図などの Excalidraw 図を生成し、.excalidraw ファイルとして出力します。 | 42.1k | 35.4k | 41 |
 | [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | 図の生成と編集を、mcp-diagram-generator サーバー経由で行います。 |  | 32.7k (ClawHub) | 35 |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | draw.io/diagrams.net の図を作成・編集し、編集可能な `.drawio` ファイルとして出力する。 | 11.3k | 9.6k | 23 |
-| [plantuml-ascii](https://github.com/github/awesome-copilot/tree/HEAD/skills/plantuml-ascii) | PlantUML のテキストモードで ASCII と Unicode のテキスト図を生成し、ターミナルや README での利用に適した形にします。 | 42.1k | 9.8k | 22 |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | オフラインで開ける静的な D3 のプルリクエスト解説サイトを生成し、4 つの切り替え可能なキャンバス表示で審査者の理解を助けます。 | 779 | 29.3k | 20 |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 正確な SVG 技術図を作成し、PNG またはオフライン HTML として書き出し、対応する意味的 SVG を GIF にアニメーション化します。 | 12.2k |  | 19 |
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | ラベル付きの箱だけでなく、関係や流れを視覚的に示す .excalidraw JSON ダイアグラムを生成します。 | 5.4k | 9.4k | 10 |
@@ -192,7 +190,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | Remotion と React でプログラムから動画を作成するためのルールを提供し、アニメーション、レンダリング、字幕、グラフ、メディア処理を扱います。 |  | 24k (ClawHub) | 26 |
 | [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | OpenMotion で動画を作成・編集し、OpenGame でブラウザで遊べるゲームを構築します。外部サービスのアカウントが必要です。 | 19.8k |  | 22 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 美術指導に基づく短編アニメーションと解説動画を作成し、テスト済みの36種類のスタイル、16の転用可能なレシピ、ローカルレンダリングを提供します。 | 8.7k |  | 16 |
-| [video-generation-cellcog](https://clawhub.ai/cellcog/skills/video-generation-cellcog) | 1つのプロンプトから最長4分の動画を生成し、脚本、ナレーション、音楽、リップシンクの出演者映像、編集までを行います。外部サービスのアカウントが必要です。 |  | 10.7k (ClawHub) | 6 |
 
 ## Apple スタイルとモバイル UI
 
@@ -227,7 +224,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | three.js のマテリアルの選択と設定を助け、アンリット、PBR、トゥーン、点と線のマテリアルに加え、WebGPU のノードマテリアルと TSL による同等の記述を扱います。 | 5.2k | 37.5k | 33 |
 | [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | three.js r187 のシーンに標準・物理・アンリット材質、ライト、影、HDR環境光、トーンマッピングを設定し、表面を正しく見せます。 | 15.1k | 20.6k | 31 |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 参考画像を、ジェネレーター、Blender によるクリーンアップ、ホストモデルとの類似性レビューを経て、テクスチャ付き GLB に変換する。 | 23.2k | 4k | 26 |
-| [hairline-adopt](https://github.com/lucasmarkes/hairline/tree/HEAD/skills/hairline-adopt) | SVG の図形を Hairline のエンジン上で等角投影の線画として作り直し、ポインターに応答する動きを与える。 | 4.9k | 8k | 14 |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | 編集モード、モディファイア、コレクション、精密モデリング、シーン整理に対応する中核的な Blender モデリングの専門スキル。 | 7.5k |  | 9 |
 
 <sub>スター数とインストール数は毎週更新しています。最終更新：2026-12-14。</sub>

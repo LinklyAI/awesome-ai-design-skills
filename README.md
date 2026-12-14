@@ -132,7 +132,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, animations, and interactive features. | 49.8k | 14.9k | 38 |
 | [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | Creates or improves a Chinese academic PPTX from a scientific paper or reading notes, with source figures and speaker notes. | 57.1k | 19.2k | 35 |
 | [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals, creating reusable Brand/Style/Layout/Deck workspaces… | 84.4k |  | 30 |
-| [nature-image2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-image2ppt) | Reconstructs slide images, screenshots, scanned PDFs, and image-only PPTX files as object-level editable PowerPoint. | 57.1k | 10k | 27 |
 | [html-ppt](https://github.com/lewislulu/html-ppt-skill) | Authors static HTML presentations from 36 themes, layouts, and animations, with keyboard navigation and presenter mode. | 9.4k | 22.4k | 27 |
 | [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Apple Keynote-quality slides, one card per screen, with keyboard left/right navigation. | 112k | 3.2k | 23 |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | Generates single-file HTML slide decks with WebGL backgrounds and presenter view, in two styles: e-magazine/e-ink (serif, warm) and Swiss International (sans, grid). | 31.3k |  | 21 |
@@ -152,7 +151,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | Generates Excalidraw diagrams such as flowcharts, mind maps and architecture diagrams from plain-language descriptions as .excalidraw files. | 42.1k | 35.4k | 41 |
 | [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | Generates and edits diagrams through the mcp-diagram-generator server. |  | 32.7k (ClawHub) | 35 |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files. | 11.3k | 9.6k | 23 |
-| [plantuml-ascii](https://github.com/github/awesome-copilot/tree/HEAD/skills/plantuml-ascii) | Generates ASCII and Unicode text diagrams from PlantUML files for terminals, README files, and version-controlled documentation. | 42.1k | 9.8k | 22 |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | Generates a static, offline D3 walkthrough of a pull request with four toggleable canvas views for reviewer orientation. | 779 | 29.3k | 20 |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF. | 12.2k |  | 19 |
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | Generates .excalidraw JSON diagrams that show relationships and flow visually, rather than just labeled boxes. | 5.4k | 9.4k | 10 |
@@ -192,7 +190,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | Provides rules for building videos programmatically with Remotion and React, covering animation, rendering, captions, charts and media. |  | 24k (ClawHub) | 26 |
 | [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | Creates and edits videos with OpenMotion, and builds playable browser games with OpenGame. Needs an account with a hosted service. | 19.8k |  | 22 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Art-direction-driven short animations and explainer films: 36 tested styles, 16 transferable recipes, local rendering. | 8.7k |  | 16 |
-| [video-generation-cellcog](https://clawhub.ai/cellcog/skills/video-generation-cellcog) | Generates videos up to 4 minutes long from a single prompt, including script, voiceover, music, lipsync spokesperson clips, and editing. Needs an account with a hosted service. |  | 10.7k (ClawHub) | 6 |
 
 ## Apple-Style & Mobile UI
 
@@ -227,7 +224,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | Helps choose and configure three.js materials, from unlit and PBR to toon, point and line, with WebGPU node-material and TSL equivalents. | 5.2k | 37.5k | 33 |
 | [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | Lights and shades three.js r187 scenes with standard, physical and unlit materials, shadows, HDR environment lighting and tone mapping. | 15.1k | 20.6k | 31 |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Turn reference images into textured GLBs with a generator, Blender cleanup and host-model likeness review. | 23.2k | 4k | 26 |
-| [hairline-adopt](https://github.com/lucasmarkes/hairline/tree/HEAD/skills/hairline-adopt) | Rebuilds an SVG drawing as an isometric line figure on Hairline's engine, with a gesture that responds to the pointer. | 4.9k | 8k | 14 |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. | 7.5k |  | 9 |
 
 <sub>Star and install counts are refreshed every week. Last update: 2026-12-14.</sub>

@@ -132,7 +132,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | 使用 Slidev 通过 Markdown、Vue 组件、代码高亮、动画和交互功能，为开发者创建并演示基于网页的幻灯片。 | 49.8k | 14.9k | 38 |
 | [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | 从科研论文或阅读笔记制作或改进中文学术PPTX，附带原文图表与演讲备注。 | 57.1k | 19.2k | 35 |
 | [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 用于生成可编辑 PPTX 演示文稿和幻灯片、重建页面视觉效果，并创建可复用的 Brand/Style/Layout/Deck 工作区的 AI 驱动演示工作流。 | 84.4k |  | 30 |
-| [nature-image2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-image2ppt) | 将幻灯片图片、截图、扫描PDF和纯图片PPTX还原为可逐对象编辑的PowerPoint。 | 57.1k | 10k | 27 |
 | [html-ppt](https://github.com/lewislulu/html-ppt-skill) | 用 36 种主题、多种版式和动画生成静态 HTML 演示文稿，支持键盘翻页和演讲者模式。 | 9.4k | 22.4k | 27 |
 | [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Apple Keynote 品质的幻灯片，每屏一张卡片，并支持用键盘左右键导航。 | 112k | 3.2k | 23 |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 生成单文件 HTML 幻灯片，带 WebGL 背景和演讲者视图，提供两种风格：电子杂志/电子墨水风格（衬线体、暖色调）和 Swiss International 风格（无衬线体、网格布局）。 | 31.3k |  | 21 |
@@ -152,7 +151,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | 根据自然语言描述生成 Excalidraw 图表，如流程图、思维导图和架构图，并输出为 .excalidraw 文件。 | 42.1k | 35.4k | 41 |
 | [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | 生成并编辑图表，通过 mcp-diagram-generator 服务器完成。 |  | 32.7k (ClawHub) | 35 |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | 创建和编辑 draw.io/diagrams.net 图表，并输出可编辑的 `.drawio` 文件。 | 11.3k | 9.6k | 23 |
-| [plantuml-ascii](https://github.com/github/awesome-copilot/tree/HEAD/skills/plantuml-ascii) | 使用 PlantUML 文本模式生成 ASCII 和 Unicode 文本图表，适用于终端、README 等场景。 | 42.1k | 9.8k | 22 |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | 生成可离线打开的静态 D3 拉取请求导览站点，提供四个可切换的画布视图，帮助评审者快速把握变更。 | 779 | 29.3k | 20 |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 创建精确的 SVG 技术图表，导出 PNG 或离线 HTML，并将受支持的语义化 SVG 制作成 GIF 动画。 | 12.2k |  | 19 |
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | 生成 .excalidraw JSON 图表，以视觉方式呈现关系与流程，而不只是带标签的方框。 | 5.4k | 9.4k | 10 |
@@ -192,7 +190,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | 提供使用 Remotion 和 React 以编程方式制作视频的规则，涵盖动画、渲染、字幕、图表和媒体处理。 |  | 24k (ClawHub) | 26 |
 | [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | 使用 OpenMotion 创建和编辑视频，并使用 OpenGame 构建可在浏览器中运行的游戏。需要第三方服务的账号。 | 19.8k |  | 22 |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 由美术指导驱动的短动画与解说影片：提供36种经过测试的风格、16套可复用的配方，并支持本地渲染。 | 8.7k |  | 16 |
-| [video-generation-cellcog](https://clawhub.ai/cellcog/skills/video-generation-cellcog) | 从单条提示生成最长4分钟的视频，包括脚本、配音、配乐、口型同步的讲解人视频以及剪辑。需要第三方服务的账号。 |  | 10.7k (ClawHub) | 6 |
 
 ## Apple 风格与移动端界面
 
@@ -227,7 +224,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | 帮助选择并配置 three.js 材质，涵盖无光照、PBR、卡通、点和线材质，以及 WebGPU 节点材质与 TSL 的对应写法。 | 5.2k | 37.5k | 33 |
 | [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | 为 three.js r187 场景设置标准、物理和无光照材质、光源、阴影、HDR 环境光与色调映射，使表面显示正确。 | 15.1k | 20.6k | 31 |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图像通过生成器、Blender 清理和宿主模型相似度审查，转换为带纹理的 GLB 模型。 | 23.2k | 4k | 26 |
-| [hairline-adopt](https://github.com/lucasmarkes/hairline/tree/HEAD/skills/hairline-adopt) | 将 SVG 图形在 Hairline 引擎上重建为等轴测线条图形，并加入响应指针的交互手势。 | 4.9k | 8k | 14 |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Blender 核心建模专家，涵盖编辑模式、修改器、集合、精确建模与场景组织。 | 7.5k |  | 9 |
 
 <sub>星数和安装量每周更新，最近一次：2026-12-14。</sub>

@@ -4444,49 +4444,6 @@
       "service": false
     },
     {
-      "id": "yuan1z0825/nature-skills/nature-image2ppt",
-      "name": "nature-image2ppt",
-      "url": "https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-image2ppt",
-      "repo": "https://github.com/yuan1z0825/nature-skills",
-      "install": "npx skills add https://github.com/yuan1z0825/nature-skills --skill nature-image2ppt",
-      "description": {
-        "en": "Reconstructs slide images, screenshots, scanned PDFs, and image-only PPTX files as object-level editable PowerPoint.",
-        "zh": "将幻灯片图片、截图、扫描PDF和纯图片PPTX还原为可逐对象编辑的PowerPoint。",
-        "ja": "スライド画像、スクリーンショット、スキャンPDF、画像のみのPPTXを、オブジェクト単位で編集可能なPowerPointに再構成します。",
-        "es": "Reconstruye imágenes de diapositivas, capturas de pantalla, PDF escaneados y PPTX de solo imágenes como PowerPoint con objetos editables.",
-        "fr": "Reconstitue des images de diapositives, des captures d'écran, des PDF numérisés et des PPTX composés d'images en PowerPoint à objets modifiables.",
-        "ru": "Восстанавливает изображения слайдов, скриншоты, отсканированные PDF и PPTX из одних изображений в редактируемый PowerPoint с отдельными объектами."
-      },
-      "lists": [
-        "slides"
-      ],
-      "primary": "slides",
-      "stars": 57100,
-      "installs": {
-        "skills_sh": 9980,
-        "skills_sh_prev": 9842,
-        "skills_sh_prev_at": "2026-12-10"
-      },
-      "updated": "2026-09-14",
-      "license": "Apache-2.0",
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 26.9,
-      "path": "skills/nature-image2ppt/SKILL.md",
-      "judged": {
-        "model": "typesafe/jev-1.13-20260917",
-        "hash": "0b49331f7b97e0751248c84506cada638f29ff44bb3023686f89a9f858748e9e",
-        "prompt": 4,
-        "fit": 0.91,
-        "wrapper": 0.12,
-        "office": 0.05,
-        "list": "slides",
-        "at": "2026-12-10"
-      },
-      "service": false
-    },
-    {
       "id": "nexu-io/open-design/frontend-skill",
       "name": "frontend-skill",
       "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill",
@@ -5042,49 +4999,6 @@
         "wrapper": 0.05,
         "office": 0.03,
         "list": "dataviz",
-        "at": "2026-12-10"
-      },
-      "service": false
-    },
-    {
-      "id": "github/awesome-copilot/plantuml-ascii",
-      "name": "plantuml-ascii",
-      "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/plantuml-ascii",
-      "repo": "https://github.com/github/awesome-copilot",
-      "install": "npx skills add https://github.com/github/awesome-copilot --skill plantuml-ascii",
-      "description": {
-        "en": "Generates ASCII and Unicode text diagrams from PlantUML files for terminals, README files, and version-controlled documentation.",
-        "zh": "使用 PlantUML 文本模式生成 ASCII 和 Unicode 文本图表，适用于终端、README 等场景。",
-        "ja": "PlantUML のテキストモードで ASCII と Unicode のテキスト図を生成し、ターミナルや README での利用に適した形にします。",
-        "es": "Genera diagramas de texto en ASCII y Unicode con PlantUML para terminales, archivos README y documentación versionada.",
-        "fr": "Génère des diagrammes textuels ASCII et Unicode avec PlantUML, adaptés aux terminaux, aux fichiers README et à la documentation versionnée.",
-        "ru": "Создаёт текстовые диаграммы в формате ASCII и Unicode с помощью PlantUML для терминалов, README и документации в системе контроля версий."
-      },
-      "lists": [
-        "diagrams"
-      ],
-      "primary": "diagrams",
-      "stars": 42102,
-      "installs": {
-        "skills_sh": 9811,
-        "skills_sh_prev": 9804,
-        "skills_sh_prev_at": "2026-12-10"
-      },
-      "updated": "2026-01-22",
-      "license": "MIT",
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 22,
-      "path": "skills/plantuml-ascii/SKILL.md",
-      "judged": {
-        "model": "typesafe/jev-1.13-20260917",
-        "hash": "8bfd83efc42a70cdb9d1e3d64ec305bd4d6f09e1753a03bbb7d3805d9bd13e53",
-        "prompt": 4,
-        "fit": 0.94,
-        "wrapper": 0.28,
-        "office": 0.02,
-        "list": "diagrams",
         "at": "2026-12-10"
       },
       "service": false
@@ -5839,49 +5753,6 @@
       "service": false
     },
     {
-      "id": "lucasmarkes/hairline/hairline-adopt",
-      "name": "hairline-adopt",
-      "url": "https://github.com/lucasmarkes/hairline/tree/HEAD/skills/hairline-adopt",
-      "repo": "https://github.com/lucasmarkes/hairline",
-      "install": "npx skills add https://github.com/lucasmarkes/hairline --skill hairline-adopt",
-      "description": {
-        "en": "Rebuilds an SVG drawing as an isometric line figure on Hairline's engine, with a gesture that responds to the pointer.",
-        "zh": "将 SVG 图形在 Hairline 引擎上重建为等轴测线条图形，并加入响应指针的交互手势。",
-        "ja": "SVG の図形を Hairline のエンジン上で等角投影の線画として作り直し、ポインターに応答する動きを与える。",
-        "es": "Reconstruye un dibujo SVG como figura de líneas isométrica sobre el motor de Hairline, con un gesto que responde al puntero.",
-        "fr": "Reconstruit un dessin SVG en figure isométrique à traits sur le moteur de Hairline, avec un geste qui répond au pointeur.",
-        "ru": "Пересобирает SVG-рисунок как изометрическую линейную фигуру на движке Hairline и добавляет жест, реагирующий на указатель."
-      },
-      "lists": [
-        "3d"
-      ],
-      "primary": "3d",
-      "stars": 4891,
-      "installs": {
-        "skills_sh": 7982,
-        "skills_sh_prev": 7082,
-        "skills_sh_prev_at": "2026-12-10"
-      },
-      "updated": "2026-10-13",
-      "license": "MIT",
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 13.5,
-      "path": "skills/hairline-adopt/SKILL.md",
-      "judged": {
-        "model": "typesafe/jev-1.13-20260917",
-        "hash": "0b53d688ce047d5bcca29fe4d2ae3d834ed4b9ff5100c02de72e7e4913404f42",
-        "prompt": 4,
-        "fit": 0.88,
-        "wrapper": 0.58,
-        "office": 0.02,
-        "list": "3d",
-        "at": "2026-12-10"
-      },
-      "service": false
-    },
-    {
       "id": "kaankiziltug/logo-design-skill",
       "name": "logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design",
@@ -6350,46 +6221,6 @@
         "at": "2026-12-10"
       },
       "service": false
-    },
-    {
-      "id": "clawhub:cellcog/video-generation-cellcog",
-      "name": "video-generation-cellcog",
-      "url": "https://clawhub.ai/cellcog/skills/video-generation-cellcog",
-      "repo": null,
-      "install": null,
-      "description": {
-        "en": "Generates videos up to 4 minutes long from a single prompt, including script, voiceover, music, lipsync spokesperson clips, and editing.",
-        "zh": "从单条提示生成最长4分钟的视频，包括脚本、配音、配乐、口型同步的讲解人视频以及剪辑。",
-        "ja": "1つのプロンプトから最長4分の動画を生成し、脚本、ナレーション、音楽、リップシンクの出演者映像、編集までを行います。",
-        "es": "Genera vídeos de hasta 4 minutos a partir de un solo prompt, con guion, locución, música, portavoces con sincronización labial y edición.",
-        "fr": "Génère des vidéos d'une durée maximale de 4 minutes à partir d'un seul prompt, avec scénario, voix off, musique, présentateurs en synchronisation labiale et montage.",
-        "ru": "Создаёт видео длиной до 4 минут по одному запросу, включая сценарий, озвучку, музыку, ролики с говорящим персонажем с синхронизацией губ и монтаж."
-      },
-      "lists": [
-        "video"
-      ],
-      "primary": "video",
-      "stars": null,
-      "installs": {
-        "clawhub": 10687
-      },
-      "updated": null,
-      "license": null,
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 6.4,
-      "judged": {
-        "model": "typesafe/jev-1.13-20260917",
-        "hash": "4f73364e68f97438305910efd65c09ed873e236e7058dc82fef71d700753f079",
-        "prompt": 4,
-        "fit": 0.97,
-        "wrapper": 0.85,
-        "office": 0.02,
-        "list": "video",
-        "at": "2026-12-14"
-      },
-      "service": true
     }
   ]
 }
