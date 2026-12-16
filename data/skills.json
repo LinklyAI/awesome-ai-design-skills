@@ -18,6 +18,7 @@
       "id": "heygen-com/hyperframes/hyperframes",
       "name": "hyperframes",
       "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes",
+      "preview": "https://ai-design-skills.linklyai.page/video/hyperframes",
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes",
       "description": {
@@ -71,6 +72,7 @@
       "id": "heygen-com/hyperframes/slideshow",
       "name": "slideshow",
       "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow",
+      "preview": "https://ai-design-skills.linklyai.page/video/slideshow",
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add https://github.com/heygen-com/hyperframes --skill slideshow",
       "description": {
@@ -124,6 +126,7 @@
       "id": "anthropics/skills/frontend-design",
       "name": "frontend-design",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/frontend-design",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill frontend-design",
       "description": {
@@ -170,6 +173,7 @@
       "id": "heygen-com/hyperframes/style-sampling",
       "name": "style-sampling",
       "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling",
+      "preview": "https://ai-design-skills.linklyai.page/video/style-sampling",
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add https://github.com/heygen-com/hyperframes --skill style-sampling",
       "description": {
@@ -223,6 +227,7 @@
       "id": "heygen-com/hyperframes/figma",
       "name": "figma",
       "url": "https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma",
+      "preview": "https://ai-design-skills.linklyai.page/video/figma",
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add https://github.com/heygen-com/hyperframes --skill figma",
       "description": {
@@ -275,6 +280,7 @@
       "id": "Leonxlnx/taste-skill/taste-skill",
       "name": "taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/taste-skill",
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill taste-skill",
       "description": {
@@ -327,6 +333,7 @@
       "id": "pbakaus/impeccable/impeccable",
       "name": "impeccable",
       "url": "https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/impeccable",
       "repo": "https://github.com/pbakaus/impeccable",
       "install": "npx skills add https://github.com/pbakaus/impeccable --skill impeccable",
       "description": {
@@ -380,6 +387,7 @@
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
       "name": "ui-ux-pro-max",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max",
+      "preview": "https://ai-design-skills.linklyai.page/apple/ui-ux-pro-max",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
       "description": {
@@ -434,6 +442,7 @@
       "id": "emilkowalski/skills/emil-design-eng",
       "name": "emil-design-eng",
       "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/emil-design-eng",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills add https://github.com/emilkowalski/skills --skill emil-design-eng",
       "description": {
@@ -483,6 +492,7 @@
       "id": "emilkowalski/skills/review-animations",
       "name": "review-animations",
       "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations",
+      "preview": "https://ai-design-skills.linklyai.page/animation/review-animations",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills add https://github.com/emilkowalski/skills --skill review-animations",
       "description": {
@@ -531,6 +541,7 @@
       "id": "emilkowalski/skills/apple-design",
       "name": "apple-design",
       "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design",
+      "preview": "https://ai-design-skills.linklyai.page/apple/apple-design",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills add https://github.com/emilkowalski/skills --skill apple-design",
       "description": {
@@ -579,6 +590,7 @@
       "id": "vercel-labs/agent-skills/web-design-guidelines",
       "name": "web-design-guidelines",
       "url": "https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines",
+      "preview": "https://ai-design-skills.linklyai.page/review/web-design-guidelines",
       "repo": "https://github.com/vercel-labs/agent-skills",
       "install": "npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines",
       "description": {
@@ -625,6 +637,7 @@
       "id": "anthropics/skills/pptx",
       "name": "pptx",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/pptx",
+      "preview": "https://ai-design-skills.linklyai.page/slides/pptx",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill pptx",
       "description": {
@@ -670,6 +683,7 @@
       "id": "remotion-dev/skills/remotion-best-practices",
       "name": "remotion-best-practices",
       "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion-best-practices",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-best-practices",
       "description": {
@@ -716,6 +730,7 @@
       "id": "emilkowalski/skills/animate",
       "name": "animate",
       "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/animate",
+      "preview": "https://ai-design-skills.linklyai.page/animation/animate",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills add https://github.com/emilkowalski/skills --skill animate",
       "description": {
@@ -763,6 +778,7 @@
       "id": "emilkowalski/skills/improve-animations",
       "name": "improve-animations",
       "url": "https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations",
+      "preview": "https://ai-design-skills.linklyai.page/animation/improve-animations",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills add https://github.com/emilkowalski/skills --skill improve-animations",
       "description": {
@@ -810,6 +826,7 @@
       "id": "remotion-dev/skills/remotion-render",
       "name": "remotion-render",
       "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion-render",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-render",
       "description": {
@@ -855,6 +872,7 @@
       "id": "remotion-dev/skills/remotion-captions",
       "name": "remotion-captions",
       "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion-captions",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-captions",
       "description": {
@@ -900,6 +918,7 @@
       "id": "remotion-dev/skills/remotion-create",
       "name": "remotion-create",
       "url": "https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion-create",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add https://github.com/remotion-dev/skills --skill remotion-create",
       "description": {
@@ -945,6 +964,7 @@
       "id": "shadcn-ui/ui/shadcn",
       "name": "shadcn",
       "url": "https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/shadcn",
       "repo": "https://github.com/shadcn-ui/ui",
       "install": "npx skills add https://github.com/shadcn-ui/ui --skill shadcn",
       "description": {
@@ -998,6 +1018,7 @@
       "id": "addyosmani/agent-skills/frontend-ui-engineering",
       "name": "frontend-ui-engineering",
       "url": "https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/frontend-ui-engineering",
       "repo": "https://github.com/addyosmani/agent-skills",
       "install": "npx skills add https://github.com/addyosmani/agent-skills --skill frontend-ui-engineering",
       "description": {
@@ -1041,6 +1062,7 @@
       "id": "anthropics/skills/canvas-design",
       "name": "canvas-design",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design",
+      "preview": "https://ai-design-skills.linklyai.page/images/canvas-design",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill canvas-design",
       "description": {
@@ -1086,6 +1108,7 @@
       "id": "tt-a1i/archify/archify",
       "name": "archify",
       "url": "https://github.com/tt-a1i/archify/tree/HEAD/archify",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/archify",
       "repo": "https://github.com/tt-a1i/archify",
       "install": "npx skills add https://github.com/tt-a1i/archify --skill archify",
       "description": {
@@ -1129,6 +1152,7 @@
       "id": "anthropics/skills/web-artifacts-builder",
       "name": "web-artifacts-builder",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/web-artifacts-builder",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill web-artifacts-builder",
       "description": {
@@ -1174,6 +1198,7 @@
       "id": "anthropics/skills/theme-factory",
       "name": "theme-factory",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/theme-factory",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill theme-factory",
       "description": {
@@ -1220,6 +1245,7 @@
       "id": "anthropics/skills/brand-guidelines",
       "name": "brand-guidelines",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/brand-guidelines",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill brand-guidelines",
       "description": {
@@ -1265,6 +1291,7 @@
       "id": "anthropics/skills/algorithmic-art",
       "name": "algorithmic-art",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art",
+      "preview": "https://ai-design-skills.linklyai.page/images/algorithmic-art",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill algorithmic-art",
       "description": {
@@ -1308,6 +1335,7 @@
       "id": "anthropics/skills/slack-gif-creator",
       "name": "slack-gif-creator",
       "url": "https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator",
+      "preview": "https://ai-design-skills.linklyai.page/animation/slack-gif-creator",
       "repo": "https://github.com/anthropics/skills",
       "install": "npx skills add https://github.com/anthropics/skills --skill slack-gif-creator",
       "description": {
@@ -1354,6 +1382,7 @@
       "id": "obsidianmd/obsidian-skills/json-canvas",
       "name": "json-canvas",
       "url": "https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/json-canvas",
       "repo": "https://github.com/obsidianmd/obsidian-skills",
       "install": "npx skills add https://github.com/obsidianmd/obsidian-skills --skill json-canvas",
       "description": {
@@ -1399,6 +1428,7 @@
       "id": "larksuite/cli/lark-slides",
       "name": "lark-slides",
       "url": "https://github.com/larksuite/cli/tree/HEAD/skills/lark-slides",
+      "preview": "https://ai-design-skills.linklyai.page/slides/lark-slides",
       "repo": "https://github.com/larksuite/cli",
       "install": "npx skills add https://github.com/larksuite/cli --skill lark-slides",
       "description": {
@@ -1442,6 +1472,7 @@
       "id": "greensock/gsap-skills/gsap-core",
       "name": "gsap-core",
       "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core",
+      "preview": "https://ai-design-skills.linklyai.page/animation/gsap-core",
       "repo": "https://github.com/greensock/gsap-skills",
       "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-core",
       "description": {
@@ -1487,6 +1518,7 @@
       "id": "higgsfield-ai/skills/higgsfield-product-photoshoot",
       "name": "higgsfield-product-photoshoot",
       "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot",
+      "preview": "https://ai-design-skills.linklyai.page/images/higgsfield-product-photoshoot",
       "repo": "https://github.com/higgsfield-ai/skills",
       "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-product-photoshoot",
       "description": {
@@ -1530,6 +1562,7 @@
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/design-system",
       "name": "design-system",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/design-system",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill design-system",
       "description": {
@@ -1582,6 +1615,7 @@
       "id": "higgsfield-ai/skills/higgsfield-youtube-thumbnail",
       "name": "higgsfield-youtube-thumbnail",
       "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail",
+      "preview": "https://ai-design-skills.linklyai.page/images/higgsfield-youtube-thumbnail",
       "repo": "https://github.com/higgsfield-ai/skills",
       "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-youtube-thumbnail",
       "description": {
@@ -1625,6 +1659,7 @@
       "id": "greensock/gsap-skills/gsap-scrolltrigger",
       "name": "gsap-scrolltrigger",
       "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger",
+      "preview": "https://ai-design-skills.linklyai.page/animation/gsap-scrolltrigger",
       "repo": "https://github.com/greensock/gsap-skills",
       "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-scrolltrigger",
       "description": {
@@ -1671,6 +1706,7 @@
       "id": "greensock/gsap-skills/gsap-timeline",
       "name": "gsap-timeline",
       "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline",
+      "preview": "https://ai-design-skills.linklyai.page/animation/gsap-timeline",
       "repo": "https://github.com/greensock/gsap-skills",
       "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-timeline",
       "description": {
@@ -1716,6 +1752,7 @@
       "id": "alchaincyf/huashu-design/huashu-design",
       "name": "huashu-design",
       "url": "https://github.com/alchaincyf/huashu-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/huashu-design",
       "repo": "https://github.com/alchaincyf/huashu-design",
       "install": "npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design",
       "description": {
@@ -1764,6 +1801,7 @@
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/banner-design",
       "name": "banner-design",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/banner-design",
+      "preview": "https://ai-design-skills.linklyai.page/images/banner-design",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design",
       "description": {
@@ -1807,6 +1845,7 @@
       "id": "skillhub:ppt",
       "name": "ppt",
       "url": "https://clawhub.ai/zhj7860/ppt",
+      "preview": "https://ai-design-skills.linklyai.page/slides/ppt",
       "repo": null,
       "install": "openclaw skills install @zhj7860/ppt",
       "description": {
@@ -1839,6 +1878,7 @@
       "id": "higgsfield-ai/skills/higgsfield-brandkit",
       "name": "higgsfield-brandkit",
       "url": "https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/higgsfield-brandkit",
       "repo": "https://github.com/higgsfield-ai/skills",
       "install": "npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-brandkit",
       "description": {
@@ -1885,6 +1925,7 @@
       "id": "google-labs-code/stitch-skills/design-md",
       "name": "design-md",
       "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/design-md",
       "repo": "https://github.com/google-labs-code/stitch-skills",
       "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill design-md",
       "description": {
@@ -1930,6 +1971,7 @@
       "id": "cathrynlavery/diagram-design/diagram-design",
       "name": "diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/diagram-design",
       "repo": "https://github.com/cathrynlavery/diagram-design",
       "install": "npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design",
       "description": {
@@ -1982,6 +2024,7 @@
       "id": "google-labs-code/stitch-skills/stitch-loop",
       "name": "stitch-loop",
       "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/stitch-loop",
       "repo": "https://github.com/google-labs-code/stitch-skills",
       "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill stitch-loop",
       "description": {
@@ -2027,6 +2070,7 @@
       "id": "google-labs-code/stitch-skills/shadcn-ui",
       "name": "shadcn-ui",
       "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/shadcn-ui",
       "repo": "https://github.com/google-labs-code/stitch-skills",
       "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill shadcn-ui",
       "description": {
@@ -2072,6 +2116,7 @@
       "id": "wshobson/agents/tailwind-design-system",
       "name": "tailwind-design-system",
       "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/tailwind-design-system",
       "repo": "https://github.com/wshobson/agents",
       "install": "npx skills add https://github.com/wshobson/agents --skill tailwind-design-system",
       "description": {
@@ -2118,6 +2163,7 @@
       "id": "google-labs-code/stitch-skills/remotion",
       "name": "remotion",
       "url": "https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion",
       "repo": "https://github.com/google-labs-code/stitch-skills",
       "install": "npx skills add https://github.com/google-labs-code/stitch-skills --skill remotion",
       "description": {
@@ -2163,6 +2209,7 @@
       "id": "jakubkrehel/skills/better-ui",
       "name": "better-ui",
       "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/better-ui",
       "repo": "https://github.com/jakubkrehel/skills",
       "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-ui",
       "description": {
@@ -2209,6 +2256,7 @@
       "id": "hugohe3/ppt-master/ppt-master",
       "name": "ppt-master",
       "url": "https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master",
+      "preview": "https://ai-design-skills.linklyai.page/slides/ppt-master",
       "repo": "https://github.com/hugohe3/ppt-master",
       "install": "npx skills add https://github.com/hugohe3/ppt-master --skill ppt-master",
       "description": {
@@ -2252,6 +2300,7 @@
       "id": "bmad-code-org/bmad-method/bmad-agent-ux-designer",
       "name": "bmad-agent-ux-designer",
       "url": "https://github.com/bmad-code-org/bmad-method/tree/HEAD/skills/method/bmad-agent-ux-designer",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/bmad-agent-ux-designer",
       "repo": "https://github.com/bmad-code-org/bmad-method",
       "install": "npx skills add https://github.com/bmad-code-org/bmad-method --skill bmad-agent-ux-designer",
       "description": {
@@ -2295,6 +2344,7 @@
       "id": "jakubkrehel/skills/better-typography",
       "name": "better-typography",
       "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-typography",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/better-typography",
       "repo": "https://github.com/jakubkrehel/skills",
       "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-typography",
       "description": {
@@ -2338,6 +2388,7 @@
       "id": "jakubkrehel/skills/better-colors",
       "name": "better-colors",
       "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/better-colors",
       "repo": "https://github.com/jakubkrehel/skills",
       "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-colors",
       "description": {
@@ -2383,6 +2434,7 @@
       "id": "uizze/uizze/uizze-ui",
       "name": "uizze-ui",
       "url": "https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/uizze-ui",
       "repo": "https://github.com/uizze/uizze",
       "install": "npx skills add https://github.com/uizze/uizze --skill uizze-ui",
       "description": {
@@ -2430,6 +2482,7 @@
       "id": "wheresryan22/anatomy/anatomy",
       "name": "anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/anatomy",
       "repo": "https://github.com/wheresryan22/anatomy",
       "install": "npx skills add https://github.com/wheresryan22/anatomy --skill anatomy",
       "description": {
@@ -2473,6 +2526,7 @@
       "id": "jakubkrehel/skills/better-interface",
       "name": "better-interface",
       "url": "https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-interface",
+      "preview": "https://ai-design-skills.linklyai.page/review/better-interface",
       "repo": "https://github.com/jakubkrehel/skills",
       "install": "npx skills add https://github.com/jakubkrehel/skills --skill better-interface",
       "description": {
@@ -2516,6 +2570,7 @@
       "id": "clawhub:coreyhaines31/video",
       "name": "video",
       "url": "https://clawhub.ai/coreyhaines31/skills/video",
+      "preview": "https://ai-design-skills.linklyai.page/video/video",
       "repo": null,
       "install": null,
       "description": {
@@ -2556,6 +2611,7 @@
       "id": "greensock/gsap-skills/gsap-plugins",
       "name": "gsap-plugins",
       "url": "https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-plugins",
+      "preview": "https://ai-design-skills.linklyai.page/animation/gsap-plugins",
       "repo": "https://github.com/greensock/gsap-skills",
       "install": "npx skills add https://github.com/greensock/gsap-skills --skill gsap-plugins",
       "description": {
@@ -2599,6 +2655,7 @@
       "id": "wshobson/agents/brand-landingpage",
       "name": "brand-landingpage",
       "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/brand-landingpage",
       "repo": "https://github.com/wshobson/agents",
       "install": "npx skills add https://github.com/wshobson/agents --skill brand-landingpage",
       "description": {
@@ -2643,6 +2700,7 @@
       "id": "uizze/uizze/image-to-ui",
       "name": "image-to-ui",
       "url": "https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/image-to-ui",
       "repo": "https://github.com/uizze/uizze",
       "install": "npx skills add https://github.com/uizze/uizze --skill image-to-ui",
       "description": {
@@ -2688,6 +2746,7 @@
       "id": "jakubkrehel/make-interfaces-feel-better/make-interfaces-feel-better",
       "name": "make-interfaces-feel-better",
       "url": "https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better",
+      "preview": "https://ai-design-skills.linklyai.page/review/make-interfaces-feel-better",
       "repo": "https://github.com/jakubkrehel/make-interfaces-feel-better",
       "install": "npx skills add https://github.com/jakubkrehel/make-interfaces-feel-better --skill make-interfaces-feel-better",
       "description": {
@@ -2733,6 +2792,7 @@
       "id": "github/awesome-copilot/excalidraw-diagram-generator",
       "name": "excalidraw-diagram-generator",
       "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/excalidraw-diagram-generator",
       "repo": "https://github.com/github/awesome-copilot",
       "install": "npx skills add https://github.com/github/awesome-copilot --skill excalidraw-diagram-generator",
       "description": {
@@ -2776,6 +2836,7 @@
       "id": "jimliu/baoyu-skills/baoyu-image-gen",
       "name": "baoyu-image-gen",
       "url": "https://github.com/jimliu/baoyu-skills/tree/HEAD/skills/baoyu-image-gen",
+      "preview": "https://ai-design-skills.linklyai.page/images/baoyu-image-gen",
       "repo": "https://github.com/jimliu/baoyu-skills",
       "install": "npx skills add https://github.com/jimliu/baoyu-skills --skill baoyu-image-gen",
       "description": {
@@ -2819,6 +2880,7 @@
       "id": "JimLiu/baoyu-skills/baoyu-infographic",
       "name": "baoyu-infographic",
       "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic",
+      "preview": "https://ai-design-skills.linklyai.page/images/baoyu-infographic",
       "repo": "https://github.com/JimLiu/baoyu-skills",
       "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-infographic",
       "description": {
@@ -2871,6 +2933,7 @@
       "id": "JimLiu/baoyu-skills/baoyu-cover-image",
       "name": "baoyu-cover-image",
       "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image",
+      "preview": "https://ai-design-skills.linklyai.page/images/baoyu-cover-image",
       "repo": "https://github.com/JimLiu/baoyu-skills",
       "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-cover-image",
       "description": {
@@ -2923,6 +2986,7 @@
       "id": "JimLiu/baoyu-skills/baoyu-article-illustrator",
       "name": "baoyu-article-illustrator",
       "url": "https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator",
+      "preview": "https://ai-design-skills.linklyai.page/images/baoyu-article-illustrator",
       "repo": "https://github.com/JimLiu/baoyu-skills",
       "install": "npx skills add https://github.com/JimLiu/baoyu-skills --skill baoyu-article-illustrator",
       "description": {
@@ -2975,6 +3039,7 @@
       "id": "op7418/guizang-ppt-skill/guizang-ppt-skill",
       "name": "guizang-ppt-skill",
       "url": "https://github.com/op7418/guizang-ppt-skill",
+      "preview": "https://ai-design-skills.linklyai.page/slides/guizang-ppt-skill",
       "repo": "https://github.com/op7418/guizang-ppt-skill",
       "install": "npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill",
       "description": {
@@ -3018,6 +3083,7 @@
       "id": "clawhub:ivangdavila/powerpoint-pptx",
       "name": "powerpoint-pptx",
       "url": "https://clawhub.ai/ivangdavila/skills/powerpoint-pptx",
+      "preview": "https://ai-design-skills.linklyai.page/slides/powerpoint-pptx",
       "repo": null,
       "install": null,
       "description": {
@@ -3058,6 +3124,7 @@
       "id": "slidevjs/slidev/slidev",
       "name": "slidev",
       "url": "https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev",
+      "preview": "https://ai-design-skills.linklyai.page/slides/slidev",
       "repo": "https://github.com/slidevjs/slidev",
       "install": "npx skills add https://github.com/slidevjs/slidev --skill slidev",
       "description": {
@@ -3110,6 +3177,7 @@
       "id": "gamedev-skills/awesome-gamedev-agent-skills/godot-3d-essentials",
       "name": "godot-3d-essentials",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/godot/godot-3d-essentials",
+      "preview": "https://ai-design-skills.linklyai.page/3d/godot-3d-essentials",
       "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill godot-3d-essentials",
       "description": {
@@ -3153,6 +3221,7 @@
       "id": "earthtojake/text-to-cad/cad",
       "name": "cad",
       "url": "https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad",
+      "preview": "https://ai-design-skills.linklyai.page/3d/cad",
       "repo": "https://github.com/earthtojake/text-to-cad",
       "install": "npx skills add https://github.com/earthtojake/text-to-cad --skill cad",
       "description": {
@@ -3200,6 +3269,7 @@
       "id": "gamedev-skills/awesome-gamedev-agent-skills/threejs-gltf-loading",
       "name": "threejs-gltf-loading",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-gltf-loading",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-gltf-loading",
       "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill threejs-gltf-loading",
       "description": {
@@ -3243,6 +3313,7 @@
       "id": "gamedev-skills/awesome-gamedev-agent-skills/threejs-scene-setup",
       "name": "threejs-scene-setup",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-scene-setup",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-scene-setup",
       "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill threejs-scene-setup",
       "description": {
@@ -3286,6 +3357,7 @@
       "id": "LottieFiles/motion-design-skill/motion-design",
       "name": "motion-design",
       "url": "https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design",
+      "preview": "https://ai-design-skills.linklyai.page/animation/motion-design",
       "repo": "https://github.com/LottieFiles/motion-design-skill",
       "install": "npx skills add https://github.com/LottieFiles/motion-design-skill --skill motion-design",
       "description": {
@@ -3331,6 +3403,7 @@
       "id": "cloudai-x/threejs-skills/threejs-animation",
       "name": "threejs-animation",
       "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-animation",
       "repo": "https://github.com/cloudai-x/threejs-skills",
       "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-animation",
       "description": {
@@ -3374,6 +3447,7 @@
       "id": "clawhub:diagram-generator",
       "name": "diagram-generator",
       "url": "https://clawhub.ai/matthewyin/diagram-generator",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/diagram-generator",
       "repo": null,
       "install": "openclaw skills install @matthewyin/diagram-generator",
       "description": {
@@ -3406,6 +3480,7 @@
       "id": "yuan1z0825/nature-skills/nature-paper2ppt",
       "name": "nature-paper2ppt",
       "url": "https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt",
+      "preview": "https://ai-design-skills.linklyai.page/slides/nature-paper2ppt",
       "repo": "https://github.com/yuan1z0825/nature-skills",
       "install": "npx skills add https://github.com/yuan1z0825/nature-skills --skill nature-paper2ppt",
       "description": {
@@ -3449,6 +3524,7 @@
       "id": "cloudai-x/threejs-skills/threejs-fundamentals",
       "name": "threejs-fundamentals",
       "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-fundamentals",
       "repo": "https://github.com/cloudai-x/threejs-skills",
       "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-fundamentals",
       "description": {
@@ -3492,6 +3568,7 @@
       "id": "wshobson/agents/mobile-ios-design",
       "name": "mobile-ios-design",
       "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/mobile-ios-design",
+      "preview": "https://ai-design-skills.linklyai.page/apple/mobile-ios-design",
       "repo": "https://github.com/wshobson/agents",
       "install": "npx skills add https://github.com/wshobson/agents --skill mobile-ios-design",
       "description": {
@@ -3535,6 +3612,7 @@
       "id": "cloudai-x/threejs-skills/threejs-shaders",
       "name": "threejs-shaders",
       "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-shaders",
       "repo": "https://github.com/cloudai-x/threejs-skills",
       "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-shaders",
       "description": {
@@ -3578,6 +3656,7 @@
       "id": "cloudai-x/threejs-skills/threejs-materials",
       "name": "threejs-materials",
       "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-materials",
       "repo": "https://github.com/cloudai-x/threejs-skills",
       "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-materials",
       "description": {
@@ -3621,6 +3700,7 @@
       "id": "garrytan/gstack/design-review",
       "name": "design-review",
       "url": "https://github.com/garrytan/gstack/tree/HEAD/design-review",
+      "preview": "https://ai-design-skills.linklyai.page/review/design-review",
       "repo": "https://github.com/garrytan/gstack",
       "install": "npx skills add https://github.com/garrytan/gstack --skill design-review",
       "description": {
@@ -3664,6 +3744,7 @@
       "id": "garrytan/gstack/design-shotgun",
       "name": "design-shotgun",
       "url": "https://github.com/garrytan/gstack/tree/HEAD/design-shotgun",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/design-shotgun",
       "repo": "https://github.com/garrytan/gstack",
       "install": "npx skills add https://github.com/garrytan/gstack --skill design-shotgun",
       "description": {
@@ -3707,6 +3788,7 @@
       "id": "avdlee/swiftui-agent-skill/swiftui-expert-skill",
       "name": "swiftui-expert-skill",
       "url": "https://github.com/avdlee/swiftui-agent-skill/tree/HEAD/skills/swiftui-expert-skill",
+      "preview": "https://ai-design-skills.linklyai.page/apple/swiftui-expert-skill",
       "repo": "https://github.com/avdlee/swiftui-agent-skill",
       "install": "npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill",
       "description": {
@@ -3750,6 +3832,7 @@
       "id": "VoltAgent/awesome-design-md",
       "name": "awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/awesome-design-md",
       "repo": "https://github.com/VoltAgent/awesome-design-md",
       "install": "npx skills add https://github.com/VoltAgent/awesome-design-md",
       "description": {
@@ -3782,6 +3865,7 @@
       "id": "heydamir/unslop/unslop",
       "name": "unslop",
       "url": "https://github.com/heydamir/unslop/tree/HEAD/skills/unslop",
+      "preview": "https://ai-design-skills.linklyai.page/review/unslop",
       "repo": "https://github.com/heydamir/unslop",
       "install": "npx skills add https://github.com/heydamir/unslop --skill unslop",
       "description": {
@@ -3825,6 +3909,7 @@
       "id": "zenstory-ai/oh-story-claudecode/story-cover",
       "name": "story-cover",
       "url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover",
+      "preview": "https://ai-design-skills.linklyai.page/images/story-cover",
       "repo": "https://github.com/zenstory-ai/oh-story-claudecode",
       "install": "npx skills add https://github.com/zenstory-ai/oh-story-claudecode --skill story-cover",
       "description": {
@@ -3868,6 +3953,7 @@
       "id": "expo/skills/expo-design-system",
       "name": "expo-design-system",
       "url": "https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-design-system",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/expo-design-system",
       "repo": "https://github.com/expo/skills",
       "install": "npx skills add https://github.com/expo/skills --skill expo-design-system",
       "description": {
@@ -3911,6 +3997,7 @@
       "id": "gamedev-skills/awesome-gamedev-agent-skills/threejs-materials-lighting",
       "name": "threejs-materials-lighting",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-materials-lighting",
       "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill threejs-materials-lighting",
       "description": {
@@ -3954,6 +4041,7 @@
       "id": "dammyjay93/interface-design/interface-design",
       "name": "interface-design",
       "url": "https://github.com/dammyjay93/interface-design/tree/HEAD/.claude/skills/interface-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/interface-design",
       "repo": "https://github.com/dammyjay93/interface-design",
       "install": "npx skills add https://github.com/dammyjay93/interface-design --skill interface-design",
       "description": {
@@ -3997,6 +4085,7 @@
       "id": "miqdadbadjuber/anti-slop/antislop",
       "name": "antislop",
       "url": "https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/antislop",
       "repo": "https://github.com/miqdadbadjuber/anti-slop",
       "install": "npx skills add https://github.com/miqdadbadjuber/anti-slop --skill antislop",
       "description": {
@@ -4040,6 +4129,7 @@
       "id": "wshobson/agents/interaction-design",
       "name": "interaction-design",
       "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/interaction-design",
+      "preview": "https://ai-design-skills.linklyai.page/animation/interaction-design",
       "repo": "https://github.com/wshobson/agents",
       "install": "npx skills add https://github.com/wshobson/agents --skill interaction-design",
       "description": {
@@ -4083,6 +4173,7 @@
       "id": "github/awesome-copilot/web-design-reviewer",
       "name": "web-design-reviewer",
       "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/web-design-reviewer",
+      "preview": "https://ai-design-skills.linklyai.page/review/web-design-reviewer",
       "repo": "https://github.com/github/awesome-copilot",
       "install": "npx skills add https://github.com/github/awesome-copilot --skill web-design-reviewer",
       "description": {
@@ -4126,6 +4217,7 @@
       "id": "expo/skills/expo-animation",
       "name": "expo-animation",
       "url": "https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-animation",
+      "preview": "https://ai-design-skills.linklyai.page/animation/expo-animation",
       "repo": "https://github.com/expo/skills",
       "install": "npx skills add https://github.com/expo/skills --skill expo-animation",
       "description": {
@@ -4169,6 +4261,7 @@
       "id": "hugohe3/ppt-master",
       "name": "ppt-master",
       "url": "https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master",
+      "preview": "https://ai-design-skills.linklyai.page/slides/ppt-master",
       "repo": "https://github.com/hugohe3/ppt-master",
       "install": "npx skills add https://github.com/hugohe3/ppt-master",
       "description": {
@@ -4219,6 +4312,7 @@
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-styling",
       "name": "ui-styling",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/ui-styling",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling",
       "description": {
@@ -4269,6 +4363,7 @@
       "id": "miqdadbadjuber/anti-slop/antislop-ui",
       "name": "antislop-ui",
       "url": "https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui",
+      "preview": "https://ai-design-skills.linklyai.page/review/antislop-ui",
       "repo": "https://github.com/miqdadbadjuber/anti-slop",
       "install": "npx skills add https://github.com/miqdadbadjuber/anti-slop --skill antislop-ui",
       "description": {
@@ -4318,6 +4413,7 @@
       "id": "benjitaylor/skills/stageshow",
       "name": "stageshow",
       "url": "https://github.com/benjitaylor/skills/tree/HEAD/stageshow",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/stageshow",
       "repo": "https://github.com/benjitaylor/skills",
       "install": "npx skills add https://github.com/benjitaylor/skills --skill stageshow",
       "description": {
@@ -4361,6 +4457,7 @@
       "id": "anthropics/knowledge-work-plugins/data-visualization",
       "name": "data-visualization",
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/data-visualization",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/data-visualization",
       "repo": "https://github.com/anthropics/knowledge-work-plugins",
       "install": "npx skills add https://github.com/anthropics/knowledge-work-plugins --skill data-visualization",
       "description": {
@@ -4404,6 +4501,7 @@
       "id": "miqdadbadjuber/anti-slop/antislop-human",
       "name": "antislop-human",
       "url": "https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-human",
+      "preview": "https://ai-design-skills.linklyai.page/review/antislop-human",
       "repo": "https://github.com/miqdadbadjuber/anti-slop",
       "install": "npx skills add https://github.com/miqdadbadjuber/anti-slop --skill antislop-human",
       "description": {
@@ -4447,6 +4545,7 @@
       "id": "nexu-io/open-design/frontend-skill",
       "name": "frontend-skill",
       "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/frontend-skill",
       "repo": "https://github.com/nexu-io/open-design",
       "install": "npx skills add https://github.com/nexu-io/open-design --skill frontend-skill",
       "description": {
@@ -4499,6 +4598,7 @@
       "id": "lewislulu/html-ppt-skill/html-ppt",
       "name": "html-ppt",
       "url": "https://github.com/lewislulu/html-ppt-skill",
+      "preview": "https://ai-design-skills.linklyai.page/slides/html-ppt",
       "repo": "https://github.com/lewislulu/html-ppt-skill",
       "install": "npx skills add https://github.com/lewislulu/html-ppt-skill --skill html-ppt",
       "description": {
@@ -4542,6 +4642,7 @@
       "id": "github/awesome-copilot/penpot-uiux-design",
       "name": "penpot-uiux-design",
       "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/penpot-uiux-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/penpot-uiux-design",
       "repo": "https://github.com/github/awesome-copilot",
       "install": "npx skills add https://github.com/github/awesome-copilot --skill penpot-uiux-design",
       "description": {
@@ -4585,6 +4686,7 @@
       "id": "img2threejs/img2threejs/img2threejs",
       "name": "img2threejs",
       "url": "https://github.com/img2threejs/img2threejs",
+      "preview": "https://ai-design-skills.linklyai.page/3d/img2threejs",
       "repo": "https://github.com/img2threejs/img2threejs",
       "install": "npx skills add https://github.com/img2threejs/img2threejs --skill img2threejs",
       "description": {
@@ -4630,6 +4732,7 @@
       "id": "clawhub:shreefentsar/remotion-video-toolkit",
       "name": "remotion-video-toolkit",
       "url": "https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit",
+      "preview": "https://ai-design-skills.linklyai.page/video/remotion-video-toolkit",
       "repo": null,
       "install": null,
       "description": {
@@ -4670,6 +4773,7 @@
       "id": "miqdadbadjuber/anti-slop/antislop-layoutmobile",
       "name": "antislop-layoutmobile",
       "url": "https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-layoutmobile",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/antislop-layoutmobile",
       "repo": "https://github.com/miqdadbadjuber/anti-slop",
       "install": "npx skills add https://github.com/miqdadbadjuber/anti-slop --skill antislop-layoutmobile",
       "description": {
@@ -4713,6 +4817,7 @@
       "id": "nexu-io/open-design/poster-hero",
       "name": "poster-hero",
       "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero",
+      "preview": "https://ai-design-skills.linklyai.page/images/poster-hero",
       "repo": "https://github.com/nexu-io/open-design",
       "install": "npx skills add https://github.com/nexu-io/open-design --skill poster-hero",
       "description": {
@@ -4765,6 +4870,7 @@
       "id": "Agents365-ai/drawio-skill/drawio-skill",
       "name": "drawio-skill",
       "url": "https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/drawio-skill",
       "repo": "https://github.com/Agents365-ai/drawio-skill",
       "install": "npx skills add https://github.com/Agents365-ai/drawio-skill --skill drawio-skill",
       "description": {
@@ -4816,6 +4922,7 @@
       "id": "nexu-io/open-design/ppt-keynote",
       "name": "ppt-keynote",
       "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote",
+      "preview": "https://ai-design-skills.linklyai.page/slides/ppt-keynote",
       "repo": "https://github.com/nexu-io/open-design",
       "install": "npx skills add https://github.com/nexu-io/open-design --skill ppt-keynote",
       "description": {
@@ -4868,6 +4975,7 @@
       "id": "nexu-io/open-design/frame-data-chart-nyt",
       "name": "frame-data-chart-nyt",
       "url": "https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/frame-data-chart-nyt",
       "repo": "https://github.com/nexu-io/open-design",
       "install": "npx skills add https://github.com/nexu-io/open-design --skill frame-data-chart-nyt",
       "description": {
@@ -4920,6 +5028,7 @@
       "id": "nexu-io/openmotion/openmotion",
       "name": "openmotion",
       "url": "https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion",
+      "preview": "https://ai-design-skills.linklyai.page/video/openmotion",
       "repo": "https://github.com/nexu-io/openmotion",
       "install": "npx skills add https://github.com/nexu-io/openmotion --skill openmotion",
       "description": {
@@ -4964,6 +5073,7 @@
       "id": "anthropics/knowledge-work-plugins/build-dashboard",
       "name": "build-dashboard",
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/build-dashboard",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/build-dashboard",
       "repo": "https://github.com/anthropics/knowledge-work-plugins",
       "install": "npx skills add https://github.com/anthropics/knowledge-work-plugins --skill build-dashboard",
       "description": {
@@ -5007,6 +5117,7 @@
       "id": "conardli/garden-skills/web-design-engineer",
       "name": "web-design-engineer",
       "url": "https://github.com/conardli/garden-skills/tree/HEAD/skills/web-design-engineer",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/web-design-engineer",
       "repo": "https://github.com/conardli/garden-skills",
       "install": "npx skills add https://github.com/conardli/garden-skills --skill web-design-engineer",
       "description": {
@@ -5050,6 +5161,7 @@
       "id": "op7418/guizang-ppt-skill",
       "name": "guizang-ppt-skill",
       "url": "https://github.com/op7418/guizang-ppt-skill",
+      "preview": "https://ai-design-skills.linklyai.page/slides/guizang-ppt-skill",
       "repo": "https://github.com/op7418/guizang-ppt-skill",
       "install": "npx skills add https://github.com/op7418/guizang-ppt-skill",
       "description": {
@@ -5100,6 +5212,7 @@
       "id": "warpdotdev/common-skills/pr-walkthrough",
       "name": "pr-walkthrough",
       "url": "https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/pr-walkthrough",
       "repo": "https://github.com/warpdotdev/common-skills",
       "install": "npx skills add https://github.com/warpdotdev/common-skills --skill pr-walkthrough",
       "description": {
@@ -5143,6 +5256,7 @@
       "id": "yizhiyanhua-ai/fireworks-tech-graph",
       "name": "fireworks-tech-graph",
       "url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/fireworks-tech-graph",
       "repo": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
       "install": "npx skills add https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
       "description": {
@@ -5193,6 +5307,7 @@
       "id": "clawhub:ivangdavila/image-generation",
       "name": "image-generation",
       "url": "https://clawhub.ai/ivangdavila/skills/image-generation",
+      "preview": "https://ai-design-skills.linklyai.page/images/image-generation",
       "repo": null,
       "install": null,
       "description": {
@@ -5233,6 +5348,7 @@
       "id": "google-gemini/demolab/gemini-frontend-design",
       "name": "gemini-frontend-design",
       "url": "https://github.com/google-gemini/demolab/tree/HEAD/skills/gemini-frontend-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/gemini-frontend-design",
       "repo": "https://github.com/google-gemini/demolab",
       "install": "npx skills add https://github.com/google-gemini/demolab --skill gemini-frontend-design",
       "description": {
@@ -5276,6 +5392,7 @@
       "id": "ceorkm/mobile-app-ui-design/mobile-app-ui-design",
       "name": "mobile-app-ui-design",
       "url": "https://github.com/ceorkm/mobile-app-ui-design",
+      "preview": "https://ai-design-skills.linklyai.page/apple/mobile-app-ui-design",
       "repo": "https://github.com/ceorkm/mobile-app-ui-design",
       "install": "npx skills add https://github.com/ceorkm/mobile-app-ui-design --skill mobile-app-ui-design",
       "description": {
@@ -5319,6 +5436,7 @@
       "id": "MengTo/Skills/image-to-code",
       "name": "image-to-code",
       "url": "https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/image-to-code",
       "repo": "https://github.com/MengTo/Skills",
       "install": "npx skills add https://github.com/MengTo/Skills --skill image-to-code",
       "description": {
@@ -5369,6 +5487,7 @@
       "id": "elayadesign/ai-design-skills/landing-page-design",
       "name": "landing-page-design",
       "url": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/landing-page-design",
       "repo": "https://github.com/elayadesign/ai-design-skills",
       "install": "npx skills add https://github.com/elayadesign/ai-design-skills --skill landing-page-design",
       "description": {
@@ -5412,6 +5531,7 @@
       "id": "claude-office-skills/skills/html-slides",
       "name": "html-slides",
       "url": "https://github.com/claude-office-skills/skills/tree/HEAD/html-slides",
+      "preview": "https://ai-design-skills.linklyai.page/slides/html-slides",
       "repo": "https://github.com/claude-office-skills/skills",
       "install": "npx skills add https://github.com/claude-office-skills/skills --skill html-slides",
       "description": {
@@ -5455,6 +5575,7 @@
       "id": "alchaincyf/huashu-art-motion",
       "name": "huashu-art-motion",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "preview": "https://ai-design-skills.linklyai.page/video/huashu-art-motion",
       "repo": "https://github.com/alchaincyf/huashu-art-motion",
       "install": "npx skills add https://github.com/alchaincyf/huashu-art-motion",
       "description": {
@@ -5506,6 +5627,7 @@
       "id": "Jakubantalik/transitions.dev/transitions",
       "name": "transitions",
       "url": "https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev",
+      "preview": "https://ai-design-skills.linklyai.page/animation/transitions",
       "repo": "https://github.com/Jakubantalik/transitions.dev",
       "install": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions",
       "description": {
@@ -5545,6 +5667,7 @@
       "id": "zarazhangrui/frontend-slides",
       "name": "frontend-slides",
       "url": "https://github.com/zarazhangrui/frontend-slides",
+      "preview": "https://ai-design-skills.linklyai.page/slides/frontend-slides",
       "repo": "https://github.com/zarazhangrui/frontend-slides",
       "install": "npx skills add https://github.com/zarazhangrui/frontend-slides",
       "description": {
@@ -5595,6 +5718,7 @@
       "id": "wondelai/skills/refactoring-ui",
       "name": "refactoring-ui",
       "url": "https://github.com/wondelai/skills/tree/HEAD/refactoring-ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/refactoring-ui",
       "repo": "https://github.com/wondelai/skills",
       "install": "npx skills add https://github.com/wondelai/skills --skill refactoring-ui",
       "description": {
@@ -5638,6 +5762,7 @@
       "id": "google-labs-code/design.md",
       "name": "design.md",
       "url": "https://github.com/google-labs-code/design.md",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/design-md-spec",
       "repo": "https://github.com/google-labs-code/design.md",
       "install": "npx skills add https://github.com/google-labs-code/design.md",
       "description": {
@@ -5670,6 +5795,7 @@
       "id": "kylezantos/design-motion-principles/design-motion-principles",
       "name": "design-motion-principles",
       "url": "https://github.com/kylezantos/design-motion-principles/tree/HEAD/skills/design-motion-principles",
+      "preview": "https://ai-design-skills.linklyai.page/animation/design-motion-principles",
       "repo": "https://github.com/kylezantos/design-motion-principles",
       "install": "npx skills add https://github.com/kylezantos/design-motion-principles --skill design-motion-principles",
       "description": {
@@ -5713,6 +5839,7 @@
       "id": "wondelai/skills/web-typography",
       "name": "web-typography",
       "url": "https://github.com/wondelai/skills/tree/HEAD/web-typography",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/web-typography",
       "repo": "https://github.com/wondelai/skills",
       "install": "npx skills add https://github.com/wondelai/skills --skill web-typography",
       "description": {
@@ -5756,6 +5883,7 @@
       "id": "kaankiziltug/logo-design-skill",
       "name": "logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design",
+      "preview": "https://ai-design-skills.linklyai.page/images/logo-design-skill",
       "repo": "https://github.com/kaankiziltug/logo-design-skill",
       "install": "npx skills add https://github.com/kaankiziltug/logo-design-skill",
       "description": {
@@ -5789,6 +5917,7 @@
       "id": "MengTo/Skills/design-first-ui-prompting",
       "name": "design-first-ui-prompting",
       "url": "https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/design-first-ui-prompting",
       "repo": "https://github.com/MengTo/Skills",
       "install": "npx skills add https://github.com/MengTo/Skills --skill design-first-ui-prompting",
       "description": {
@@ -5841,6 +5970,7 @@
       "id": "wondelai/skills/ios-hig-design",
       "name": "ios-hig-design",
       "url": "https://github.com/wondelai/skills/tree/HEAD/ios-hig-design",
+      "preview": "https://ai-design-skills.linklyai.page/apple/ios-hig-design",
       "repo": "https://github.com/wondelai/skills",
       "install": "npx skills add https://github.com/wondelai/skills --skill ios-hig-design",
       "description": {
@@ -5884,6 +6014,7 @@
       "id": "appllama/appllama-skills/appllama-app-design-skill",
       "name": "appllama-app-design-skill",
       "url": "https://github.com/appllama/appllama-skills/tree/HEAD/skills/appllama-app-design-skill",
+      "preview": "https://ai-design-skills.linklyai.page/apple/appllama-app-design-skill",
       "repo": "https://github.com/appllama/appllama-skills",
       "install": "npx skills add https://github.com/appllama/appllama-skills --skill appllama-app-design-skill",
       "description": {
@@ -5927,6 +6058,7 @@
       "id": "lewislulu/html-ppt-skill",
       "name": "html-ppt-skill",
       "url": "https://github.com/lewislulu/html-ppt-skill",
+      "preview": "https://ai-design-skills.linklyai.page/slides/html-ppt",
       "repo": "https://github.com/lewislulu/html-ppt-skill",
       "install": "npx skills add https://github.com/lewislulu/html-ppt-skill",
       "description": {
@@ -5970,6 +6102,7 @@
       "id": "claude-office-skills/skills/ppt-visual",
       "name": "ppt-visual",
       "url": "https://github.com/claude-office-skills/skills/tree/HEAD/ppt-visual",
+      "preview": "https://ai-design-skills.linklyai.page/slides/ppt-visual",
       "repo": "https://github.com/claude-office-skills/skills",
       "install": "npx skills add https://github.com/claude-office-skills/skills --skill ppt-visual",
       "description": {
@@ -6013,6 +6146,7 @@
       "id": "coleam00/excalidraw-diagram-skill/excalidraw-diagram",
       "name": "excalidraw-diagram",
       "url": "https://github.com/coleam00/excalidraw-diagram-skill",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/excalidraw-diagram",
       "repo": "https://github.com/coleam00/excalidraw-diagram-skill",
       "install": "npx skills add https://github.com/coleam00/excalidraw-diagram-skill --skill excalidraw-diagram",
       "description": {
@@ -6056,6 +6190,7 @@
       "id": "wondelai/skills/microinteractions",
       "name": "microinteractions",
       "url": "https://github.com/wondelai/skills/tree/HEAD/microinteractions",
+      "preview": "https://ai-design-skills.linklyai.page/animation/microinteractions",
       "repo": "https://github.com/wondelai/skills",
       "install": "npx skills add https://github.com/wondelai/skills --skill microinteractions",
       "description": {
@@ -6099,6 +6234,7 @@
       "id": "arjun988/blender-skills/blender",
       "name": "blender",
       "url": "https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler",
+      "preview": "https://ai-design-skills.linklyai.page/3d/blender",
       "repo": "https://github.com/arjun988/blender-skills",
       "install": "npx skills add https://github.com/arjun988/blender-skills --skill blender",
       "description": {
@@ -6131,6 +6267,7 @@
       "id": "bencium/bencium-marketplace/bencium-innovative-ux-designer",
       "name": "bencium-innovative-ux-designer",
       "url": "https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-innovative-ux-designer/skills/bencium-innovative-ux-designer",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/bencium-innovative-ux-designer",
       "repo": "https://github.com/bencium/bencium-marketplace",
       "install": "npx skills add https://github.com/bencium/bencium-marketplace --skill bencium-innovative-ux-designer",
       "description": {
@@ -6174,6 +6311,7 @@
       "id": "openai/plugins/frontend-app-builder",
       "name": "frontend-app-builder",
       "url": "https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/frontend-app-builder",
       "repo": "https://github.com/openai/plugins",
       "install": "npx skills add https://github.com/openai/plugins --skill frontend-app-builder",
       "description": {

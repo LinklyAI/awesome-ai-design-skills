@@ -39,196 +39,196 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 
 ## Webサイトとフロントエンド UI
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) | UI を構築または再設計する際に、個性的で意図の明確な視覚デザインを行うための Anthropic 製スキル。 | 208k | 1.2M | 90 |
-| [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill) | コーディングエージェントに、アートディレクション、参考画像、ブラウザでの確認を提供し、ウェブサイトがAIで生成されたように見えなくなるようにします。 | 129k | 881k | 87 |
-| [impeccable](https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable) | フロントエンドの設計、批評、監査、仕上げを行い、20以上のコマンドとAI設計特有の痕跡を検出するチェックを提供します。 | 126k | 484k | 87 |
-| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max) | Web とモバイル向けの UI スタイル、カラーパレット、フォントの組み合わせ、UX ルールを検索できるライブラリです。 | 163k | 511k | 86 |
-| [emil-design-eng](https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng) | UIの仕上げ、コンポーネント設計、アニメーションの判断、そしてソフトウェアを心地よく感じさせる目立たない細部のための、Emil Kowalskiの設計エンジニアリング思想。 | 65.2k | 535k | 85 |
-| [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn) | shadcn のコンポーネントとプロジェクトを管理し、追加、検索、修正、デバッグ、スタイリング、UI 構成を行います（チャットインターフェースを含む）。 | 131k | 456k | 72 |
-| [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering) | 本番品質でアクセシブルかつレスポンシブなユーザー向けUIを構築する。 | 125k | 95.9k | 71 |
-| [web-artifacts-builder](https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder) | React、Tailwind、shadcn/ui を使って、複数のコンポーネントからなる HTML アーティファクトを構築します。 | 208k | 131k | 66 |
-| [huashu-design](https://github.com/alchaincyf/huashu-design) | 専門家によるレビュー付きで、HTMLベースの高忠実度プロトタイプ、スライド、アニメーション、可視化を作成し、まず三つのデザイン方向案を提示します。 | 32.2k | 57k | 55 |
-| [stitch-loop](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop) | Stitch を使い、自律的なバトンパス型ループパターンで Web サイトを反復的に構築する方法をエージェントに教えます。外部サービスのアカウントが必要です。 | 18k | 63.2k | 52 |
-| [shadcn-ui](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui) | shadcn/ui コンポーネントを使ったアプリケーションの統合と構築について、コンポーネントの発見、インストール、カスタマイズ、ベストプラクティスを含む専門的なガイダンスを提供します。 | 18k | 60.6k | 52 |
-| [better-ui](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui) | 角丸の半径、光学的な位置合わせ、影、アイコンの状態に正確な値を用いて、面とアイコンの見た目を整えます。 | 14.1k | 60.1k | 48 |
-| [better-typography](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-typography) | 文字の描画方法を設定・確認し、文字サイズの体系や字間からフォント機能、折り返し、省略表示、句読点までを扱います。 | 14.1k | 55.4k | 47 |
-| [uizze-ui](https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui) | Uizzeの参考資料を使い、プロジェクトのコードとアセットでUIを構築・改善します。 | 406 | 409k | 46 |
-| [brand-landingpage](https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage) | ブランド優先のランディングページ設計ツール。ブランドアイデンティティのインタビュー（色、タイポグラフィ、形状の言語）を行い、洗練されたランディングページを生成・反復改善する。経由で…. | 43.6k | 38.1k | 44 |
-| [image-to-ui](https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui) | 画像、スクリーンショット、モックアップを 1:1 の UI 実装として再現します。 | 406 | 153k | 42 |
-| [design-shotgun](https://github.com/garrytan/gstack/tree/HEAD/design-shotgun) | AIでデザインのバリエーションを生成し、比較ボードを開いて、フィードバックを受けながら反復改良する。 | 144k |  | 33 |
-| [interface-design](https://github.com/dammyjay93/interface-design/tree/HEAD/.claude/skills/interface-design) | ダッシュボード、管理画面、設定ページなどのプロダクトUIについて、視覚的階層、デザイントークン、状態表示、デザインシステムの一貫性を改善します。 | 6.1k | 37.8k | 31 |
-| [antislop](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop) | AIコーディングエージェントに、画一的なUI、ウェブページ、ユーザー向けの文言、コードコメントを避けさせ、すべての視覚的な選択に明確な目的を持たせるルール。 | 11.4k | 15.8k | 31 |
-| [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling) | shadcn/ui コンポーネント（Radix UI + Tailwind 上に構築）、Tailwind CSS のユーティリティファーストなスタイリング、canvas ベースの視覚…を用いて、美しくアクセシブルなユーザーインターフェースを作成します。 | 163k |  | 30 |
-| [stageshow](https://github.com/benjitaylor/skills/tree/HEAD/stageshow) | マーケティングページや機能カード向けに、実際のプロダクトらしく見える疑似UIを静止画またはカーソル付きのアニメーションデモとして作成し、React と CSS で実装します。 | 4.7k | 30.8k | 29 |
-| [frontend-skill](https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill) | Open Design にミラーされた OpenAI のフロントエンドスキルで、抑制の利いた構成による質の高いランディングページやアプリ UI を作成できます。 | 112k | 3.5k | 27 |
-| [penpot-uiux-design](https://github.com/github/awesome-copilot/tree/HEAD/skills/penpot-uiux-design) | MCPツールを使ってPenpotでUI/UXデザインを作成するためのガイドで、コンポーネント、デザイントークン、アクセシビリティの確認、プラットフォーム仕様を扱います。 | 42.1k | 13.1k | 26 |
-| [antislop-layoutmobile](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-layoutmobile) | 断点、グリッド、オーバーフロー、タップターゲットを扱い、スマホからデスクトップまでレイアウトが正しく再配置されるようにします。 | 11.4k | 12.3k | 24 |
-| [web-design-engineer](https://github.com/conardli/garden-skills/tree/HEAD/skills/web-design-engineer) | HTML、CSS、JavaScript、React を使い、ページ、ダッシュボード、スライド、グラフなどブラウザ上の視覚的成果物を構築・リデザインします。 | 16.7k | 11.2k | 21 |
-| [gemini-frontend-design](https://github.com/google-gemini/demolab/tree/HEAD/skills/gemini-frontend-design) | 要件に合わせて洗練されたウェブサイトやWebアプリを設計・構築し、レイアウト、配色、タイポグラフィ、カスタム画像、モーションを整えます。 | 7.6k | 10.7k | 19 |
-| [image-to-code](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code) | まずウェブサイトのデザインを画像として生成し、それからコードで構築します。 | 10.4k |  | 18 |
-| [landing-page-design](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design) | 高コンバージョンのランディングページを構築するための完全な体系で、ヒアリング項目、ページ構成、レイアウト選定、コンバージョンを狙うコピーライティング、SEO、そして厳格なビジュアルルールを含みます。 | 17.6k |  | 17 |
-| [refactoring-ui](https://github.com/wondelai/skills/tree/HEAD/refactoring-ui) | Webインターフェースの視覚的階層、余白、色、奥行きを点検・修正し、制約のあるスケールとグレースケール先行の設計を助けます。 | 3.4k | 12.6k | 15 |
-| [web-typography](https://github.com/wondelai/skills/tree/HEAD/web-typography) | ウェブ用の書体の選定、組み合わせ、実装を支援し、行長、行送り、見出しの階層、フォント読み込みを整えて読みやすさを高めます。 | 3.4k | 11.5k | 14 |
-| [design-first-ui-prompting](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting) | デザイン優先かつ仕様駆動の UI 生成用プロンプトを作成します。 | 10.4k | 3.1k | 12 |
-| [bencium-innovative-ux-designer](https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-innovative-ux-designer/skills/bencium-innovative-ux-designer) | タイポグラフィのみの10案を通じて、ブランド、Web、プロダクトのための独自の視覚言語を作り、方向性は人が選びます。 | 511 | 9.1k | 8 |
-| [frontend-app-builder](https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder) | OpenAI による、新規のフロントエンドアプリ、ダッシュボード、ゲーム、視覚主導のUIをゼロから構築するためのスキル。 | 8.7k | 552 | 7 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [frontend-design](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) | UI を構築または再設計する際に、個性的で意図の明確な視覚デザインを行うための Anthropic 製スキル。 | 208k | 1.2M | 90 | [見る](https://ai-design-skills.linklyai.page/frontend/frontend-design) |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/HEAD/skills/taste-skill) | コーディングエージェントに、アートディレクション、参考画像、ブラウザでの確認を提供し、ウェブサイトがAIで生成されたように見えなくなるようにします。 | 129k | 881k | 87 | [見る](https://ai-design-skills.linklyai.page/frontend/taste-skill) |
+| [impeccable](https://github.com/pbakaus/impeccable/tree/HEAD/plugin/skills/impeccable) | フロントエンドの設計、批評、監査、仕上げを行い、20以上のコマンドとAI設計特有の痕跡を検出するチェックを提供します。 | 126k | 484k | 87 | [見る](https://ai-design-skills.linklyai.page/frontend/impeccable) |
+| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/ui-ux-pro-max) | Web とモバイル向けの UI スタイル、カラーパレット、フォントの組み合わせ、UX ルールを検索できるライブラリです。 | 163k | 511k | 86 | [見る](https://ai-design-skills.linklyai.page/apple/ui-ux-pro-max) |
+| [emil-design-eng](https://github.com/emilkowalski/skills/tree/HEAD/skills/emil-design-eng) | UIの仕上げ、コンポーネント設計、アニメーションの判断、そしてソフトウェアを心地よく感じさせる目立たない細部のための、Emil Kowalskiの設計エンジニアリング思想。 | 65.2k | 535k | 85 | [見る](https://ai-design-skills.linklyai.page/frontend/emil-design-eng) |
+| [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn) | shadcn のコンポーネントとプロジェクトを管理し、追加、検索、修正、デバッグ、スタイリング、UI 構成を行います（チャットインターフェースを含む）。 | 131k | 456k | 72 | [見る](https://ai-design-skills.linklyai.page/frontend/shadcn) |
+| [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering) | 本番品質でアクセシブルかつレスポンシブなユーザー向けUIを構築する。 | 125k | 95.9k | 71 | [見る](https://ai-design-skills.linklyai.page/frontend/frontend-ui-engineering) |
+| [web-artifacts-builder](https://github.com/anthropics/skills/tree/HEAD/skills/web-artifacts-builder) | React、Tailwind、shadcn/ui を使って、複数のコンポーネントからなる HTML アーティファクトを構築します。 | 208k | 131k | 66 | [見る](https://ai-design-skills.linklyai.page/frontend/web-artifacts-builder) |
+| [huashu-design](https://github.com/alchaincyf/huashu-design) | 専門家によるレビュー付きで、HTMLベースの高忠実度プロトタイプ、スライド、アニメーション、可視化を作成し、まず三つのデザイン方向案を提示します。 | 32.2k | 57k | 55 | [見る](https://ai-design-skills.linklyai.page/frontend/huashu-design) |
+| [stitch-loop](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/stitch-loop) | Stitch を使い、自律的なバトンパス型ループパターンで Web サイトを反復的に構築する方法をエージェントに教えます。外部サービスのアカウントが必要です。 | 18k | 63.2k | 52 | [見る](https://ai-design-skills.linklyai.page/frontend/stitch-loop) |
+| [shadcn-ui](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui) | shadcn/ui コンポーネントを使ったアプリケーションの統合と構築について、コンポーネントの発見、インストール、カスタマイズ、ベストプラクティスを含む専門的なガイダンスを提供します。 | 18k | 60.6k | 52 | [見る](https://ai-design-skills.linklyai.page/frontend/shadcn-ui) |
+| [better-ui](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-ui) | 角丸の半径、光学的な位置合わせ、影、アイコンの状態に正確な値を用いて、面とアイコンの見た目を整えます。 | 14.1k | 60.1k | 48 | [見る](https://ai-design-skills.linklyai.page/frontend/better-ui) |
+| [better-typography](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-typography) | 文字の描画方法を設定・確認し、文字サイズの体系や字間からフォント機能、折り返し、省略表示、句読点までを扱います。 | 14.1k | 55.4k | 47 | [見る](https://ai-design-skills.linklyai.page/frontend/better-typography) |
+| [uizze-ui](https://github.com/uizze/uizze/tree/HEAD/skills/uizze-ui) | Uizzeの参考資料を使い、プロジェクトのコードとアセットでUIを構築・改善します。 | 406 | 409k | 46 | [見る](https://ai-design-skills.linklyai.page/frontend/uizze-ui) |
+| [brand-landingpage](https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage/skills/brand-landingpage) | ブランド優先のランディングページ設計ツール。ブランドアイデンティティのインタビュー（色、タイポグラフィ、形状の言語）を行い、洗練されたランディングページを生成・反復改善する。経由で…. | 43.6k | 38.1k | 44 | [見る](https://ai-design-skills.linklyai.page/frontend/brand-landingpage) |
+| [image-to-ui](https://github.com/uizze/uizze/tree/HEAD/skills/image-to-ui) | 画像、スクリーンショット、モックアップを 1:1 の UI 実装として再現します。 | 406 | 153k | 42 | [見る](https://ai-design-skills.linklyai.page/frontend/image-to-ui) |
+| [design-shotgun](https://github.com/garrytan/gstack/tree/HEAD/design-shotgun) | AIでデザインのバリエーションを生成し、比較ボードを開いて、フィードバックを受けながら反復改良する。 | 144k |  | 33 | [見る](https://ai-design-skills.linklyai.page/frontend/design-shotgun) |
+| [interface-design](https://github.com/dammyjay93/interface-design/tree/HEAD/.claude/skills/interface-design) | ダッシュボード、管理画面、設定ページなどのプロダクトUIについて、視覚的階層、デザイントークン、状態表示、デザインシステムの一貫性を改善します。 | 6.1k | 37.8k | 31 | [見る](https://ai-design-skills.linklyai.page/frontend/interface-design) |
+| [antislop](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop) | AIコーディングエージェントに、画一的なUI、ウェブページ、ユーザー向けの文言、コードコメントを避けさせ、すべての視覚的な選択に明確な目的を持たせるルール。 | 11.4k | 15.8k | 31 | [見る](https://ai-design-skills.linklyai.page/frontend/antislop) |
+| [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling) | shadcn/ui コンポーネント（Radix UI + Tailwind 上に構築）、Tailwind CSS のユーティリティファーストなスタイリング、canvas ベースの視覚…を用いて、美しくアクセシブルなユーザーインターフェースを作成します。 | 163k |  | 30 | [見る](https://ai-design-skills.linklyai.page/frontend/ui-styling) |
+| [stageshow](https://github.com/benjitaylor/skills/tree/HEAD/stageshow) | マーケティングページや機能カード向けに、実際のプロダクトらしく見える疑似UIを静止画またはカーソル付きのアニメーションデモとして作成し、React と CSS で実装します。 | 4.7k | 30.8k | 29 | [見る](https://ai-design-skills.linklyai.page/frontend/stageshow) |
+| [frontend-skill](https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill) | Open Design にミラーされた OpenAI のフロントエンドスキルで、抑制の利いた構成による質の高いランディングページやアプリ UI を作成できます。 | 112k | 3.5k | 27 | [見る](https://ai-design-skills.linklyai.page/frontend/frontend-skill) |
+| [penpot-uiux-design](https://github.com/github/awesome-copilot/tree/HEAD/skills/penpot-uiux-design) | MCPツールを使ってPenpotでUI/UXデザインを作成するためのガイドで、コンポーネント、デザイントークン、アクセシビリティの確認、プラットフォーム仕様を扱います。 | 42.1k | 13.1k | 26 | [見る](https://ai-design-skills.linklyai.page/frontend/penpot-uiux-design) |
+| [antislop-layoutmobile](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-layoutmobile) | 断点、グリッド、オーバーフロー、タップターゲットを扱い、スマホからデスクトップまでレイアウトが正しく再配置されるようにします。 | 11.4k | 12.3k | 24 | [見る](https://ai-design-skills.linklyai.page/frontend/antislop-layoutmobile) |
+| [web-design-engineer](https://github.com/conardli/garden-skills/tree/HEAD/skills/web-design-engineer) | HTML、CSS、JavaScript、React を使い、ページ、ダッシュボード、スライド、グラフなどブラウザ上の視覚的成果物を構築・リデザインします。 | 16.7k | 11.2k | 21 | [見る](https://ai-design-skills.linklyai.page/frontend/web-design-engineer) |
+| [gemini-frontend-design](https://github.com/google-gemini/demolab/tree/HEAD/skills/gemini-frontend-design) | 要件に合わせて洗練されたウェブサイトやWebアプリを設計・構築し、レイアウト、配色、タイポグラフィ、カスタム画像、モーションを整えます。 | 7.6k | 10.7k | 19 | [見る](https://ai-design-skills.linklyai.page/frontend/gemini-frontend-design) |
+| [image-to-code](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code) | まずウェブサイトのデザインを画像として生成し、それからコードで構築します。 | 10.4k |  | 18 | [見る](https://ai-design-skills.linklyai.page/frontend/image-to-code) |
+| [landing-page-design](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design) | 高コンバージョンのランディングページを構築するための完全な体系で、ヒアリング項目、ページ構成、レイアウト選定、コンバージョンを狙うコピーライティング、SEO、そして厳格なビジュアルルールを含みます。 | 17.6k |  | 17 | [見る](https://ai-design-skills.linklyai.page/frontend/landing-page-design) |
+| [refactoring-ui](https://github.com/wondelai/skills/tree/HEAD/refactoring-ui) | Webインターフェースの視覚的階層、余白、色、奥行きを点検・修正し、制約のあるスケールとグレースケール先行の設計を助けます。 | 3.4k | 12.6k | 15 | [見る](https://ai-design-skills.linklyai.page/frontend/refactoring-ui) |
+| [web-typography](https://github.com/wondelai/skills/tree/HEAD/web-typography) | ウェブ用の書体の選定、組み合わせ、実装を支援し、行長、行送り、見出しの階層、フォント読み込みを整えて読みやすさを高めます。 | 3.4k | 11.5k | 14 | [見る](https://ai-design-skills.linklyai.page/frontend/web-typography) |
+| [design-first-ui-prompting](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting) | デザイン優先かつ仕様駆動の UI 生成用プロンプトを作成します。 | 10.4k | 3.1k | 12 | [見る](https://ai-design-skills.linklyai.page/frontend/design-first-ui-prompting) |
+| [bencium-innovative-ux-designer](https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-innovative-ux-designer/skills/bencium-innovative-ux-designer) | タイポグラフィのみの10案を通じて、ブランド、Web、プロダクトのための独自の視覚言語を作り、方向性は人が選びます。 | 511 | 9.1k | 8 | [見る](https://ai-design-skills.linklyai.page/frontend/bencium-innovative-ux-designer) |
+| [frontend-app-builder](https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder) | OpenAI による、新規のフロントエンドアプリ、ダッシュボード、ゲーム、視覚主導のUIをゼロから構築するためのスキル。 | 8.7k | 552 | 7 | [見る](https://ai-design-skills.linklyai.page/frontend/frontend-app-builder) |
 
 ## デザインレビューと仕上げ
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines) | UI コードを Web インターフェースガイドラインと照合してレビューする Vercel のスキルで、アクセシビリティも対象に含む。 | 35.9k | 979k | 81 |
-| [better-interface](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-interface) | 画面、フロー、インターフェース全体を、アクセシビリティ、レイアウト、文章、タイポグラフィ、色、UIの仕上げ、モーションの観点で審査し、優先度順に並べた一つのレポートを返す。 | 14.1k | 47.8k | 46 |
-| [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better) | インターフェースを洗練された印象に仕上げるためのデザインエンジニアリングの原則。 | 4.6k | 80.2k | 42 |
-| [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) | デザイナーの目線によるQA：視覚・余白・階層の問題を見つけて修正し、--build を指定するとUIを作成中にチェックします。 | 144k |  | 33 |
-| [unslop](https://github.com/heydamir/unslop/tree/HEAD/skills/unslop) | AI 生成風の vibecoded UI を、独自の個性を持つデザインされたインターフェースに作り替え、間隔・色・アイコン・文言・書体・レイアウト・視覚要素を9段階で修正する。 | 29.9k | 11.3k | 32 |
-| [web-design-reviewer](https://github.com/github/awesome-copilot/tree/HEAD/skills/web-design-reviewer) | ローカルまたはリモートで稼働中のウェブサイトを視覚的に検査し、レスポンシブ対応、アクセシビリティ、レイアウトのデザイン上の問題をソースコード上で修正します。 | 42.1k | 15k | 31 |
-| [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) | 配色、レイアウト、コンポーネント、モーションを、よくある AI 生成の見た目から遠ざけます。 | 11.4k | 14.2k | 29 |
-| [antislop-human](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-human) | 視力や手の動き、使用環境の異なる人が界面を使えるよう、コントラスト、キーボード操作、フォーカス、状態、操作の手がかりを改善します。 | 11.4k | 12.5k | 28 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/web-design-guidelines) | UI コードを Web インターフェースガイドラインと照合してレビューする Vercel のスキルで、アクセシビリティも対象に含む。 | 35.9k | 979k | 81 | [見る](https://ai-design-skills.linklyai.page/review/web-design-guidelines) |
+| [better-interface](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-interface) | 画面、フロー、インターフェース全体を、アクセシビリティ、レイアウト、文章、タイポグラフィ、色、UIの仕上げ、モーションの観点で審査し、優先度順に並べた一つのレポートを返す。 | 14.1k | 47.8k | 46 | [見る](https://ai-design-skills.linklyai.page/review/better-interface) |
+| [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better/tree/HEAD/skills/make-interfaces-feel-better) | インターフェースを洗練された印象に仕上げるためのデザインエンジニアリングの原則。 | 4.6k | 80.2k | 42 | [見る](https://ai-design-skills.linklyai.page/review/make-interfaces-feel-better) |
+| [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) | デザイナーの目線によるQA：視覚・余白・階層の問題を見つけて修正し、--build を指定するとUIを作成中にチェックします。 | 144k |  | 33 | [見る](https://ai-design-skills.linklyai.page/review/design-review) |
+| [unslop](https://github.com/heydamir/unslop/tree/HEAD/skills/unslop) | AI 生成風の vibecoded UI を、独自の個性を持つデザインされたインターフェースに作り替え、間隔・色・アイコン・文言・書体・レイアウト・視覚要素を9段階で修正する。 | 29.9k | 11.3k | 32 | [見る](https://ai-design-skills.linklyai.page/review/unslop) |
+| [web-design-reviewer](https://github.com/github/awesome-copilot/tree/HEAD/skills/web-design-reviewer) | ローカルまたはリモートで稼働中のウェブサイトを視覚的に検査し、レスポンシブ対応、アクセシビリティ、レイアウトのデザイン上の問題をソースコード上で修正します。 | 42.1k | 15k | 31 | [見る](https://ai-design-skills.linklyai.page/review/web-design-reviewer) |
+| [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) | 配色、レイアウト、コンポーネント、モーションを、よくある AI 生成の見た目から遠ざけます。 | 11.4k | 14.2k | 29 | [見る](https://ai-design-skills.linklyai.page/review/antislop-ui) |
+| [antislop-human](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-human) | 視力や手の動き、使用環境の異なる人が界面を使えるよう、コントラスト、キーボード操作、フォーカス、状態、操作の手がかりを改善します。 | 11.4k | 12.5k | 28 | [見る](https://ai-design-skills.linklyai.page/review/antislop-human) |
 
 ## デザインシステムとブランド
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [theme-factory](https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory) | 既成のテーマまたはカスタムテーマで、スライド、文書、レポート、ランディングページのスタイルを整えます。 | 208k | 115k | 66 |
-| [brand-guidelines](https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines) | 任意の成果物にブランドの配色とタイポグラフィを適用し、例として Anthropic 自身のブランドを同梱する。 | 208k | 130k | 65 |
-| [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system) | UI UX Pro Max プロジェクトによる、3層のデザイントークン、コンポーネント仕様、スライド生成。 | 163k | 71.9k | 56 |
-| [higgsfield-brandkit](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit) | Higgsfield CLI と同梱の決定論的なローカルツールを通じて、完全なビジュアルブランドシステムを作成・拡張します：パレット、SVG ロゴマーク、タイポグラフィ、モックアップ… | 2.2k | 176k | 55 |
-| [design-md](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md) | Stitch プロジェクトを分析し、意味づけされたデザインシステムを DESIGN.md ファイルにまとめます。 | 18k | 73.1k | 55 |
-| [tailwind-design-system](https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system) | Tailwind CSS v4、デザイントークン、コンポーネントライブラリ、レスポンシブパターンを使い、拡張しやすいデザインシステムを構築します。 | 43.6k | 78.9k | 51 |
-| [bmad-agent-ux-designer](https://github.com/bmad-code-org/bmad-method/tree/HEAD/skills/method/bmad-agent-ux-designer) | UX戦略、ブランドロゴキット、ビジュアルの方向性、ウェブサイトデザイン、UI監査を作成し、DESIGN.md、EXPERIENCE.md、BRAND.md の仕様書を出力します。 | 56.6k | 31.4k | 47 |
-| [better-colors](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors) | 調色板の生成、セマンティックトークンの命名、形式間の変換、コントラストの測定によって配色システムを構築し、検証します。 | 14.1k | 51.1k | 46 |
-| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 有名ブランドのウェブサイトから抽出した DESIGN.md ファイル。プロジェクトに入れるだけで、そのブランドの見た目を借りられます。 | 140k |  | 32 |
-| [expo-design-system](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-design-system) | Expo アプリのデザイントークンと再利用可能なコンポーネントを作成または拡張し、ハードコードされた色、余白、フォントのずれを監査します。 | 4.4k | 27.7k | 31 |
-| [design.md](https://github.com/google-labs-code/design.md) | コーディングエージェントにビジュアルアイデンティティを記述するための Google のオープンフォーマットで、リンターとトークンのエクスポート機能を備えています。 | 30k |  | 14 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [theme-factory](https://github.com/anthropics/skills/tree/HEAD/skills/theme-factory) | 既成のテーマまたはカスタムテーマで、スライド、文書、レポート、ランディングページのスタイルを整えます。 | 208k | 115k | 66 | [見る](https://ai-design-skills.linklyai.page/design-system/theme-factory) |
+| [brand-guidelines](https://github.com/anthropics/skills/tree/HEAD/skills/brand-guidelines) | 任意の成果物にブランドの配色とタイポグラフィを適用し、例として Anthropic 自身のブランドを同梱する。 | 208k | 130k | 65 | [見る](https://ai-design-skills.linklyai.page/design-system/brand-guidelines) |
+| [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/design-system) | UI UX Pro Max プロジェクトによる、3層のデザイントークン、コンポーネント仕様、スライド生成。 | 163k | 71.9k | 56 | [見る](https://ai-design-skills.linklyai.page/design-system/design-system) |
+| [higgsfield-brandkit](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-brandkit) | Higgsfield CLI と同梱の決定論的なローカルツールを通じて、完全なビジュアルブランドシステムを作成・拡張します：パレット、SVG ロゴマーク、タイポグラフィ、モックアップ… | 2.2k | 176k | 55 | [見る](https://ai-design-skills.linklyai.page/design-system/higgsfield-brandkit) |
+| [design-md](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-utilities/skills/design-md) | Stitch プロジェクトを分析し、意味づけされたデザインシステムを DESIGN.md ファイルにまとめます。 | 18k | 73.1k | 55 | [見る](https://ai-design-skills.linklyai.page/design-system/design-md) |
+| [tailwind-design-system](https://github.com/wshobson/agents/tree/HEAD/plugins/frontend-mobile-development/skills/tailwind-design-system) | Tailwind CSS v4、デザイントークン、コンポーネントライブラリ、レスポンシブパターンを使い、拡張しやすいデザインシステムを構築します。 | 43.6k | 78.9k | 51 | [見る](https://ai-design-skills.linklyai.page/design-system/tailwind-design-system) |
+| [bmad-agent-ux-designer](https://github.com/bmad-code-org/bmad-method/tree/HEAD/skills/method/bmad-agent-ux-designer) | UX戦略、ブランドロゴキット、ビジュアルの方向性、ウェブサイトデザイン、UI監査を作成し、DESIGN.md、EXPERIENCE.md、BRAND.md の仕様書を出力します。 | 56.6k | 31.4k | 47 | [見る](https://ai-design-skills.linklyai.page/design-system/bmad-agent-ux-designer) |
+| [better-colors](https://github.com/jakubkrehel/skills/tree/HEAD/skills/better-colors) | 調色板の生成、セマンティックトークンの命名、形式間の変換、コントラストの測定によって配色システムを構築し、検証します。 | 14.1k | 51.1k | 46 | [見る](https://ai-design-skills.linklyai.page/design-system/better-colors) |
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 有名ブランドのウェブサイトから抽出した DESIGN.md ファイル。プロジェクトに入れるだけで、そのブランドの見た目を借りられます。 | 140k |  | 32 | [見る](https://ai-design-skills.linklyai.page/design-system/awesome-design-md) |
+| [expo-design-system](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-design-system) | Expo アプリのデザイントークンと再利用可能なコンポーネントを作成または拡張し、ハードコードされた色、余白、フォントのずれを監査します。 | 4.4k | 27.7k | 31 | [見る](https://ai-design-skills.linklyai.page/design-system/expo-design-system) |
+| [design.md](https://github.com/google-labs-code/design.md) | コーディングエージェントにビジュアルアイデンティティを記述するための Google のオープンフォーマットで、リンターとトークンのエクスポート機能を備えています。 | 30k |  | 14 | [見る](https://ai-design-skills.linklyai.page/design-system/design-md-spec) |
 
 ## アニメーションとモーション
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [review-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations) | Emil Kowalski のデザインエンジニアリング思想に基づく高い品質基準で、アニメーションとモーションのコードをレビューします。 | 65.2k | 381k | 81 |
-| [animate](https://github.com/emilkowalski/skills/tree/HEAD/skills/animate) | アニメーションを一から構築し、見え方の良し悪しを決める順序で判断を進めます。アニメーション自体の必要性、目的、使用するツール、その他の選択肢などを含みます。 | 65.2k | 297k | 80 |
-| [improve-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations) | 上級モーションアドバイザーとしてコードベースのアニメーションとモーションのコードを調査し、優先度付きの監査結果と、他のエージェント向けの自己完結型実装計画を作成します。 | 65.2k | 343k | 80 |
-| [slack-gif-creator](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) | Slack向けにサイズを調整し、検証済みのアニメーションGIFを作成します。 | 208k | 89.5k | 62 |
-| [gsap-core](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core) | GSAP公式のコアAPI向けスキルで、gsap.to()、from()、fromTo()、easing、duration、stagger、defaults、gsap.matchMedia()（レスポンシブ、prefers-reduced-motion）を扱います。 | 19.9k | 115k | 57 |
-| [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger) | GSAP公式のScrollTriggerスキルで、スクロール連動アニメーション、ピン留め（pinning）、scrub、トリガーを扱います。 | 19.9k | 110k | 55 |
-| [gsap-timeline](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline) | GSAP 公式のタイムライン用スキル。gsap.timeline()、position パラメータ、ネスト、再生制御を扱う。 | 19.9k | 106k | 55 |
-| [gsap-plugins](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-plugins) | GSAP プラグインを使ったコードの作成とレビューを助け、プラグインの登録、スクロール、Flip、Draggable、SVG、テキスト、イージング系プラグインに対応します。 | 19.9k | 102k | 45 |
-| [motion-design](https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design) | モーションデザインの原則を適用し、感情に訴えかけつつ技術的に確かなアニメーションとトランジションを作成します。 | 4.5k | 36.1k | 35 |
-| [interaction-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/interaction-design) | マイクロインタラクション、モーション、トランジション、ユーザーフィードバックのパターンを設計・実装し、UI操作をより分かりやすく応答性の高いものにする。 | 43.6k | 18.5k | 31 |
-| [expo-animation](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-animation) | UI スレッドで動く React Native と Expo のアニメーションを構築し、ジェスチャー、シート、画面遷移、触覚フィードバックを扱います。 | 4.4k | 26.3k | 31 |
-| [transitions](https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev) | Web アプリ向けの本番対応 CSS トランジション。 | 6.9k |  | 16 |
-| [design-motion-principles](https://github.com/kylezantos/design-motion-principles/tree/HEAD/skills/design-motion-principles) | 目的のあるUIモーションを構築し、既存のアニメーションにAI生成的な定型パターンがないか監査する。Emil Kowalski、Jakub Krehel、Jhey Tompkinsの視点を文脈に応じて重み付けする。 | 1.7k | 16.7k | 14 |
-| [microinteractions](https://github.com/wondelai/skills/tree/HEAD/microinteractions) | トグル、読み込み状態、フォーム検証などの小さな操作の細部を設計し、トリガー、ルール、フィードバック、ループとモードを整えます。 | 3.4k | 8.9k | 10 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [review-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/review-animations) | Emil Kowalski のデザインエンジニアリング思想に基づく高い品質基準で、アニメーションとモーションのコードをレビューします。 | 65.2k | 381k | 81 | [見る](https://ai-design-skills.linklyai.page/animation/review-animations) |
+| [animate](https://github.com/emilkowalski/skills/tree/HEAD/skills/animate) | アニメーションを一から構築し、見え方の良し悪しを決める順序で判断を進めます。アニメーション自体の必要性、目的、使用するツール、その他の選択肢などを含みます。 | 65.2k | 297k | 80 | [見る](https://ai-design-skills.linklyai.page/animation/animate) |
+| [improve-animations](https://github.com/emilkowalski/skills/tree/HEAD/skills/improve-animations) | 上級モーションアドバイザーとしてコードベースのアニメーションとモーションのコードを調査し、優先度付きの監査結果と、他のエージェント向けの自己完結型実装計画を作成します。 | 65.2k | 343k | 80 | [見る](https://ai-design-skills.linklyai.page/animation/improve-animations) |
+| [slack-gif-creator](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) | Slack向けにサイズを調整し、検証済みのアニメーションGIFを作成します。 | 208k | 89.5k | 62 | [見る](https://ai-design-skills.linklyai.page/animation/slack-gif-creator) |
+| [gsap-core](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core) | GSAP公式のコアAPI向けスキルで、gsap.to()、from()、fromTo()、easing、duration、stagger、defaults、gsap.matchMedia()（レスポンシブ、prefers-reduced-motion）を扱います。 | 19.9k | 115k | 57 | [見る](https://ai-design-skills.linklyai.page/animation/gsap-core) |
+| [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger) | GSAP公式のScrollTriggerスキルで、スクロール連動アニメーション、ピン留め（pinning）、scrub、トリガーを扱います。 | 19.9k | 110k | 55 | [見る](https://ai-design-skills.linklyai.page/animation/gsap-scrolltrigger) |
+| [gsap-timeline](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-timeline) | GSAP 公式のタイムライン用スキル。gsap.timeline()、position パラメータ、ネスト、再生制御を扱う。 | 19.9k | 106k | 55 | [見る](https://ai-design-skills.linklyai.page/animation/gsap-timeline) |
+| [gsap-plugins](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-plugins) | GSAP プラグインを使ったコードの作成とレビューを助け、プラグインの登録、スクロール、Flip、Draggable、SVG、テキスト、イージング系プラグインに対応します。 | 19.9k | 102k | 45 | [見る](https://ai-design-skills.linklyai.page/animation/gsap-plugins) |
+| [motion-design](https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design) | モーションデザインの原則を適用し、感情に訴えかけつつ技術的に確かなアニメーションとトランジションを作成します。 | 4.5k | 36.1k | 35 | [見る](https://ai-design-skills.linklyai.page/animation/motion-design) |
+| [interaction-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/interaction-design) | マイクロインタラクション、モーション、トランジション、ユーザーフィードバックのパターンを設計・実装し、UI操作をより分かりやすく応答性の高いものにする。 | 43.6k | 18.5k | 31 | [見る](https://ai-design-skills.linklyai.page/animation/interaction-design) |
+| [expo-animation](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-animation) | UI スレッドで動く React Native と Expo のアニメーションを構築し、ジェスチャー、シート、画面遷移、触覚フィードバックを扱います。 | 4.4k | 26.3k | 31 | [見る](https://ai-design-skills.linklyai.page/animation/expo-animation) |
+| [transitions](https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev) | Web アプリ向けの本番対応 CSS トランジション。 | 6.9k |  | 16 | [見る](https://ai-design-skills.linklyai.page/animation/transitions) |
+| [design-motion-principles](https://github.com/kylezantos/design-motion-principles/tree/HEAD/skills/design-motion-principles) | 目的のあるUIモーションを構築し、既存のアニメーションにAI生成的な定型パターンがないか監査する。Emil Kowalski、Jakub Krehel、Jhey Tompkinsの視点を文脈に応じて重み付けする。 | 1.7k | 16.7k | 14 | [見る](https://ai-design-skills.linklyai.page/animation/design-motion-principles) |
+| [microinteractions](https://github.com/wondelai/skills/tree/HEAD/microinteractions) | トグル、読み込み状態、フォーム検証などの小さな操作の細部を設計し、トリガー、ルール、フィードバック、ループとモードを整えます。 | 3.4k | 8.9k | 10 | [見る](https://ai-design-skills.linklyai.page/animation/microinteractions) |
 
 ## スライドとドキュメント
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) | PowerPoint ファイルを作成、読み取り、編集し、レイアウト、テンプレート、スピーカーノートに対応する。 | 208k | 278k | 81 |
-| [lark-slides](https://github.com/larksuite/cli/tree/HEAD/skills/lark-slides) | Feishu Slidesの資料を作成・編集し、ページの追加、削除、読み取り、部分的な差し替えに対応します。 | 18.4k | 461k | 58 |
-| [ppt](https://clawhub.ai/zhj7860/ppt) | 講演原稿を、ミニマルな単一ファイルの縦型 HTML プレゼンテーションに変換します。 |  | 10.8k (ClawHub) | 55 |
-| [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 編集可能なPPTXプレゼンテーションを生成し、スライドの視覚表現を再構築し、ネイティブテンプレートに内容を流し込み、既存のPPTXファイルを強化します。 | 84.4k | 27.4k | 47 |
-| [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一の HTML ファイルで横スワイプ式スライドを生成し、WebGL 背景、発表者ビュー、スピーカーノートを備えます。雑誌風とスイス風の2種類のスタイルがあります。 | 31.3k | 30.3k | 40 |
-| [powerpoint-pptx](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | PowerPoint プレゼンテーションの作成、確認、編集を支援し、レイアウト、テンプレート、プレースホルダー、ノート、グラフの信頼性と視覚的な品質確認を高めます。 |  | 58.9k (ClawHub) | 39 |
-| [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | 開発者向けに、Slidev を使い、Markdown、Vue コンポーネント、コードハイライト、アニメーション、インタラクティブ機能を備えたWebスライドを作成し、発表する。 | 49.8k | 14.9k | 38 |
-| [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | 科学論文や読書メモから、原典の図と発表者ノート付きの中国語学術PPTXを作成・改善します。 | 57.1k | 19.2k | 35 |
-| [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 編集可能な PPTX のプレゼンテーションやスライドを生成し、ページのビジュアルを再構築し、再利用可能な Brand/Style/Layout/Deck ワークスペースを作成する、AI駆動のプレゼンテーションワークフロー。 | 84.4k |  | 30 |
-| [html-ppt](https://github.com/lewislulu/html-ppt-skill) | 36 のテーマ、レイアウト、アニメーションを使った静的な HTML プレゼンテーションを作成し、キーボード操作と発表者モードに対応します。 | 9.4k | 22.4k | 27 |
-| [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Apple Keynote 品質のスライドを、画面ごとに1枚のカードで表示し、キーボードの左右キーで移動できるようにします。 | 112k | 3.2k | 23 |
-| [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一ファイルの HTML スライドを生成し、WebGL 背景とプレゼンター表示を備えます。スタイルは2種類あり、電子雑誌／電子インク風（セリフ体、暖色調）と Swiss International 風（サンセリフ体、グリッド）から選べます。 | 31.3k |  | 21 |
-| [html-slides](https://github.com/claude-office-skills/skills/tree/HEAD/html-slides) | reveal.js で HTML スライドを作成し、フラグメントアニメーション、発表者ノート、コードハイライト、テーマ設定を実現します。 | 616 | 21.7k | 17 |
-| [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 一から作成するか、PowerPoint ファイルを変換して、動きに富んだ見栄えの良い HTML プレゼンテーションを作成します。 | 34.4k |  | 15 |
-| [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 多様なスタイル、レイアウト、アニメーションに対応した、テンプレート駆動の専門的な静的 HTML プレゼンテーションを作成する。 | 9.4k |  | 11 |
-| [ppt-visual](https://github.com/claude-office-skills/skills/tree/HEAD/ppt-visual) | PowerPointのスライドについて、レイアウト、視覚的なコンセプト、配色、フォントの仕様を設計し、内容を伝わりやすくします。 | 616 | 13.7k | 11 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) | PowerPoint ファイルを作成、読み取り、編集し、レイアウト、テンプレート、スピーカーノートに対応する。 | 208k | 278k | 81 | [見る](https://ai-design-skills.linklyai.page/slides/pptx) |
+| [lark-slides](https://github.com/larksuite/cli/tree/HEAD/skills/lark-slides) | Feishu Slidesの資料を作成・編集し、ページの追加、削除、読み取り、部分的な差し替えに対応します。 | 18.4k | 461k | 58 | [見る](https://ai-design-skills.linklyai.page/slides/lark-slides) |
+| [ppt](https://clawhub.ai/zhj7860/ppt) | 講演原稿を、ミニマルな単一ファイルの縦型 HTML プレゼンテーションに変換します。 |  | 10.8k (ClawHub) | 55 | [見る](https://ai-design-skills.linklyai.page/slides/ppt) |
+| [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 編集可能なPPTXプレゼンテーションを生成し、スライドの視覚表現を再構築し、ネイティブテンプレートに内容を流し込み、既存のPPTXファイルを強化します。 | 84.4k | 27.4k | 47 | [見る](https://ai-design-skills.linklyai.page/slides/ppt-master) |
+| [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一の HTML ファイルで横スワイプ式スライドを生成し、WebGL 背景、発表者ビュー、スピーカーノートを備えます。雑誌風とスイス風の2種類のスタイルがあります。 | 31.3k | 30.3k | 40 | [見る](https://ai-design-skills.linklyai.page/slides/guizang-ppt-skill) |
+| [powerpoint-pptx](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | PowerPoint プレゼンテーションの作成、確認、編集を支援し、レイアウト、テンプレート、プレースホルダー、ノート、グラフの信頼性と視覚的な品質確認を高めます。 |  | 58.9k (ClawHub) | 39 | [見る](https://ai-design-skills.linklyai.page/slides/powerpoint-pptx) |
+| [slidev](https://github.com/slidevjs/slidev/tree/HEAD/skills/slidev) | 開発者向けに、Slidev を使い、Markdown、Vue コンポーネント、コードハイライト、アニメーション、インタラクティブ機能を備えたWebスライドを作成し、発表する。 | 49.8k | 14.9k | 38 | [見る](https://ai-design-skills.linklyai.page/slides/slidev) |
+| [nature-paper2ppt](https://github.com/yuan1z0825/nature-skills/tree/HEAD/skills/nature-paper2ppt) | 科学論文や読書メモから、原典の図と発表者ノート付きの中国語学術PPTXを作成・改善します。 | 57.1k | 19.2k | 35 | [見る](https://ai-design-skills.linklyai.page/slides/nature-paper2ppt) |
+| [ppt-master](https://github.com/hugohe3/ppt-master/tree/HEAD/skills/ppt-master) | 編集可能な PPTX のプレゼンテーションやスライドを生成し、ページのビジュアルを再構築し、再利用可能な Brand/Style/Layout/Deck ワークスペースを作成する、AI駆動のプレゼンテーションワークフロー。 | 84.4k |  | 30 | [見る](https://ai-design-skills.linklyai.page/slides/ppt-master) |
+| [html-ppt](https://github.com/lewislulu/html-ppt-skill) | 36 のテーマ、レイアウト、アニメーションを使った静的な HTML プレゼンテーションを作成し、キーボード操作と発表者モードに対応します。 | 9.4k | 22.4k | 27 | [見る](https://ai-design-skills.linklyai.page/slides/html-ppt) |
+| [ppt-keynote](https://github.com/nexu-io/open-design/tree/HEAD/skills/ppt-keynote) | Apple Keynote 品質のスライドを、画面ごとに1枚のカードで表示し、キーボードの左右キーで移動できるようにします。 | 112k | 3.2k | 23 | [見る](https://ai-design-skills.linklyai.page/slides/ppt-keynote) |
+| [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一ファイルの HTML スライドを生成し、WebGL 背景とプレゼンター表示を備えます。スタイルは2種類あり、電子雑誌／電子インク風（セリフ体、暖色調）と Swiss International 風（サンセリフ体、グリッド）から選べます。 | 31.3k |  | 21 | [見る](https://ai-design-skills.linklyai.page/slides/guizang-ppt-skill) |
+| [html-slides](https://github.com/claude-office-skills/skills/tree/HEAD/html-slides) | reveal.js で HTML スライドを作成し、フラグメントアニメーション、発表者ノート、コードハイライト、テーマ設定を実現します。 | 616 | 21.7k | 17 | [見る](https://ai-design-skills.linklyai.page/slides/html-slides) |
+| [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 一から作成するか、PowerPoint ファイルを変換して、動きに富んだ見栄えの良い HTML プレゼンテーションを作成します。 | 34.4k |  | 15 | [見る](https://ai-design-skills.linklyai.page/slides/frontend-slides) |
+| [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 多様なスタイル、レイアウト、アニメーションに対応した、テンプレート駆動の専門的な静的 HTML プレゼンテーションを作成する。 | 9.4k |  | 11 | [見る](https://ai-design-skills.linklyai.page/slides/html-ppt) |
+| [ppt-visual](https://github.com/claude-office-skills/skills/tree/HEAD/ppt-visual) | PowerPointのスライドについて、レイアウト、視覚的なコンセプト、配色、フォントの仕様を設計し、内容を伝わりやすくします。 | 616 | 13.7k | 11 | [見る](https://ai-design-skills.linklyai.page/slides/ppt-visual) |
 
 ## 図解とフローチャート
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [archify](https://github.com/tt-a1i/archify/tree/HEAD/archify) | アーキテクチャ、シーケンス、ERD、タイムラインなどの図を検証済みの単体 HTML として作成し、リポジトリの結合度も分析します。 | 110k | 204k | 67 |
-| [json-canvas](https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas) | JSON Canvas ファイル（.canvas）を作成・編集し、ノード、エッジ、グループ、接続を扱えるようにします。 | 58.6k | 83.6k | 60 |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design) | ブランド仕様のアーキテクチャ図、アーキテクチャ差分図、IT現状図、フローチャート、シーケンス図、状態遷移図、ER／データモデル図、ステップ図、タイムライン、git グラフ、スイムレーン図、象限図を作成する。 | 81.9k | 45.3k | 54 |
-| [anatomy](https://github.com/wheresryan22/anatomy) | 技術的な概念を、実際の機械の動く部品で説明する、詳細でインタラクティブな等角投影 SVG 図を作成します。 | 31.4k | 46.4k | 46 |
-| [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | 自然言語の説明から、フローチャート、マインドマップ、アーキテクチャ図などの Excalidraw 図を生成し、.excalidraw ファイルとして出力します。 | 42.1k | 35.4k | 41 |
-| [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | 図の生成と編集を、mcp-diagram-generator サーバー経由で行います。 |  | 32.7k (ClawHub) | 35 |
-| [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | draw.io/diagrams.net の図を作成・編集し、編集可能な `.drawio` ファイルとして出力する。 | 11.3k | 9.6k | 23 |
-| [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | オフラインで開ける静的な D3 のプルリクエスト解説サイトを生成し、4 つの切り替え可能なキャンバス表示で審査者の理解を助けます。 | 779 | 29.3k | 20 |
-| [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 正確な SVG 技術図を作成し、PNG またはオフライン HTML として書き出し、対応する意味的 SVG を GIF にアニメーション化します。 | 12.2k |  | 19 |
-| [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | ラベル付きの箱だけでなく、関係や流れを視覚的に示す .excalidraw JSON ダイアグラムを生成します。 | 5.4k | 9.4k | 10 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [archify](https://github.com/tt-a1i/archify/tree/HEAD/archify) | アーキテクチャ、シーケンス、ERD、タイムラインなどの図を検証済みの単体 HTML として作成し、リポジトリの結合度も分析します。 | 110k | 204k | 67 | [見る](https://ai-design-skills.linklyai.page/diagrams/archify) |
+| [json-canvas](https://github.com/obsidianmd/obsidian-skills/tree/HEAD/plugins/obsidian/skills/json-canvas) | JSON Canvas ファイル（.canvas）を作成・編集し、ノード、エッジ、グループ、接続を扱えるようにします。 | 58.6k | 83.6k | 60 | [見る](https://ai-design-skills.linklyai.page/diagrams/json-canvas) |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/HEAD/skills/diagram-design) | ブランド仕様のアーキテクチャ図、アーキテクチャ差分図、IT現状図、フローチャート、シーケンス図、状態遷移図、ER／データモデル図、ステップ図、タイムライン、git グラフ、スイムレーン図、象限図を作成する。 | 81.9k | 45.3k | 54 | [見る](https://ai-design-skills.linklyai.page/diagrams/diagram-design) |
+| [anatomy](https://github.com/wheresryan22/anatomy) | 技術的な概念を、実際の機械の動く部品で説明する、詳細でインタラクティブな等角投影 SVG 図を作成します。 | 31.4k | 46.4k | 46 | [見る](https://ai-design-skills.linklyai.page/diagrams/anatomy) |
+| [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | 自然言語の説明から、フローチャート、マインドマップ、アーキテクチャ図などの Excalidraw 図を生成し、.excalidraw ファイルとして出力します。 | 42.1k | 35.4k | 41 | [見る](https://ai-design-skills.linklyai.page/diagrams/excalidraw-diagram-generator) |
+| [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | 図の生成と編集を、mcp-diagram-generator サーバー経由で行います。 |  | 32.7k (ClawHub) | 35 | [見る](https://ai-design-skills.linklyai.page/diagrams/diagram-generator) |
+| [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | draw.io/diagrams.net の図を作成・編集し、編集可能な `.drawio` ファイルとして出力する。 | 11.3k | 9.6k | 23 | [見る](https://ai-design-skills.linklyai.page/diagrams/drawio-skill) |
+| [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | オフラインで開ける静的な D3 のプルリクエスト解説サイトを生成し、4 つの切り替え可能なキャンバス表示で審査者の理解を助けます。 | 779 | 29.3k | 20 | [見る](https://ai-design-skills.linklyai.page/diagrams/pr-walkthrough) |
+| [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 正確な SVG 技術図を作成し、PNG またはオフライン HTML として書き出し、対応する意味的 SVG を GIF にアニメーション化します。 | 12.2k |  | 19 | [見る](https://ai-design-skills.linklyai.page/diagrams/fireworks-tech-graph) |
+| [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | ラベル付きの箱だけでなく、関係や流れを視覚的に示す .excalidraw JSON ダイアグラムを生成します。 | 5.4k | 9.4k | 10 | [見る](https://ai-design-skills.linklyai.page/diagrams/excalidraw-diagram) |
 
 ## 画像・ポスター・ロゴ
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [canvas-design](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) | 書かれたデザイン哲学をもとに、ポスターやビジュアルアートをPNGまたはPDF形式で作成します。 | 208k | 153k | 69 |
-| [algorithmic-art](https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art) | p5.js を使い、シードで再現できる乱数と対話型パラメータによるアルゴリズムアートを作成します。 | 208k | 105k | 64 |
-| [higgsfield-product-photoshoot](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot) | Higgsfield の商品撮影プロンプト強化機能を使い、GPT Image 2 / gpt_image_2 でブランド品質の商品画像を生成する。外部サービスのアカウントが必要です。 | 2.2k | 265k | 56 |
-| [higgsfield-youtube-thumbnail](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail) | Higgsfield CLI を使って、クリック率の高い YouTube サムネイルと縦型動画のカバーを作成します。外部サービスのアカウントが必要です。 | 2.2k | 170k | 55 |
-| [banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/banner-design) | SNS、広告、Webサイトのヒーローセクション、印刷物向けのバナーを、複数のアートディレクション案と、提供された素材または生成した素材を用いてデザインします。 | 163k | 67.7k | 55 |
-| [baoyu-image-gen](https://github.com/jimliu/baoyu-skills/tree/HEAD/skills/baoyu-image-gen) | 複数のAIプロバイダーを使って画像を生成し、参考画像、アスペクト比、保存済みプロンプトファイルからの一括生成に対応します。外部サービスのアカウントが必要です。 | 28.4k | 35.2k | 41 |
-| [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic) | 21種類のレイアウトと22種類のビジュアルスタイルを使い、専門的なインフォグラフィックを生成します。 | 28.4k | 34.6k | 41 |
-| [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image) | 記事のカバー画像を、種類・配色・描画・文字・雰囲気の5つの次元で生成し、11種のカラーパレットと7種の描画スタイルを組み合わせます。 | 28.4k | 33.5k | 40 |
-| [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator) | 記事の構造を分析し、視覚的な補助が必要な箇所を特定して、Type × Style × Palette の三次元アプローチでイラストを生成します。 | 28.4k | 33.3k | 40 |
-| [story-cover](https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover) | 書名と筆名を入れ、ジャンルと投稿先サイズに合わせた小説の表紙プロンプトと表紙画像を作成します。 | 9.4k | 20.2k | 32 |
-| [poster-hero](https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero) | 強い視覚的インパクトを持つ、縦長のポスターまたはMoments風のシェア画像。 | 112k | 3.3k | 23 |
-| [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 適切なモデルの選択、より効果的なプロンプトの作成、スタイル制御により、AI画像の生成と編集を改善します。 |  | 13.7k (ClawHub) | 19 |
-| [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | ロゴおよびブランドマークのデザイン、ブリーフから制作用ファイルまで。 | 9.3k |  | 13 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [canvas-design](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) | 書かれたデザイン哲学をもとに、ポスターやビジュアルアートをPNGまたはPDF形式で作成します。 | 208k | 153k | 69 | [見る](https://ai-design-skills.linklyai.page/images/canvas-design) |
+| [algorithmic-art](https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art) | p5.js を使い、シードで再現できる乱数と対話型パラメータによるアルゴリズムアートを作成します。 | 208k | 105k | 64 | [見る](https://ai-design-skills.linklyai.page/images/algorithmic-art) |
+| [higgsfield-product-photoshoot](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-product-photoshoot) | Higgsfield の商品撮影プロンプト強化機能を使い、GPT Image 2 / gpt_image_2 でブランド品質の商品画像を生成する。外部サービスのアカウントが必要です。 | 2.2k | 265k | 56 | [見る](https://ai-design-skills.linklyai.page/images/higgsfield-product-photoshoot) |
+| [higgsfield-youtube-thumbnail](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail) | Higgsfield CLI を使って、クリック率の高い YouTube サムネイルと縦型動画のカバーを作成します。外部サービスのアカウントが必要です。 | 2.2k | 170k | 55 | [見る](https://ai-design-skills.linklyai.page/images/higgsfield-youtube-thumbnail) |
+| [banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/.claude/skills/banner-design) | SNS、広告、Webサイトのヒーローセクション、印刷物向けのバナーを、複数のアートディレクション案と、提供された素材または生成した素材を用いてデザインします。 | 163k | 67.7k | 55 | [見る](https://ai-design-skills.linklyai.page/images/banner-design) |
+| [baoyu-image-gen](https://github.com/jimliu/baoyu-skills/tree/HEAD/skills/baoyu-image-gen) | 複数のAIプロバイダーを使って画像を生成し、参考画像、アスペクト比、保存済みプロンプトファイルからの一括生成に対応します。外部サービスのアカウントが必要です。 | 28.4k | 35.2k | 41 | [見る](https://ai-design-skills.linklyai.page/images/baoyu-image-gen) |
+| [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic) | 21種類のレイアウトと22種類のビジュアルスタイルを使い、専門的なインフォグラフィックを生成します。 | 28.4k | 34.6k | 41 | [見る](https://ai-design-skills.linklyai.page/images/baoyu-infographic) |
+| [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image) | 記事のカバー画像を、種類・配色・描画・文字・雰囲気の5つの次元で生成し、11種のカラーパレットと7種の描画スタイルを組み合わせます。 | 28.4k | 33.5k | 40 | [見る](https://ai-design-skills.linklyai.page/images/baoyu-cover-image) |
+| [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator) | 記事の構造を分析し、視覚的な補助が必要な箇所を特定して、Type × Style × Palette の三次元アプローチでイラストを生成します。 | 28.4k | 33.3k | 40 | [見る](https://ai-design-skills.linklyai.page/images/baoyu-article-illustrator) |
+| [story-cover](https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover) | 書名と筆名を入れ、ジャンルと投稿先サイズに合わせた小説の表紙プロンプトと表紙画像を作成します。 | 9.4k | 20.2k | 32 | [見る](https://ai-design-skills.linklyai.page/images/story-cover) |
+| [poster-hero](https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero) | 強い視覚的インパクトを持つ、縦長のポスターまたはMoments風のシェア画像。 | 112k | 3.3k | 23 | [見る](https://ai-design-skills.linklyai.page/images/poster-hero) |
+| [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 適切なモデルの選択、より効果的なプロンプトの作成、スタイル制御により、AI画像の生成と編集を改善します。 |  | 13.7k (ClawHub) | 19 | [見る](https://ai-design-skills.linklyai.page/images/image-generation) |
+| [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | ロゴおよびブランドマークのデザイン、ブリーフから制作用ファイルまで。 | 9.3k |  | 13 | [見る](https://ai-design-skills.linklyai.page/images/logo-design-skill) |
 
 ## 動画
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [hyperframes](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes) | HTML で記述された動画の作成、編集、レンダリングを行い、公開用映像、解説動画、字幕、グラフ、タイトルカードに対応する。 | 102k | 1.9M | 96 |
-| [slideshow](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow) | ライブ発表用の HyperFrames スライドショーを作成し、段階的な表示、ホットスポット、発表者モードを提供します。 | 102k | 661k | 90 |
-| [style-sampling](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling) | 実績のある HyperFrames スタイルで、コラージュ、金融、科学解説などの新しい動画を作成します。外部サービスのアカウントが必要です。 | 102k | 427k | 89 |
-| [figma](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma) | Figma のアセット、ブランドトークン、絵コンテのフレームを HyperFrames の動画に取り込みます。外部サービスのアカウントが必要です。 | 102k | 568k | 88 |
-| [remotion-best-practices](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices) | React で動画を作成するための Remotion スキルの入口です。 | 9.3k | 1.1M | 81 |
-| [remotion-render](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render) | Remotion の動画、静止画、または編集可能なタイムラインを書き出します。外部サービスのアカウントが必要です。 | 9.3k | 579k | 78 |
-| [remotion-captions](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions) | Remotion動画の字幕を文字起こし、表示、アニメーション化します。 | 9.3k | 575k | 78 |
-| [remotion-create](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create) | 新しい Remotion の動画プロジェクトを開始します。 | 9.3k | 575k | 77 |
-| [remotion](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion) | Remotion を使い、Stitch プロジェクトから滑らかなトランジション、ズーム、テキストオーバーレイ付きのウォークスルー動画を生成する。 | 18k | 47.9k | 49 |
-| [video](https://clawhub.ai/coreyhaines31/skills/video) | AI生成モデル、AIアバター、Remotion や Hyperframes などのプログラム型フレームワークを使ったマーケティング動画の制作を支援します。 |  | 109k (ClawHub) | 45 |
-| [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | Remotion と React でプログラムから動画を作成するためのルールを提供し、アニメーション、レンダリング、字幕、グラフ、メディア処理を扱います。 |  | 24k (ClawHub) | 26 |
-| [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | OpenMotion で動画を作成・編集し、OpenGame でブラウザで遊べるゲームを構築します。外部サービスのアカウントが必要です。 | 19.8k |  | 22 |
-| [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 美術指導に基づく短編アニメーションと解説動画を作成し、テスト済みの36種類のスタイル、16の転用可能なレシピ、ローカルレンダリングを提供します。 | 8.7k |  | 16 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [hyperframes](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/hyperframes) | HTML で記述された動画の作成、編集、レンダリングを行い、公開用映像、解説動画、字幕、グラフ、タイトルカードに対応する。 | 102k | 1.9M | 96 | [見る](https://ai-design-skills.linklyai.page/video/hyperframes) |
+| [slideshow](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/slideshow) | ライブ発表用の HyperFrames スライドショーを作成し、段階的な表示、ホットスポット、発表者モードを提供します。 | 102k | 661k | 90 | [見る](https://ai-design-skills.linklyai.page/video/slideshow) |
+| [style-sampling](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/style-sampling) | 実績のある HyperFrames スタイルで、コラージュ、金融、科学解説などの新しい動画を作成します。外部サービスのアカウントが必要です。 | 102k | 427k | 89 | [見る](https://ai-design-skills.linklyai.page/video/style-sampling) |
+| [figma](https://github.com/heygen-com/hyperframes/tree/HEAD/skills/figma) | Figma のアセット、ブランドトークン、絵コンテのフレームを HyperFrames の動画に取り込みます。外部サービスのアカウントが必要です。 | 102k | 568k | 88 | [見る](https://ai-design-skills.linklyai.page/video/figma) |
+| [remotion-best-practices](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-best-practices) | React で動画を作成するための Remotion スキルの入口です。 | 9.3k | 1.1M | 81 | [見る](https://ai-design-skills.linklyai.page/video/remotion-best-practices) |
+| [remotion-render](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-render) | Remotion の動画、静止画、または編集可能なタイムラインを書き出します。外部サービスのアカウントが必要です。 | 9.3k | 579k | 78 | [見る](https://ai-design-skills.linklyai.page/video/remotion-render) |
+| [remotion-captions](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-captions) | Remotion動画の字幕を文字起こし、表示、アニメーション化します。 | 9.3k | 575k | 78 | [見る](https://ai-design-skills.linklyai.page/video/remotion-captions) |
+| [remotion-create](https://github.com/remotion-dev/skills/tree/HEAD/skills/remotion-create) | 新しい Remotion の動画プロジェクトを開始します。 | 9.3k | 575k | 77 | [見る](https://ai-design-skills.linklyai.page/video/remotion-create) |
+| [remotion](https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/remotion) | Remotion を使い、Stitch プロジェクトから滑らかなトランジション、ズーム、テキストオーバーレイ付きのウォークスルー動画を生成する。 | 18k | 47.9k | 49 | [見る](https://ai-design-skills.linklyai.page/video/remotion) |
+| [video](https://clawhub.ai/coreyhaines31/skills/video) | AI生成モデル、AIアバター、Remotion や Hyperframes などのプログラム型フレームワークを使ったマーケティング動画の制作を支援します。 |  | 109k (ClawHub) | 45 | [見る](https://ai-design-skills.linklyai.page/video/video) |
+| [remotion-video-toolkit](https://clawhub.ai/shreefentsar/skills/remotion-video-toolkit) | Remotion と React でプログラムから動画を作成するためのルールを提供し、アニメーション、レンダリング、字幕、グラフ、メディア処理を扱います。 |  | 24k (ClawHub) | 26 | [見る](https://ai-design-skills.linklyai.page/video/remotion-video-toolkit) |
+| [openmotion](https://github.com/nexu-io/openmotion/tree/HEAD/skills/openmotion) | OpenMotion で動画を作成・編集し、OpenGame でブラウザで遊べるゲームを構築します。外部サービスのアカウントが必要です。 | 19.8k |  | 22 | [見る](https://ai-design-skills.linklyai.page/video/openmotion) |
+| [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 美術指導に基づく短編アニメーションと解説動画を作成し、テスト済みの36種類のスタイル、16の転用可能なレシピ、ローカルレンダリングを提供します。 | 8.7k |  | 16 | [見る](https://ai-design-skills.linklyai.page/video/huashu-art-motion) |
 
 ## Apple スタイルとモバイル UI
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [apple-design](https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design) | Appleのインターフェース設計と、なめらかで物理的なモーションの考え方をWeb向けに翻訳したものです。 | 65.2k | 378k | 81 |
-| [mobile-ios-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/mobile-ios-design) | Apple の Human Interface Guidelines に沿った、SwiftUI によるネイティブ iOS インターフェースの構築を支援します。 | 43.6k | 26.2k | 34 |
-| [swiftui-expert-skill](https://github.com/avdlee/swiftui-agent-skill/tree/HEAD/skills/swiftui-expert-skill) | iOS および macOS 向け SwiftUI コードの作成、レビュー、リファクタリングを支援し、状態管理、レイアウト、パフォーマンス、アニメーション、API 移行を扱います。 | 4k | 38.4k | 33 |
-| [mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | 実績のある UI/UX の原則に基づき、タイポグラフィ、余白、配色を整えたモバイルアプリの画面、フロー、コンポーネントの設計を支援します。 | 706 | 15.5k | 19 |
-| [ios-hig-design](https://github.com/wondelai/skills/tree/HEAD/ios-hig-design) | Apple Human Interface Guidelines に沿って、レイアウト、ナビゲーション、タイポグラフィ、色、コントロールを整え、ネイティブな iOS 画面を改善します。 | 3.4k | 10.6k | 12 |
-| [appllama-app-design-skill](https://github.com/appllama/appllama-skills/tree/HEAD/skills/appllama-app-design-skill) | プラットフォームの慣例、ナビゲーションの規則、モーション設計に沿って、ネイティブらしい Expo および React Native のアプリ画面の構築を支援します。 | 6.1k | 7.9k | 11 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [apple-design](https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design) | Appleのインターフェース設計と、なめらかで物理的なモーションの考え方をWeb向けに翻訳したものです。 | 65.2k | 378k | 81 | [見る](https://ai-design-skills.linklyai.page/apple/apple-design) |
+| [mobile-ios-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/mobile-ios-design) | Apple の Human Interface Guidelines に沿った、SwiftUI によるネイティブ iOS インターフェースの構築を支援します。 | 43.6k | 26.2k | 34 | [見る](https://ai-design-skills.linklyai.page/apple/mobile-ios-design) |
+| [swiftui-expert-skill](https://github.com/avdlee/swiftui-agent-skill/tree/HEAD/skills/swiftui-expert-skill) | iOS および macOS 向け SwiftUI コードの作成、レビュー、リファクタリングを支援し、状態管理、レイアウト、パフォーマンス、アニメーション、API 移行を扱います。 | 4k | 38.4k | 33 | [見る](https://ai-design-skills.linklyai.page/apple/swiftui-expert-skill) |
+| [mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | 実績のある UI/UX の原則に基づき、タイポグラフィ、余白、配色を整えたモバイルアプリの画面、フロー、コンポーネントの設計を支援します。 | 706 | 15.5k | 19 | [見る](https://ai-design-skills.linklyai.page/apple/mobile-app-ui-design) |
+| [ios-hig-design](https://github.com/wondelai/skills/tree/HEAD/ios-hig-design) | Apple Human Interface Guidelines に沿って、レイアウト、ナビゲーション、タイポグラフィ、色、コントロールを整え、ネイティブな iOS 画面を改善します。 | 3.4k | 10.6k | 12 | [見る](https://ai-design-skills.linklyai.page/apple/ios-hig-design) |
+| [appllama-app-design-skill](https://github.com/appllama/appllama-skills/tree/HEAD/skills/appllama-app-design-skill) | プラットフォームの慣例、ナビゲーションの規則、モーション設計に沿って、ネイティブらしい Expo および React Native のアプリ画面の構築を支援します。 | 6.1k | 7.9k | 11 | [見る](https://ai-design-skills.linklyai.page/apple/appllama-app-design-skill) |
 
 ## グラフとデータ可視化
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [data-visualization](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/data-visualization) | グラフの種類の選択、Python による描画コード、デザインとアクセシビリティの実践方法を示し、データ可視化をより分かりやすくします。 | 38k | 16.7k | 29 |
-| [frame-data-chart-nyt](https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt) | NYT編集局のタイポグラフィ、段階的に現れるアニメーション、編集品質のチャート（折れ線、棒、範囲帯）。 | 112k | 3k | 22 |
-| [build-dashboard](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/build-dashboard) | グラフ、フィルター、並べ替え可能な表を備えた自己完結型のインタラクティブな HTML ダッシュボードを作成し、ブラウザで直接開けるようにします。 | 38k | 10.4k | 22 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [data-visualization](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/data-visualization) | グラフの種類の選択、Python による描画コード、デザインとアクセシビリティの実践方法を示し、データ可視化をより分かりやすくします。 | 38k | 16.7k | 29 | [見る](https://ai-design-skills.linklyai.page/dataviz/data-visualization) |
+| [frame-data-chart-nyt](https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt) | NYT編集局のタイポグラフィ、段階的に現れるアニメーション、編集品質のチャート（折れ線、棒、範囲帯）。 | 112k | 3k | 22 | [見る](https://ai-design-skills.linklyai.page/dataviz/frame-data-chart-nyt) |
+| [build-dashboard](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/build-dashboard) | グラフ、フィルター、並べ替え可能な表を備えた自己完結型のインタラクティブな HTML ダッシュボードを作成し、ブラウザで直接開けるようにします。 | 38k | 10.4k | 22 | [見る](https://ai-design-skills.linklyai.page/dataviz/build-dashboard) |
 
 ## 3D とモデリング
 
-| スキル | できること | スター | インストール | 人気度 |
-| --- | --- | ---: | ---: | ---: |
-| [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/godot/godot-3d-essentials) | Godot 4.7 の3Dシーンにカメラ、ライト、環境、マテリアル、GridMap を設定し、ヘッドレスで暗い表示や見えないメッシュを確認します。 | 15.1k | 22.5k | 37 |
-| [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 3D CADの参数化部品、アセンブリ、機構、2D切断プロファイルを設計・編集し、build123d Pythonで記述してtext-to-cadビューアにライブ表示する。 | 28.7k | 16.5k | 36 |
-| [threejs-gltf-loading](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-gltf-loading) | three.js で glTF・GLB モデルを読み込み、DRACO・Meshopt・KTX2 デコーダーを設定して、そのアニメーションを再生します。 | 15.1k | 20.7k | 36 |
-| [threejs-scene-setup](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-scene-setup) | 素の three.js r187 シーンを構成し、import map、カメラ、レンダラー、描画ループ、リサイズ、OrbitControls を整え、黒い画面の不具合を直します。 | 15.1k | 20.6k | 36 |
-| [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) | WebGLまたはWebGPU上のthree.jsシーンに、キーフレーム、スケルタル、モーフターゲットのアニメーション、手続き型モーション、クリップのブレンドを追加します。 | 5.2k | 44.3k | 35 |
-| [threejs-fundamentals](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals) | Three.js のシーン構築の基礎を整え、WebGL または WebGPU 上で霧、カメラ、トーンマッピング、アニメーションループ、オブジェクト階層、変換を扱えるようにします。 | 5.2k | 40.9k | 35 |
-| [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | three.js 向けにカスタム GLSL の頂点・フラグメントシェーダーを作成し、uniform、varying、インスタンシング、WebGPU 上の TSL ノードマテリアルを扱います。 | 5.2k | 38.2k | 34 |
-| [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | three.js のマテリアルの選択と設定を助け、アンリット、PBR、トゥーン、点と線のマテリアルに加え、WebGPU のノードマテリアルと TSL による同等の記述を扱います。 | 5.2k | 37.5k | 33 |
-| [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | three.js r187 のシーンに標準・物理・アンリット材質、ライト、影、HDR環境光、トーンマッピングを設定し、表面を正しく見せます。 | 15.1k | 20.6k | 31 |
-| [img2threejs](https://github.com/img2threejs/img2threejs) | 参考画像を、ジェネレーター、Blender によるクリーンアップ、ホストモデルとの類似性レビューを経て、テクスチャ付き GLB に変換する。 | 23.2k | 4k | 26 |
-| [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | 編集モード、モディファイア、コレクション、精密モデリング、シーン整理に対応する中核的な Blender モデリングの専門スキル。 | 7.5k |  | 9 |
+| スキル | できること | スター | インストール | 人気度 | プレビュー |
+| --- | --- | ---: | ---: | ---: | --- |
+| [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/godot/godot-3d-essentials) | Godot 4.7 の3Dシーンにカメラ、ライト、環境、マテリアル、GridMap を設定し、ヘッドレスで暗い表示や見えないメッシュを確認します。 | 15.1k | 22.5k | 37 | [見る](https://ai-design-skills.linklyai.page/3d/godot-3d-essentials) |
+| [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 3D CADの参数化部品、アセンブリ、機構、2D切断プロファイルを設計・編集し、build123d Pythonで記述してtext-to-cadビューアにライブ表示する。 | 28.7k | 16.5k | 36 | [見る](https://ai-design-skills.linklyai.page/3d/cad) |
+| [threejs-gltf-loading](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-gltf-loading) | three.js で glTF・GLB モデルを読み込み、DRACO・Meshopt・KTX2 デコーダーを設定して、そのアニメーションを再生します。 | 15.1k | 20.7k | 36 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-gltf-loading) |
+| [threejs-scene-setup](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-scene-setup) | 素の three.js r187 シーンを構成し、import map、カメラ、レンダラー、描画ループ、リサイズ、OrbitControls を整え、黒い画面の不具合を直します。 | 15.1k | 20.6k | 36 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-scene-setup) |
+| [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) | WebGLまたはWebGPU上のthree.jsシーンに、キーフレーム、スケルタル、モーフターゲットのアニメーション、手続き型モーション、クリップのブレンドを追加します。 | 5.2k | 44.3k | 35 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-animation) |
+| [threejs-fundamentals](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals) | Three.js のシーン構築の基礎を整え、WebGL または WebGPU 上で霧、カメラ、トーンマッピング、アニメーションループ、オブジェクト階層、変換を扱えるようにします。 | 5.2k | 40.9k | 35 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-fundamentals) |
+| [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | three.js 向けにカスタム GLSL の頂点・フラグメントシェーダーを作成し、uniform、varying、インスタンシング、WebGPU 上の TSL ノードマテリアルを扱います。 | 5.2k | 38.2k | 34 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-shaders) |
+| [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | three.js のマテリアルの選択と設定を助け、アンリット、PBR、トゥーン、点と線のマテリアルに加え、WebGPU のノードマテリアルと TSL による同等の記述を扱います。 | 5.2k | 37.5k | 33 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-materials) |
+| [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | three.js r187 のシーンに標準・物理・アンリット材質、ライト、影、HDR環境光、トーンマッピングを設定し、表面を正しく見せます。 | 15.1k | 20.6k | 31 | [見る](https://ai-design-skills.linklyai.page/3d/threejs-materials-lighting) |
+| [img2threejs](https://github.com/img2threejs/img2threejs) | 参考画像を、ジェネレーター、Blender によるクリーンアップ、ホストモデルとの類似性レビューを経て、テクスチャ付き GLB に変換する。 | 23.2k | 4k | 26 | [見る](https://ai-design-skills.linklyai.page/3d/img2threejs) |
+| [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | 編集モード、モディファイア、コレクション、精密モデリング、シーン整理に対応する中核的な Blender モデリングの専門スキル。 | 7.5k |  | 9 | [見る](https://ai-design-skills.linklyai.page/3d/blender) |
 
 <sub>スター数とインストール数は毎週更新しています。最終更新：2026-12-14。</sub>
 <!-- LIST:END -->
