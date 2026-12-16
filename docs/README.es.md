@@ -1,12 +1,16 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Skills de diseño para Claude Code, Codex, Cursor y otros agentes de IA, de cualquier autor, ordenadas según cuántas personas las instalan y actualizadas cada semana.
+> Encuentra la skill de diseño que necesitas para Claude Code, Codex o Cursor. Prueba una demo antes de instalarla.
 
 [![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#cómo-se-mantiene-esta-lista) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | **Español** | [Français](README.fr.md) | [Русский](README.ru.md)
 
-Por su cuenta, un agente le da a cada página el mismo aspecto: Inter, un degradado morado, un hero centrado y tres tarjetas en fila. Una skill de diseño es un archivo `SKILL.md` que le da al agente reglas, referencias y una forma de revisar su propio trabajo. Esta lista cubre 11 tipos de trabajo, desde sitios web y presentaciones hasta diagramas, video y 3D. Cada entrada muestra sus estrellas de GitHub y su número de instalaciones. Se recopilan nuevas skills y se actualizan los números cada semana. Las reglas sobre qué entra están escritas más abajo, y las skills que revisamos pero dejamos fuera están listadas con los motivos en `data/candidates.json`.
+Cambia el estilo de una [página de destino](https://ai-design-skills.linklyai.page/frontend/frontend-design), recorre una [presentación](https://ai-design-skills.linklyai.page/slides/frontend-slides) o ajusta el acabado de un [modelo 3D](https://ai-design-skills.linklyai.page/3d/threejs-materials). Cada demo incluye un ejemplo de prompt y el comando de instalación.
+
+Entre decenas de miles de skills, seleccionamos unas pocas por categoría mediante filtros automáticos y revisión humana. La lista abarca 11 categorías de diseño, desde sitios web y presentaciones hasta diagramas, vídeos y 3D. La actualizamos cada semana.
+
+**[Explora las demos interactivas](https://ai-design-skills.linklyai.page/)**
 
 ## Cómo instalar una skill
 

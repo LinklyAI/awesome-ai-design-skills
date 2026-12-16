@@ -1,12 +1,16 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 适用于 Claude Code、Codex、Cursor 和其他 AI 智能体的设计技能，不限作者，按安装人数排名，每周更新。
+> 为 Claude Code、Codex 或 Cursor 挑选设计技能。安装前，先看看它能做出什么。
 
 [![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#维护方式) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
 
 [English](../README.md) | **简体中文** | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
-如果不加干预，智能体会把每个页面都做成同一个样子：Inter 字体、紫色渐变、居中的首屏主视觉，以及一排三张卡片。设计技能是一个 `SKILL.md` 文件，用来为智能体提供规则、参考资料以及检查自身成果的方法。这份列表涵盖 11 类工作，从网站和幻灯片到图表、视频和 3D。每个条目都显示了其 GitHub 星标数和安装量。每周都会收录新技能并刷新数据。收录规则写在下方，而我们查看过但未收录的技能及其原因都列在 `data/candidates.json` 中。
+给[落地页](https://ai-design-skills.linklyai.page/frontend/frontend-design)换一种风格，翻看一套[幻灯片](https://ai-design-skills.linklyai.page/slides/frontend-slides)，或给 [3D 模型](https://ai-design-skills.linklyai.page/3d/threejs-materials)换种材质。每个演示都附有示例提示词和安装命令。
+
+数万个技能，怎么挑？我们结合自动筛选和人工评审，为每个类别精选几款值得一试的技能。清单涵盖网站、幻灯片、图表、视频和 3D 等 11 类设计工作，每周更新。
+
+**[查看交互演示](https://ai-design-skills.linklyai.page/)**
 
 ## 如何安装技能
 

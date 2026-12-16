@@ -1,12 +1,16 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Дизайн-скиллы для Claude Code, Codex, Cursor и других ИИ-агентов от любых авторов, отсортированные по числу установок и обновляемые каждую неделю.
+> Подберите дизайн-скилл для Claude Code, Codex или Cursor. Посмотрите, что он умеет, ещё до установки.
 
 [![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#как-поддерживается-список) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | **Русский**
 
-Предоставленный самому себе, агент придает каждой странице одинаковый вид: Inter, фиолетовый градиент, выровненный по центру хиро-блок и три карточки в ряд. Дизайн-скилл представляет собой файл `SKILL.md`, который дает агенту правила, референсы и способ проверять свою работу. Этот список охватывает 11 видов задач, от сайтов и слайдов до диаграмм, видео и 3D. Для каждой записи указаны звезды на GitHub и число установок. Новые скиллы собираются, а цифры обновляются каждую неделю. Правила попадания в список описаны ниже, а скиллы, которые мы проверили, но не включили, перечислены с указанием причин в `data/candidates.json`.
+Смените стиль [лендинга](https://ai-design-skills.linklyai.page/frontend/frontend-design), полистайте [презентацию](https://ai-design-skills.linklyai.page/slides/frontend-slides) или выберите материал для [3D-модели](https://ai-design-skills.linklyai.page/3d/threejs-materials). В каждой демоверсии есть пример промпта и команда для установки.
+
+Из десятков тысяч скиллов мы выбираем по несколько для каждой категории с помощью автоматических фильтров и ручной проверки. В списке 11 направлений дизайна, от сайтов и презентаций до диаграмм, видео и 3D. Мы обновляем список каждую неделю.
+
+**[Открыть интерактивные примеры](https://ai-design-skills.linklyai.page/)**
 
 ## Как установить навык
 

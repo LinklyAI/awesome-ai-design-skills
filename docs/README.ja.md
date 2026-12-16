@@ -1,12 +1,16 @@
 # Awesome AI Design Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Claude Code、Codex、CursorなどのAIエージェント向けデザインスキルを、作者を問わずインストール数順にランキングし、毎週更新しています。
+> Claude Code、Codex、Cursor で使えるデザインスキルを、インストールする前に試してみましょう。
 
 [![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.skills.length&label=skills&color=4c6ef5)](../data/skills.json) [![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinklyAI%2Fawesome-ai-design-skills%2Fmain%2Fdata%2Fskills.json&query=%24.updated&label=updated&color=4c6ef5)](../data/skills.json) [![Updates weekly](https://img.shields.io/badge/updates-weekly-4c6ef5)](#リストの更新方法) [![GitHub stars](https://img.shields.io/github/stars/LinklyAI/awesome-ai-design-skills?style=flat)](https://github.com/LinklyAI/awesome-ai-design-skills/stargazers) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](../LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](../CONTRIBUTING.md)
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | **日本語** | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
-放っておくと、エージェントはどのページも同じ見た目にしてしまいます。Inter、紫のグラデーション、中央揃えのヒーロー、横並びの3枚のカードです。デザインスキルとは、エージェントにルールやリファレンス、自身の成果物をチェックする方法を与える`SKILL.md`ファイルです。このリストは、Webサイトやスライドから図表、動画、3Dまで、11種類の分野をカバーしています。各項目にはGitHubのスター数とインストール数が表示されます。新しいスキルの収集と数値の更新は毎週行われます。掲載のルールは以下に記載しており、確認のうえ掲載を見送ったスキルは理由とともに`data/candidates.json`にリストアップしています。
+[ランディングページ](https://ai-design-skills.linklyai.page/frontend/frontend-design)の雰囲気を変えたり、[スライド](https://ai-design-skills.linklyai.page/slides/frontend-slides)をめくったり、[3D モデル](https://ai-design-skills.linklyai.page/3d/threejs-materials)の質感を変えたりできます。各デモにはプロンプトの例とインストールコマンドが付いています。
+
+数万件のスキルの中から、自動チェックと人の目による審査で各分野のおすすめを厳選しています。Web サイト、スライド、図表、動画、3D など 11 分野をカバーし、毎週更新しています。
+
+**[デモを試す](https://ai-design-skills.linklyai.page/)**
 
 ## スキルのインストール方法
 
