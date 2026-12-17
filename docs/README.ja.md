@@ -6,6 +6,8 @@
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | **日本語** | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
+<a href="https://ai-design-skills.linklyai.page/ja"><img src="../assets/hero.webp" alt="8 つのデザインスキルのライブデモ：3D マテリアル、Web サイト、スライド、iOS 画面、図解、モーション、グラフ、ポスター" width="100%"></a>
+
 [ランディングページ](https://ai-design-skills.linklyai.page/ja/frontend/frontend-design)の雰囲気を変えたり、[スライド](https://ai-design-skills.linklyai.page/ja/slides/frontend-slides)をめくったり、[3D モデル](https://ai-design-skills.linklyai.page/ja/3d/threejs-materials)の質感を変えたりできます。各デモにはプロンプトの例とインストールコマンドが付いています。
 
 数万件のスキルの中から、自動チェックと人の目による審査で各分野のおすすめを厳選しています。Web サイト、スライド、図表、動画、3D など 11 分野をカバーし、毎週更新しています。

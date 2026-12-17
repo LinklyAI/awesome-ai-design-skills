@@ -6,6 +6,8 @@
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | **Русский**
 
+<a href="https://ai-design-skills.linklyai.page/ru"><img src="../assets/hero.webp" alt="Живые демо восьми дизайн-скиллов: 3D-материалы, сайт, слайды, экраны iOS, схема, анимация, график и постеры" width="100%"></a>
+
 Смените стиль [лендинга](https://ai-design-skills.linklyai.page/ru/frontend/frontend-design), полистайте [презентацию](https://ai-design-skills.linklyai.page/ru/slides/frontend-slides) или выберите материал для [3D-модели](https://ai-design-skills.linklyai.page/ru/3d/threejs-materials). В каждой демоверсии есть пример промпта и команда для установки.
 
 Из десятков тысяч скиллов мы выбираем по несколько для каждой категории с помощью автоматических фильтров и ручной проверки. В списке 11 направлений дизайна, от сайтов и презентаций до диаграмм, видео и 3D. Мы обновляем список каждую неделю.

@@ -6,6 +6,8 @@
 
 [English](../README.md) | **简体中文** | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
 
+<a href="https://ai-design-skills.linklyai.page/zh-cn"><img src="../assets/hero.webp" alt="八个设计技能的在线演示：3D 材质、网站、幻灯片、iOS 界面、结构图、动效、图表和海报" width="100%"></a>
+
 给[落地页](https://ai-design-skills.linklyai.page/zh-cn/frontend/frontend-design)换一种风格，翻看一套[幻灯片](https://ai-design-skills.linklyai.page/zh-cn/slides/frontend-slides)，或给 [3D 模型](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-materials)换种材质。每个演示都附有示例提示词和安装命令。
 
 数万个技能，怎么挑？我们结合自动筛选和人工评审，为每个类别精选几款值得一试的技能。清单涵盖网站、幻灯片、图表、视频和 3D 等 11 类设计工作，每周更新。

@@ -6,6 +6,8 @@
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | **Español** | [Français](README.fr.md) | [Русский](README.ru.md)
 
+<a href="https://ai-design-skills.linklyai.page/es"><img src="../assets/hero.webp" alt="Demos en vivo de ocho skills de diseño: materiales 3D, un sitio web, diapositivas, pantallas de iOS, un diagrama, animación, un gráfico y pósters" width="100%"></a>
+
 Cambia el estilo de una [página de destino](https://ai-design-skills.linklyai.page/es/frontend/frontend-design), recorre una [presentación](https://ai-design-skills.linklyai.page/es/slides/frontend-slides) o ajusta el acabado de un [modelo 3D](https://ai-design-skills.linklyai.page/es/3d/threejs-materials). Cada demo incluye un ejemplo de prompt y el comando de instalación.
 
 Entre decenas de miles de skills, seleccionamos unas pocas por categoría mediante filtros automáticos y revisión humana. La lista abarca 11 categorías de diseño, desde sitios web y presentaciones hasta diagramas, vídeos y 3D. La actualizamos cada semana.

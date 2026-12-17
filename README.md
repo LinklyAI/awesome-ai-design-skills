@@ -6,6 +6,8 @@
 
 **English** | [简体中文](docs/README.zh-CN.md) | [日本語](docs/README.ja.md) | [Español](docs/README.es.md) | [Français](docs/README.fr.md) | [Русский](docs/README.ru.md)
 
+<a href="https://ai-design-skills.linklyai.page/"><img src="assets/hero.webp" alt="Live demos of eight design skills: 3D materials, a website, slides, iOS screens, a diagram, motion, a chart and posters" width="100%"></a>
+
 Try a new look for a [landing page](https://ai-design-skills.linklyai.page/frontend/frontend-design), step through a [slide deck](https://ai-design-skills.linklyai.page/slides/frontend-slides) or change the finish on a [3D model](https://ai-design-skills.linklyai.page/3d/threejs-materials). Each demo includes an example prompt and an install command.
 
 With tens of thousands of skills to choose from, where do you start? We use automated checks and human review to shortlist the standouts in 11 design categories, from websites and slides to diagrams, video and 3D. We update the list every week.
