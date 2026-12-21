@@ -32344,6 +32344,53 @@
       "status": "excluded",
       "reason": "three.js model loading code, not visual design",
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "cloudai-x/threejs-skills/threejs-fundamentals",
+      "name": "threejs-fundamentals",
+      "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals",
+      "repo": "https://github.com/cloudai-x/threejs-skills",
+      "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-fundamentals",
+      "description": {
+        "en": "Sets up Three.js scenes on WebGL or WebGPU, covering fog, cameras, tone mapping, the animation loop, object hierarchies and transforms.",
+        "zh": "为 Three.js 场景搭建基础结构，涵盖 WebGL 或 WebGPU 渲染、雾效、相机、色调映射、动画循环、对象层级与变换。",
+        "ja": "Three.js のシーン構築の基礎を整え、WebGL または WebGPU 上で霧、カメラ、トーンマッピング、アニメーションループ、オブジェクト階層、変換を扱えるようにします。",
+        "es": "Configura escenas de Three.js sobre WebGL o WebGPU, con niebla, cámaras, mapeo de tonos, bucle de animación, jerarquías de objetos y transformaciones.",
+        "fr": "Met en place des scènes Three.js sur WebGL ou WebGPU, avec brouillard, caméras, mappage tonal, boucle d'animation, hiérarchies d'objets et transformations.",
+        "ru": "Настраивает сцены Three.js на WebGL или WebGPU: туман, камеры, тональную компрессию, цикл анимации, иерархию объектов и трансформации."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 5468,
+      "installs": {
+        "skills_sh": 46711,
+        "skills_sh_prev": 46711,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 9061
+      },
+      "updated": "2026-10-19",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 56.6,
+      "path": "skills/threejs-fundamentals/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "cb6a0db8f05bb7d8196cad0ca6ae245e2baec53da4675e1b94be4fa735ed8a09",
+        "prompt": 4,
+        "fit": 0.94,
+        "wrapper": 0.03,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "three.js scene setup and core concepts, not visual design",
+      "first_seen": "2026-12-11"
     }
   ]
 }
