@@ -112,7 +112,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [brand-intake](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/brand-intake) | Создаёт brand.md, MOTION.md и правило в CLAUDE.md по короткому интервью и референсным кадрам, чтобы анимация соответствовала вашему бренду. | 1.1k | 6.4k | 24 |  |
 | [design.md](https://github.com/google-labs-code/design.md) | Открытый формат Google для описания визуальной идентичности агентам для программирования, с линтером и экспортом токенов. | 30.1k |  | 16 | [Открыть](https://ai-design-skills.linklyai.page/ru/design-system/design-md-spec) |
 | [design-tokens](https://github.com/julianoczkowski/designer-skills/tree/HEAD/design-tokens) | Создаёт файл дизайн-токенов с семантическими цветами, отступами, типографикой, анимациями и светлой и тёмной палитрами в виде CSS-переменных или конфигурации Tailwind. | 627 | 6.7k | 11 |  |
-| [design-systems-slds2-migrate](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds2-migrate) | Переводит Lightning Web Components с SLDS 1 на SLDS 2, запуская линтер SLDS и исправляя нарушения с помощью styling hooks. | 1.8k | 5.8k | 10 |  |
 
 ## Анимация и моушн
 
@@ -159,7 +158,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Создаёт эффектные HTML-презентации с богатой анимацией с нуля или путём конвертации файлов PowerPoint. | 34.8k |  | 17 | [Открыть](https://ai-design-skills.linklyai.page/ru/slides/frontend-slides) |
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | Создаёт презентации PPT/PPTX из изображений с единым визуальным стилем на основе статей, отчётов, научных работ, заметок или конспектов. | 8.6k | 5.8k | 16 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | Создание профессиональных статичных HTML-презентаций во множестве стилей, макетов и анимаций, полностью управляемых шаблонами. | 9.5k |  | 12 | [Открыть](https://ai-design-skills.linklyai.page/ru/slides/html-ppt) |
-| [pptx-manipulation](https://github.com/claude-office-skills/skills/tree/HEAD/pptx-manipulation) | Создаёт, редактирует и извлекает содержимое презентаций PowerPoint (.pptx) с помощью python-pptx: текст, фигуры, изображения, диаграммы и таблицы. | 625 | 6.2k | 9 |  |
 
 ## Диаграммы
 
@@ -200,7 +198,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | Создаёт наборы социальных карточек в стиле Guizang, анимированные карточки Live Photo и пары обложек для WeChat из статей, сценариев, скриншотов и пользовательских видео. | 8.6k | 6k | 21 |  |
 | [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | Улучшает генерацию и редактирование изображений с помощью ИИ за счёт выбора подходящей модели, более точных промптов и контроля стиля. |  | 13.8k (ClawHub) | 19 | [Открыть](https://ai-design-skills.linklyai.page/ru/images/image-generation) |
 | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | Профессиональная разработка логотипов и знаков бренда, от брифа до файлов для производства. | 9.7k |  | 15 | [Открыть](https://ai-design-skills.linklyai.page/ru/images/logo-design-skill) |
-| [xrowgmbh-image-generation](https://clawhub.ai/xrowgmbh/skills/xrowgmbh-image-generation) | Создаёт или переделывает изображения для документов, PDF, веб-страниц и ревью с нужным форматом, четким растровым выводом и проверкой артефактов. |  | 10.1k (ClawHub) | 6 |  |
 
 ## Видео
 
@@ -258,7 +255,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | Помогает выбирать и настраивать материалы three.js: от материалов без освещения и PBR до toon, точек и линий, а также их аналоги node-материалов WebGPU и TSL. | 5.5k | 43.3k | 56 | [Открыть](https://ai-design-skills.linklyai.page/ru/3d/threejs-materials) |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | Проектирует и редактирует 3D CAD-модели: параметрические детали, сборки, механизмы и 2D-профили сечений, написанные на Python с build123d и отображаемые в реальном времени в просмотрщике text-to-cad. | 29.1k | 16.8k | 49 | [Открыть](https://ai-design-skills.linklyai.page/ru/3d/cad) |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Преобразует эталонные изображения в текстурированные GLB с помощью генератора, очистки в Blender и проверки сходства с моделью-хостом. | 23.5k | 4.1k | 30 | [Открыть](https://ai-design-skills.linklyai.page/ru/3d/img2threejs) |
-| [threejs-3d-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-3d-generator) | Генерирует, текстурирует, создаёт риг, анимирует, упрощает полигональную сетку и конвертирует 3D-ассеты для игр на Three.js через Tripo OpenAPI v3. Нужен аккаунт во внешнем сервисе. | 3.9k | 6.6k | 30 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | Создаёт кинематографическую 3D-заставку длительностью 8–15 секунд в коде с помощью Claude Code и Three.js: камера проходит освещённую сцену и выходит на заголовок. | 1.1k | 6.2k | 23 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Ключевой специалист по моделированию в Blender: режим редактирования, модификаторы, коллекции, точное моделирование и организация сцены. | 8.8k |  | 11 | [Открыть](https://ai-design-skills.linklyai.page/ru/3d/blender) |
 

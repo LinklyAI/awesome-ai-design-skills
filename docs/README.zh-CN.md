@@ -112,7 +112,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [brand-intake](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/brand-intake) | 通过简短访谈和参考画面，生成 brand.md、MOTION.md 以及 CLAUDE.md 规则，使动效作品遵循你的品牌风格。 | 1.1k | 6.4k | 24 |  |
 | [design.md](https://github.com/google-labs-code/design.md) | Google 推出的开放格式，用于向编码智能体描述视觉识别系统，并提供代码检查工具和令牌导出功能。 | 30.1k |  | 16 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/design-md-spec) |
 | [design-tokens](https://github.com/julianoczkowski/designer-skills/tree/HEAD/design-tokens) | 生成一个设计令牌文件，包含语义化颜色、间距、字体、动效以及浅色和深色配色，输出为 CSS 变量或 Tailwind 配置。 | 627 | 6.7k | 11 |  |
-| [design-systems-slds2-migrate](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds2-migrate) | 通过运行 SLDS linter 并修复违规项，将 Lightning Web Components 从 SLDS 1 迁移到 SLDS 2，并使用样式钩子。 | 1.8k | 5.8k | 10 |  |
 
 ## 动画与动效
 
@@ -159,7 +158,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 从零开始或通过转换 PowerPoint 文件，创建极具视觉冲击力、动画丰富的 HTML 演示文稿。 | 34.8k |  | 17 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/frontend-slides) |
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | 从文章、报告、论文、笔记或大纲生成视觉风格统一的图片式 PPT/PPTX 演示文稿。 | 8.6k | 5.8k | 16 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 创建多种风格、版式和动画的专业静态 HTML 演示文稿，全部由模板驱动。 | 9.5k |  | 12 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/html-ppt) |
-| [pptx-manipulation](https://github.com/claude-office-skills/skills/tree/HEAD/pptx-manipulation) | 使用 python-pptx 创建、编辑和提取 PowerPoint(.pptx)演示文稿中的文本、形状、图片、图表和表格。 | 625 | 6.2k | 9 |  |
 
 ## 图示与流程图
 
@@ -200,7 +198,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | 根据文章、脚本、截图和用户视频，生成 Guizang 风格的社交卡片组、实况照片动态卡片和微信公众号封面组合。 | 8.6k | 6k | 21 |  |
 | [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 通过选择合适的模型、编写更有效的提示词并控制风格，提升 AI 图像的生成与编辑效果。 |  | 13.8k (ClawHub) | 19 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/image-generation) |
 | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | 专业的标志与品牌标识设计，从需求简报到生产文件。 | 9.7k |  | 15 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/logo-design-skill) |
-| [xrowgmbh-image-generation](https://clawhub.ai/xrowgmbh/skills/xrowgmbh-image-generation) | 创建或修订文档、PDF、网页或评审用图像，确保输出符合要求的格式、清晰的光栅输出并通过产物验证。 |  | 10.1k (ClawHub) | 6 |  |
 
 ## 视频
 
@@ -258,7 +255,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | 帮助选择并配置 three.js 材质，涵盖无光照、PBR、卡通、点和线材质，以及 WebGPU 节点材质与 TSL 的对应写法。 | 5.5k | 43.3k | 56 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-materials) |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 设计并编辑3D CAD模型，包括参数化零件、装配体、机构和2D切割轮廓，以build123d Python代码编写，并在text-to-cad查看器中实时显示。 | 29.1k | 16.8k | 49 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/cad) |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图像通过生成器、Blender 清理和宿主模型相似度审查，转换为带纹理的 GLB 模型。 | 23.5k | 4.1k | 30 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/img2threejs) |
-| [threejs-3d-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-3d-generator) | 通过 Tripo OpenAPI v3 为 Three.js 游戏生成、贴图、绑定、制作动画、减面并转换 3D 资源。需要第三方服务的账号。 | 3.9k | 6.6k | 30 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | 使用 Claude Code 和 Three.js 以代码制作一段 8–15 秒的电影感 3D 片头，镜头穿行于灯光场景并以标题收尾。 | 1.1k | 6.2k | 23 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Blender 核心建模专家，涵盖编辑模式、修改器、集合、精确建模与场景组织。 | 8.8k |  | 11 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/blender) |
 

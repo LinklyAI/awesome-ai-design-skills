@@ -112,7 +112,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [brand-intake](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/brand-intake) | Writes brand.md, MOTION.md and a CLAUDE.md rule from a short interview and reference frames, so motion work follows your brand. | 1.1k | 6.4k | 24 |  |
 | [design.md](https://github.com/google-labs-code/design.md) | Google's open format for describing a visual identity to coding agents, with a linter and token export. | 30.1k |  | 16 | [View](https://ai-design-skills.linklyai.page/design-system/design-md-spec) |
 | [design-tokens](https://github.com/julianoczkowski/designer-skills/tree/HEAD/design-tokens) | Generates a design tokens file with semantic colors, spacing, type, motion, and light and dark palettes as CSS variables or Tailwind config. | 627 | 6.7k | 11 |  |
-| [design-systems-slds2-migrate](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds2-migrate) | Migrates Lightning Web Components from SLDS 1 to SLDS 2 by running the linter and fixing violations with styling hooks. | 1.8k | 5.8k | 10 |  |
 
 ## Animation & Motion
 
@@ -159,7 +158,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. | 34.8k |  | 17 | [View](https://ai-design-skills.linklyai.page/slides/frontend-slides) |
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | Generates visually unified, image-based PPT/PPTX decks from articles, reports, papers, notes, or outlines. | 8.6k | 5.8k | 16 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. | 9.5k |  | 12 | [View](https://ai-design-skills.linklyai.page/slides/html-ppt) |
-| [pptx-manipulation](https://github.com/claude-office-skills/skills/tree/HEAD/pptx-manipulation) | Creates, edits and extracts content from PowerPoint (.pptx) presentations with python-pptx, covering text, shapes, images, charts and tables. | 625 | 6.2k | 9 |  |
 
 ## Diagrams
 
@@ -200,7 +198,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | Generates Guizang-style social card sets, Live Photo motion cards, and WeChat cover pairs from articles, scripts, screenshots, and user-supplied videos. | 8.6k | 6k | 21 |  |
 | [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | Improves AI image generation and editing by choosing suitable models, writing stronger prompts, and controlling style. |  | 13.8k (ClawHub) | 19 | [View](https://ai-design-skills.linklyai.page/images/image-generation) |
 | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | Professional logo and brand-mark design, from brief to production files. | 9.7k |  | 15 | [View](https://ai-design-skills.linklyai.page/images/logo-design-skill) |
-| [xrowgmbh-image-generation](https://clawhub.ai/xrowgmbh/skills/xrowgmbh-image-generation) | Create or revise document, PDF, web, or review images with the requested format, sharp raster output, and artifact validation. |  | 10.1k (ClawHub) | 6 |  |
 
 ## Video
 
@@ -258,7 +255,6 @@ You can also copy the skill folder into `~/.claude/skills/` for Claude Code, or 
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | Helps choose and configure three.js materials, from unlit and PBR to toon, point and line, with WebGPU node-material and TSL equivalents. | 5.5k | 43.3k | 56 | [View](https://ai-design-skills.linklyai.page/3d/threejs-materials) |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the text-to-cad viewer. | 29.1k | 16.8k | 49 | [View](https://ai-design-skills.linklyai.page/3d/cad) |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Turn reference images into textured GLBs with a generator, Blender cleanup and host-model likeness review. | 23.5k | 4.1k | 30 | [View](https://ai-design-skills.linklyai.page/3d/img2threejs) |
-| [threejs-3d-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-3d-generator) | Generates, textures, rigs, animates, decimates and converts 3D game assets for Three.js via the Tripo OpenAPI v3. Needs an account with a hosted service. | 3.9k | 6.6k | 30 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | Creates an 8-15 second cinematic 3D title sequence in Claude Code with Three.js, where a camera moves through a lit scene to a title. | 1.1k | 6.2k | 23 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. | 8.8k |  | 11 | [View](https://ai-design-skills.linklyai.page/3d/blender) |
 

@@ -31878,6 +31878,190 @@
       "first_seen": "2026-12-11",
       "status": "excluded",
       "reason": "mainly about brand messaging"
+    },
+    {
+      "id": "majidmanzarpour/threejs-game-skills/threejs-3d-generator",
+      "name": "threejs-3d-generator",
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-3d-generator",
+      "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "install": "npx skills add https://github.com/majidmanzarpour/threejs-game-skills --skill threejs-3d-generator",
+      "description": {
+        "en": "Generates, textures, rigs, animates, decimates and converts 3D game assets for Three.js via the Tripo OpenAPI v3.",
+        "zh": "通过 Tripo OpenAPI v3 为 Three.js 游戏生成、贴图、绑定、制作动画、减面并转换 3D 资源。",
+        "ja": "Tripo OpenAPI v3を使い、Three.jsゲーム向けの3Dアセットを生成・テクスチャ付与・リグ付け・アニメーション化・ポリゴン削減・変換する。",
+        "es": "Genera, texturiza, añade rigging, anima, reduce el número de caras y convierte recursos 3D para juegos Three.js mediante Tripo OpenAPI v3.",
+        "fr": "Génère, texture, rigge, anime, simplifie le maillage et convertit des assets 3D pour les jeux Three.js via Tripo OpenAPI v3.",
+        "ru": "Генерирует, текстурирует, создаёт риг, анимирует, упрощает полигональную сетку и конвертирует 3D-ассеты для игр на Three.js через Tripo OpenAPI v3."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 3903,
+      "installs": {
+        "skills_sh": 6565,
+        "skills_sh_prev": 6565,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 904
+      },
+      "updated": "2026-12-09",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 30.4,
+      "path": "skills/threejs-3d-generator/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "68af745f255810e0e5160bd735c2a1a926ca449f27df94b530a84bc0a02b22b1",
+        "prompt": 4,
+        "fit": 0.96,
+        "wrapper": 0.9,
+        "office": 0.02,
+        "list": "3d",
+        "at": "2026-12-10"
+      },
+      "service": true,
+      "status": "excluded",
+      "reason": "API client for a hosted service, no design guidance",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "forcedotcom/sf-skills/design-systems-slds2-migrate",
+      "name": "design-systems-slds2-migrate",
+      "url": "https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds2-migrate",
+      "repo": "https://github.com/forcedotcom/sf-skills",
+      "install": "npx skills add https://github.com/forcedotcom/sf-skills --skill design-systems-slds2-migrate",
+      "description": {
+        "en": "Migrates Lightning Web Components from SLDS 1 to SLDS 2 by running the linter and fixing violations with styling hooks.",
+        "zh": "通过运行 SLDS linter 并修复违规项，将 Lightning Web Components 从 SLDS 1 迁移到 SLDS 2，并使用样式钩子。",
+        "ja": "SLDS linter を実行して違反を修正し、Lightning Web Components を SLDS 1 から SLDS 2 へ移行して、スタイリングフックを適用する。",
+        "es": "Migra Lightning Web Components de SLDS 1 a SLDS 2 ejecutando el linter de SLDS y corrigiendo las infracciones con hooks de estilo.",
+        "fr": "Migre les Lightning Web Components de SLDS 1 vers SLDS 2 en exécutant le linter SLDS et en corrigeant les violations avec des hooks de style.",
+        "ru": "Переводит Lightning Web Components с SLDS 1 на SLDS 2, запуская линтер SLDS и исправляя нарушения с помощью styling hooks."
+      },
+      "lists": [
+        "design-system"
+      ],
+      "primary": "design-system",
+      "stars": 1784,
+      "installs": {
+        "skills_sh": 5832,
+        "skills_sh_prev": 5832,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 28
+      },
+      "updated": "2026-08-18",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 10.1,
+      "path": "skills/design-systems-slds2-migrate/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "671dd03f4026880af2575a8b5ad8892eb7ec7e76a59e6846da1ea690d2265459",
+        "prompt": 4,
+        "fit": 0.86,
+        "wrapper": 0.12,
+        "office": 0.02,
+        "list": "design-system",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "linter-driven code migration, not visual design",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "claude-office-skills/skills/pptx-manipulation",
+      "name": "pptx-manipulation",
+      "url": "https://github.com/claude-office-skills/skills/tree/HEAD/pptx-manipulation",
+      "repo": "https://github.com/claude-office-skills/skills",
+      "install": "npx skills add https://github.com/claude-office-skills/skills --skill pptx-manipulation",
+      "description": {
+        "en": "Creates, edits and extracts content from PowerPoint (.pptx) presentations with python-pptx, covering text, shapes, images, charts and tables.",
+        "zh": "使用 python-pptx 创建、编辑和提取 PowerPoint(.pptx)演示文稿中的文本、形状、图片、图表和表格。",
+        "ja": "python-pptx を使い、PowerPoint(.pptx)プレゼンテーションのテキスト、図形、画像、グラフ、表の作成・編集・抽出を行います。",
+        "es": "Crea, edita y extrae contenido de presentaciones PowerPoint (.pptx) con python-pptx, incluidos texto, formas, imágenes, gráficos y tablas.",
+        "fr": "Crée, modifie et extrait le contenu de présentations PowerPoint (.pptx) avec python-pptx : texte, formes, images, graphiques et tableaux.",
+        "ru": "Создаёт, редактирует и извлекает содержимое презентаций PowerPoint (.pptx) с помощью python-pptx: текст, фигуры, изображения, диаграммы и таблицы."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 625,
+      "installs": {
+        "skills_sh": 6199,
+        "skills_sh_prev": 6199,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 163
+      },
+      "updated": "2026-01-30",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 8.7,
+      "path": "pptx-manipulation/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "9e026d77413cfeb7172212c465a9c69c105846b535042e07373b718af3701326",
+        "prompt": 4,
+        "fit": 0.96,
+        "wrapper": 0.1,
+        "office": 0.07,
+        "list": "slides",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "generates office files, no design guidance",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "clawhub:xrowgmbh/xrowgmbh-image-generation",
+      "name": "xrowgmbh-image-generation",
+      "url": "https://clawhub.ai/xrowgmbh/skills/xrowgmbh-image-generation",
+      "repo": null,
+      "install": null,
+      "description": {
+        "en": "Create or revise document, PDF, web, or review images with the requested format, sharp raster output, and artifact validation.",
+        "zh": "创建或修订文档、PDF、网页或评审用图像，确保输出符合要求的格式、清晰的光栅输出并通过产物验证。",
+        "ja": "要求された形式、鮮明なラスター出力、成果物の検証を伴い、文書、PDF、Web、レビュー用の画像を作成または修正します。",
+        "es": "Crea o revisa imágenes para documentos, PDF, web o revisiones, con el formato solicitado, salida ráster nítida y validación de artefactos.",
+        "fr": "Crée ou révise des images pour documents, PDF, web ou revues, avec le format demandé, une sortie raster nette et la validation des artefacts.",
+        "ru": "Создаёт или переделывает изображения для документов, PDF, веб-страниц и ревью с нужным форматом, четким растровым выводом и проверкой артефактов."
+      },
+      "lists": [
+        "images"
+      ],
+      "primary": "images",
+      "stars": null,
+      "installs": {
+        "clawhub": 10127
+      },
+      "updated": null,
+      "license": null,
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 6.4,
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "527985e45e488a1369433562360a88b03459ec97a7d1f1bee28476f805d25759",
+        "prompt": 4,
+        "fit": 0.95,
+        "wrapper": 0.09,
+        "office": 0.03,
+        "list": "images",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "about image formats and file checks for one repo, no design guidance",
+      "first_seen": "2026-12-21"
     }
   ]
 }

@@ -112,7 +112,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [brand-intake](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/brand-intake) | 短いインタビューと参考フレームから brand.md、MOTION.md、CLAUDE.md のルールを作成し、モーション制作をブランドに沿わせます。 | 1.1k | 6.4k | 24 |  |
 | [design.md](https://github.com/google-labs-code/design.md) | コーディングエージェントにビジュアルアイデンティティを記述するための Google のオープンフォーマットで、リンターとトークンのエクスポート機能を備えています。 | 30.1k |  | 16 | [見る](https://ai-design-skills.linklyai.page/ja/design-system/design-md-spec) |
 | [design-tokens](https://github.com/julianoczkowski/designer-skills/tree/HEAD/design-tokens) | セマンティックな色、余白、タイポグラフィ、モーション、ライトとダークの配色を含むデザイントークンファイルを生成し、CSS変数またはTailwind設定として出力します。 | 627 | 6.7k | 11 |  |
-| [design-systems-slds2-migrate](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds2-migrate) | SLDS linter を実行して違反を修正し、Lightning Web Components を SLDS 1 から SLDS 2 へ移行して、スタイリングフックを適用する。 | 1.8k | 5.8k | 10 |  |
 
 ## アニメーションとモーション
 
@@ -159,7 +158,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 一から作成するか、PowerPoint ファイルを変換して、動きに富んだ見栄えの良い HTML プレゼンテーションを作成します。 | 34.8k |  | 17 | [見る](https://ai-design-skills.linklyai.page/ja/slides/frontend-slides) |
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | 文章、報告書、論文、メモ、アウトラインから、視覚的に統一された画像ベースの PPT/PPTX スライドを生成する。 | 8.6k | 5.8k | 16 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 多様なスタイル、レイアウト、アニメーションに対応した、テンプレート駆動の専門的な静的 HTML プレゼンテーションを作成する。 | 9.5k |  | 12 | [見る](https://ai-design-skills.linklyai.page/ja/slides/html-ppt) |
-| [pptx-manipulation](https://github.com/claude-office-skills/skills/tree/HEAD/pptx-manipulation) | python-pptx を使い、PowerPoint(.pptx)プレゼンテーションのテキスト、図形、画像、グラフ、表の作成・編集・抽出を行います。 | 625 | 6.2k | 9 |  |
 
 ## 図解とフローチャート
 
@@ -200,7 +198,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | 記事、台本、スクリーンショット、ユーザー提供の動画から、Guizang スタイルのソーシャルカードセット、Live Photo 動画カード、WeChat 公式アカウントのカバーペアを作成します。 | 8.6k | 6k | 21 |  |
 | [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 適切なモデルの選択、より効果的なプロンプトの作成、スタイル制御により、AI画像の生成と編集を改善します。 |  | 13.8k (ClawHub) | 19 | [見る](https://ai-design-skills.linklyai.page/ja/images/image-generation) |
 | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | ロゴおよびブランドマークのデザイン、ブリーフから制作用ファイルまで。 | 9.7k |  | 15 | [見る](https://ai-design-skills.linklyai.page/ja/images/logo-design-skill) |
-| [xrowgmbh-image-generation](https://clawhub.ai/xrowgmbh/skills/xrowgmbh-image-generation) | 要求された形式、鮮明なラスター出力、成果物の検証を伴い、文書、PDF、Web、レビュー用の画像を作成または修正します。 |  | 10.1k (ClawHub) | 6 |  |
 
 ## 動画
 
@@ -258,7 +255,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | three.js のマテリアルの選択と設定を助け、アンリット、PBR、トゥーン、点と線のマテリアルに加え、WebGPU のノードマテリアルと TSL による同等の記述を扱います。 | 5.5k | 43.3k | 56 | [見る](https://ai-design-skills.linklyai.page/ja/3d/threejs-materials) |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 3D CADの参数化部品、アセンブリ、機構、2D切断プロファイルを設計・編集し、build123d Pythonで記述してtext-to-cadビューアにライブ表示する。 | 29.1k | 16.8k | 49 | [見る](https://ai-design-skills.linklyai.page/ja/3d/cad) |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 参考画像を、ジェネレーター、Blender によるクリーンアップ、ホストモデルとの類似性レビューを経て、テクスチャ付き GLB に変換する。 | 23.5k | 4.1k | 30 | [見る](https://ai-design-skills.linklyai.page/ja/3d/img2threejs) |
-| [threejs-3d-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-3d-generator) | Tripo OpenAPI v3を使い、Three.jsゲーム向けの3Dアセットを生成・テクスチャ付与・リグ付け・アニメーション化・ポリゴン削減・変換する。外部サービスのアカウントが必要です。 | 3.9k | 6.6k | 30 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | Claude Code と Three.js でコードから 8〜15 秒のシネマティックな 3D タイトルシーケンスを作成し、照明の効いたシーンをカメラが進んでタイトルで締めくくります。 | 1.1k | 6.2k | 23 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | 編集モード、モディファイア、コレクション、精密モデリング、シーン整理に対応する中核的な Blender モデリングの専門スキル。 | 8.8k |  | 11 | [見る](https://ai-design-skills.linklyai.page/ja/3d/blender) |
 
