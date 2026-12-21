@@ -170,13 +170,9 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [excalidraw-diagram-generator](https://github.com/github/awesome-copilot/tree/HEAD/skills/excalidraw-diagram-generator) | 根据自然语言描述生成 Excalidraw 图表，如流程图、思维导图和架构图，并输出为 .excalidraw 文件。 | 42.3k | 35.6k | 51 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/excalidraw-diagram-generator) |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill/tree/HEAD/skills/drawio-skill) | 创建和编辑 draw.io/diagrams.net 图表，并输出可编辑的 `.drawio` 文件。 | 11.4k | 10.1k | 40 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/drawio-skill) |
 | [diagram-generator](https://clawhub.ai/matthewyin/diagram-generator) | 生成并编辑图表，通过 mcp-diagram-generator 服务器完成。 |  | 32.8k (ClawHub) | 35 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/diagram-generator) |
-| [azure-resource-visualizer](https://github.com/github/awesome-copilot/tree/HEAD/skills/azure-resource-visualizer) | 生成详细的 Mermaid 架构图和 Markdown 文档，展示 Azure 资源组中各资源之间的关系。 | 42.3k | 8.9k | 30 |  |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | 生成可离线打开的静态 D3 拉取请求导览站点，提供四个可切换的画布视图，帮助评审者快速把握变更。 | 785 | 29.4k | 27 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/pr-walkthrough) |
-| [diagramming-code](https://github.com/trailofbits/skills/tree/HEAD/plugins/trailmark/skills/diagramming-code) | 根据 Trailmark 代码图生成 Mermaid 图表，包括调用图、类层次结构、模块依赖、复杂度热力图和数据流。 | 9.1k | 5.9k | 24 |  |
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | 生成 .excalidraw JSON 图表，以视觉方式呈现关系与流程，而不只是带标签的方框。 | 5.5k | 9.5k | 22 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/excalidraw-diagram) |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 创建精确的 SVG 技术图表，导出 PNG 或离线 HTML，并将受支持的语义化 SVG 制作成 GIF 动画。 | 12.2k |  | 21 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/fireworks-tech-graph) |
-| [crypto-protocol-diagram](https://github.com/trailofbits/skills/tree/HEAD/plugins/trailmark/skills/crypto-protocol-diagram) | 从协议源代码、规范文档、ProVerif 或 Tamarin 模型生成带有密码学注释的 Mermaid 时序图。 | 9.1k | 5.6k | 16 |  |
-| [external-diagram-mermaid-generate](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/external-diagram-mermaid-generate) | 生成 Salesforce 架构图，使用 Mermaid 格式并提供 ASCII 备用图，涵盖 OAuth 流程、ERD、集成时序和 Agentforce 结构。 | 1.8k | 5.8k | 13 |  |
 
 ## 图片、海报与 Logo
 
@@ -247,8 +243,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | --- | --- | ---: | ---: | ---: | --- |
 | [godot-3d-essentials](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/godot/godot-3d-essentials) | 为 Godot 4.7 三维场景配置摄像机、灯光、环境、材质和 GridMap，并以无头模式检查画面变暗或网格缺失的问题。 | 16.9k | 27.5k | 59 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/godot-3d-essentials) |
 | [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) | 为WebGL或WebGPU上的three.js场景添加关键帧、骨骼与变形目标动画、程序化运动以及动画片段混合功能。 | 5.5k | 50.2k | 58 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-animation) |
-| [threejs-gltf-loading](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-gltf-loading) | 将 glTF 和 GLB 模型加载到 three.js 中，配置 DRACO、Meshopt 和 KTX2 解码器，并播放其动画片段。 | 16.9k | 25.6k | 58 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-gltf-loading) |
-| [threejs-scene-setup](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-scene-setup) | 为原生 three.js r187 场景搭建导入映射、相机、渲染器、渲染循环、尺寸调整和 OrbitControls，并排查黑屏问题。 | 16.9k | 25.5k | 58 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-scene-setup) |
 | [threejs-materials-lighting](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-materials-lighting) | 为 three.js r187 场景设置标准、物理和无光照材质、光源、阴影、HDR 环境光与色调映射，使表面显示正确。 | 16.9k | 25.5k | 58 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-materials-lighting) |
 | [threejs-fundamentals](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-fundamentals) | 为 Three.js 场景搭建基础结构，涵盖 WebGL 或 WebGPU 渲染、雾效、相机、色调映射、动画循环、对象层级与变换。 | 5.5k | 46.7k | 57 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-fundamentals) |
 | [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | 为 three.js 编写自定义 GLSL 顶点和片段着色器，涵盖 uniform、varying、实例化以及 WebGPU 上的 TSL 节点材质。 | 5.5k | 44k | 56 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-shaders) |

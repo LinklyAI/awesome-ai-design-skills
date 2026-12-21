@@ -32062,6 +32062,288 @@
       "status": "excluded",
       "reason": "about image formats and file checks for one repo, no design guidance",
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "github/awesome-copilot/azure-resource-visualizer",
+      "name": "azure-resource-visualizer",
+      "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/azure-resource-visualizer",
+      "repo": "https://github.com/github/awesome-copilot",
+      "install": "npx skills add https://github.com/github/awesome-copilot --skill azure-resource-visualizer",
+      "description": {
+        "en": "Generates detailed Mermaid diagrams and markdown docs showing how resources in an Azure resource group relate to each other.",
+        "zh": "生成详细的 Mermaid 架构图和 Markdown 文档，展示 Azure 资源组中各资源之间的关系。",
+        "ja": "Azure リソースグループ内の各リソースの関係を示す、詳細な Mermaid アーキテクチャ図と Markdown ドキュメントを生成します。",
+        "es": "Genera diagramas de arquitectura Mermaid detallados y documentación en markdown que muestran cómo se relacionan los recursos de un grupo de recursos de Azure.",
+        "fr": "Génère des diagrammes d'architecture Mermaid détaillés et une documentation markdown montrant les relations entre les ressources d'un groupe de ressources Azure.",
+        "ru": "Создаёт подробные диаграммы архитектуры Mermaid и документацию в формате Markdown, показывающие связи между ресурсами группы ресурсов Azure."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 42297,
+      "installs": {
+        "skills_sh": 8863,
+        "skills_sh_prev": 8863,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 2
+      },
+      "updated": "2026-01-12",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 29.7,
+      "path": "skills/azure-resource-visualizer/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "c22324fcf556d4441320a49360fafe4707440b0c376d7f15ce97f12dd233fe04",
+        "prompt": 4,
+        "fit": 0.9,
+        "wrapper": 0.27,
+        "office": 0.02,
+        "list": "diagrams",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "maps Azure resources, no visual design guidance",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "forcedotcom/sf-skills/external-diagram-mermaid-generate",
+      "name": "external-diagram-mermaid-generate",
+      "url": "https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/external-diagram-mermaid-generate",
+      "repo": "https://github.com/forcedotcom/sf-skills",
+      "install": "npx skills add https://github.com/forcedotcom/sf-skills --skill external-diagram-mermaid-generate",
+      "description": {
+        "en": "Generates Salesforce architecture diagrams in Mermaid with ASCII fallback for OAuth flows, ERDs, integration sequences and Agentforce structure.",
+        "zh": "生成 Salesforce 架构图，使用 Mermaid 格式并提供 ASCII 备用图，涵盖 OAuth 流程、ERD、集成时序和 Agentforce 结构。",
+        "ja": "OAuth フロー、ERD、連携シーケンス、Agentforce の構造を対象に、Mermaid 形式の Salesforce アーキテクチャ図と ASCII 代替図を作成します。",
+        "es": "Genera diagramas de arquitectura de Salesforce en Mermaid con alternativa ASCII para flujos OAuth, ERD, secuencias de integración y estructura de Agentforce.",
+        "fr": "Génère des diagrammes d'architecture Salesforce en Mermaid, avec une version ASCII de secours pour les flux OAuth, les ERD, les séquences d'intégration et la structure Agentforce.",
+        "ru": "Создаёт диаграммы архитектуры Salesforce в Mermaid с запасным вариантом в ASCII для потоков OAuth, ERD, последовательностей интеграции и структуры Agentforce."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 1784,
+      "installs": {
+        "skills_sh": 5754,
+        "skills_sh_prev": 5754,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 53
+      },
+      "updated": "2026-10-07",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 12.9,
+      "path": "skills/external-diagram-mermaid-generate/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "102a1faaaa3d33c4a71088121e26340bc54a8379c78860bebfac09dc1a8598ce",
+        "prompt": 4,
+        "fit": 0.95,
+        "wrapper": 0.07,
+        "office": 0.03,
+        "list": "diagrams",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "Salesforce architecture diagrams as text, little visual design guidance",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "trailofbits/skills/diagramming-code",
+      "name": "diagramming-code",
+      "url": "https://github.com/trailofbits/skills/tree/HEAD/plugins/trailmark/skills/diagramming-code",
+      "repo": "https://github.com/trailofbits/skills",
+      "install": "npx skills add https://github.com/trailofbits/skills --skill diagramming-code",
+      "description": {
+        "en": "Generates Mermaid diagrams of call graphs, class hierarchies, module dependencies, and data flow from Trailmark code graphs.",
+        "zh": "根据 Trailmark 代码图生成 Mermaid 图表，包括调用图、类层次结构、模块依赖、复杂度热力图和数据流。",
+        "ja": "Trailmarkのコードグラフから、呼び出しグラフ、クラス階層、モジュール依存関係、データフローのMermaid図を生成します。",
+        "es": "Genera diagramas Mermaid a partir de grafos de código de Trailmark, con grafos de llamadas, jerarquías de clases, dependencias de módulos y flujo de datos.",
+        "fr": "Génère des diagrammes Mermaid à partir des graphes de code Trailmark, avec graphes d'appels, hiérarchies de classes, dépendances de modules et flux de données.",
+        "ru": "Создаёт диаграммы Mermaid по графам кода Trailmark: графы вызовов, иерархии классов, зависимости модулей и потоки данных."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 9065,
+      "installs": {
+        "skills_sh": 5919,
+        "skills_sh_prev": 5919,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 326
+      },
+      "updated": "2026-10-14",
+      "license": "CC-BY-SA-4.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 23.8,
+      "path": "plugins/trailmark/skills/diagramming-code/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "1af57963c6d8c68eec1c360f3ee4cfec5be7c163a3c01c701f58a67980fff910",
+        "prompt": 4,
+        "fit": 0.94,
+        "wrapper": 0.27,
+        "office": 0.02,
+        "list": "diagrams",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "script-generated code diagrams, no visual design guidance",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "trailofbits/skills/crypto-protocol-diagram",
+      "name": "crypto-protocol-diagram",
+      "url": "https://github.com/trailofbits/skills/tree/HEAD/plugins/trailmark/skills/crypto-protocol-diagram",
+      "repo": "https://github.com/trailofbits/skills",
+      "install": "npx skills add https://github.com/trailofbits/skills --skill crypto-protocol-diagram",
+      "description": {
+        "en": "Generates Mermaid sequence diagrams with cryptographic annotations from protocol source code, specs, or ProVerif and Tamarin models.",
+        "zh": "从协议源代码、规范文档、ProVerif 或 Tamarin 模型生成带有密码学注释的 Mermaid 时序图。",
+        "ja": "プロトコルのソースコード、仕様書、ProVerif・Tamarinモデルから、暗号学的注釈付きのMermaid時系列図を生成する。",
+        "es": "Genera diagramas de secuencia Mermaid con anotaciones criptográficas a partir de código fuente, especificaciones o modelos ProVerif y Tamarin.",
+        "fr": "Génère des diagrammes de séquence Mermaid annotés cryptographiquement à partir de code source, de spécifications ou de modèles ProVerif et Tamarin.",
+        "ru": "Создаёт диаграммы последовательностей Mermaid с криптографическими пометками по исходному коду, спецификациям или моделям ProVerif и Tamarin."
+      },
+      "lists": [
+        "diagrams"
+      ],
+      "primary": "diagrams",
+      "stars": 9065,
+      "installs": {
+        "skills_sh": 5626,
+        "skills_sh_prev": 5626,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 323
+      },
+      "updated": "2026-03-31",
+      "license": "CC-BY-SA-4.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 16.2,
+      "path": "plugins/trailmark/skills/crypto-protocol-diagram/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "11e665a8180bfc5dcac16cb4baa01100f83d6875b2d38dcd54ad6866f9b04dbc",
+        "prompt": 4,
+        "fit": 0.93,
+        "wrapper": 0.06,
+        "office": 0.02,
+        "list": "diagrams",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "extracts protocol flows for security review, not visual design",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills/threejs-scene-setup",
+      "name": "threejs-scene-setup",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-scene-setup",
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill threejs-scene-setup",
+      "description": {
+        "en": "Sets up a plain three.js r187 scene (import map, camera, renderer, render loop, resize, OrbitControls) and fixes black canvases.",
+        "zh": "为原生 three.js r187 场景搭建导入映射、相机、渲染器、渲染循环、尺寸调整和 OrbitControls，并排查黑屏问题。",
+        "ja": "素の three.js r187 シーンを構成し、import map、カメラ、レンダラー、描画ループ、リサイズ、OrbitControls を整え、黒い画面の不具合を直します。",
+        "es": "Configura una escena básica de three.js r187 (import map, cámara, renderizador, bucle de renderizado, redimensionado y OrbitControls) y corrige lienzos negros.",
+        "fr": "Configure une scène three.js r187 simple (import map, caméra, moteur de rendu, boucle de rendu, redimensionnement et OrbitControls) et corrige les canevas noirs.",
+        "ru": "Настраивает простую сцену three.js r187 (import map, камера, рендерер, цикл отрисовки, изменение размера, OrbitControls) и устраняет чёрный холст."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 16877,
+      "installs": {
+        "skills_sh": 25534,
+        "skills_sh_prev": 25534,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 6511
+      },
+      "updated": "2026-12-14",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 58,
+      "path": "skills/web-engines/threejs-scene-setup/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "9ad1167784df0a99a779169be55fef8614801ee2fcacc80e4219324d510ad99c",
+        "prompt": 4,
+        "fit": 0.88,
+        "wrapper": 0.03,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "three.js project setup and debugging, not visual design",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills/threejs-gltf-loading",
+      "name": "threejs-gltf-loading",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/HEAD/skills/web-engines/threejs-gltf-loading",
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "install": "npx skills add https://github.com/gamedev-skills/awesome-gamedev-agent-skills --skill threejs-gltf-loading",
+      "description": {
+        "en": "Loads glTF and GLB models into three.js with DRACO, Meshopt and KTX2 decoders, and plays their animation clips.",
+        "zh": "将 glTF 和 GLB 模型加载到 three.js 中，配置 DRACO、Meshopt 和 KTX2 解码器，并播放其动画片段。",
+        "ja": "three.js で glTF・GLB モデルを読み込み、DRACO・Meshopt・KTX2 デコーダーを設定して、そのアニメーションを再生します。",
+        "es": "Carga modelos glTF y GLB en three.js con decodificadores DRACO, Meshopt y KTX2, y reproduce sus animaciones.",
+        "fr": "Charge des modèles glTF et GLB dans three.js avec les décodeurs DRACO, Meshopt et KTX2, et lit leurs animations.",
+        "ru": "Загружает модели glTF и GLB в three.js с декодерами DRACO, Meshopt и KTX2 и воспроизводит их анимации."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 16877,
+      "installs": {
+        "skills_sh": 25639,
+        "skills_sh_prev": 25639,
+        "skills_sh_prev_at": "2026-12-21",
+        "skills_sh_week": 6504
+      },
+      "updated": "2026-12-14",
+      "license": "Apache-2.0",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 58.2,
+      "path": "skills/web-engines/threejs-gltf-loading/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "53cde522165a263cfc397ddcc5c033099b7130b119f985c6c8c67a632774e1fb",
+        "prompt": 4,
+        "fit": 0.78,
+        "wrapper": 0.03,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "three.js model loading code, not visual design",
+      "first_seen": "2026-12-11"
     }
   ]
 }
