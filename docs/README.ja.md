@@ -93,7 +93,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [unslop](https://github.com/heydamir/unslop/tree/HEAD/skills/unslop) | AI 生成風の vibecoded UI を、独自の個性を持つデザインされたインターフェースに作り替え、間隔・色・アイコン・文言・書体・レイアウト・視覚要素を9段階で修正する。 | 34.5k | 16.1k | 61 | [見る](https://ai-design-skills.linklyai.page/ja/review/unslop) |
 | [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) | 配色、レイアウト、コンポーネント、モーションを、よくある AI 生成の見た目から遠ざけます。 | 12k | 16k | 52 | [見る](https://ai-design-skills.linklyai.page/ja/review/antislop-ui) |
 | [antislop-human](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-human) | 視力や手の動き、使用環境の異なる人が界面を使えるよう、コントラスト、キーボード操作、フォーカス、状態、操作の手がかりを改善します。 | 12k | 14k | 50 | [見る](https://ai-design-skills.linklyai.page/ja/review/antislop-human) |
-| [accessibility-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/accessibility-engineering) | 既存のインターフェースを WCAG 2.2 AA に照らして監査し、自動テストと手動テストで確認された違反を修正します。 | 127k | 17.7k | 50 |  |
 | [web-design-reviewer](https://github.com/github/awesome-copilot/tree/HEAD/skills/web-design-reviewer) | ローカルまたはリモートで稼働中のウェブサイトを視覚的に検査し、レスポンシブ対応、アクセシビリティ、レイアウトのデザイン上の問題をソースコード上で修正します。 | 42.5k | 15.2k | 45 | [見る](https://ai-design-skills.linklyai.page/ja/review/web-design-reviewer) |
 | [design-critique](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/design/skills/design-critique) | デザインの使いやすさ、視覚的階層、一貫性、アクセシビリティについて構造化されたフィードバックを提供します。 | 38.7k | 7.7k | 38 | [見る](https://ai-design-skills.linklyai.page/ja/review/design-critique) |
 | [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) | デザイナーの目線によるQA：視覚・余白・階層の問題を見つけて修正し、--build を指定するとUIを作成中にチェックします。 | 146k |  | 33 | [見る](https://ai-design-skills.linklyai.page/ja/review/design-review) |
@@ -168,7 +167,6 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | 文章、報告書、論文、メモ、アウトラインから、視覚的に統一された画像ベースの PPT/PPTX スライドを生成する。 | 8.7k | 5.9k | 24 | [見る](https://ai-design-skills.linklyai.page/ja/slides/codex-ppt) |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 単一ファイルの HTML スライドを生成し、WebGL 背景とプレゼンター表示を備えます。スタイルは2種類あり、電子雑誌／電子インク風（セリフ体、暖色調）と Swiss International 風（サンセリフ体、グリッド）から選べます。 | 31.8k |  | 23 | [見る](https://ai-design-skills.linklyai.page/ja/slides/guizang-ppt-skill) |
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 一から作成するか、PowerPoint ファイルを変換して、動きに富んだ見栄えの良い HTML プレゼンテーションを作成します。 | 35.2k |  | 17 | [見る](https://ai-design-skills.linklyai.page/ja/slides/frontend-slides) |
-| [html-to-ppt](https://github.com/claude-office-skills/skills/tree/HEAD/html-to-ppt) | Markdown または HTML の内容を、Marp のテーマとスタイルを用いて PowerPoint プレゼンテーションに変換します。 | 630 | 5.6k | 13 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 多様なスタイル、レイアウト、アニメーションに対応した、テンプレート駆動の専門的な静的 HTML プレゼンテーションを作成する。 | 9.6k |  | 13 | [見る](https://ai-design-skills.linklyai.page/ja/slides/html-ppt) |
 
 ## 図解とフローチャート
@@ -270,16 +268,13 @@ Claude Codeなら `~/.claude/skills/` に、他のエージェントなら各エ
 | [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) | WebGLまたはWebGPU上のthree.jsシーンに、キーフレーム、スケルタル、モーフターゲットのアニメーション、手続き型モーション、クリップのブレンドを追加します。 | 5.8k | 54.9k | 65 | [見る](https://ai-design-skills.linklyai.page/ja/3d/threejs-animation) |
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | three.js のマテリアルの選択と設定を助け、アンリット、PBR、トゥーン、点と線のマテリアルに加え、WebGPU のノードマテリアルと TSL による同等の記述を扱います。 | 5.8k | 48.1k | 64 | [見る](https://ai-design-skills.linklyai.page/ja/3d/threejs-materials) |
 | [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | three.js 向けにカスタム GLSL の頂点・フラグメントシェーダーを作成し、uniform、varying、インスタンシング、WebGPU 上の TSL ノードマテリアルを扱います。 | 5.8k | 48.6k | 64 | [見る](https://ai-design-skills.linklyai.page/ja/3d/threejs-shaders) |
-| [threejs-geometry](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-geometry) | 組み込みの形状、3D テキスト、カスタム頂点バッファ、インスタンス化・バッチ化されたメッシュ、点群など、three.js のジオメトリを作成します。 | 5.8k | 45.9k | 63 |  |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 3D CADの参数化部品、アセンブリ、機構、2D切断プロファイルを設計・編集し、build123d Pythonで記述してtext-to-cadビューアにライブ表示する。 | 29.4k | 16.9k | 52 | [見る](https://ai-design-skills.linklyai.page/ja/3d/cad) |
 | [threejs-aaa-graphics-builder](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-aaa-graphics-builder) | 美術ディレクションの評価、手続き型モデル、PBRマテリアル、ライティング、シェーダー、LODと描画予算、視覚評価により、Three.jsゲームの見た目を向上させる。 | 4.1k | 7.4k | 37 |  |
 | [blender-core](https://github.com/el4cteo/blender-skills/tree/HEAD/skills/blender-core) | Blender 5.2 LTS および 5.3 向けに、.blend ファイルの確認、ヘッドレスツールの実行、bpy API エラーの解決、アセット制作の計画を支援します。 | 7.9k | 5.1k | 36 |  |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 参考画像を、ジェネレーター、Blender によるクリーンアップ、ホストモデルとの類似性レビューを経て、テクスチャ付き GLB に変換する。 | 24k | 4.3k | 32 | [見る](https://ai-design-skills.linklyai.page/ja/3d/img2threejs) |
 | [threejs-game-director](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-game-director) | Three.js ブラウザゲームの構築、アップグレード、リリースを統括し、九つの関連 threejs-* スキルへ作業を振り分けます。 | 4.1k | 6.8k | 32 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | Claude Code と Three.js でコードから 8〜15 秒のシネマティックな 3D タイトルシーケンスを作成し、照明の効いたシーンをカメラが進んでタイトルで締めくくります。 | 1.2k | 6.7k | 24 | [見る](https://ai-design-skills.linklyai.page/ja/3d/title-sequence-3d) |
-| [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/threejs-webgl) | Three.js を使ったインタラクティブな 3D シーンの構築を支援し、カメラ、ライティング、マテリアル、モデル、影、パフォーマンス最適化を扱います。 | 1.6k | 6.2k | 19 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | 編集モード、モディファイア、コレクション、精密モデリング、シーン整理に対応する中核的な Blender モデリングの専門スキル。 | 9.9k |  | 13 | [見る](https://ai-design-skills.linklyai.page/ja/3d/blender) |
-| [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/react-three-fiber) | React Three Fiber で React に宣言的な3Dシーンを構築する方法を、Canvas、フック、アセット読み込み、インスタンシングを含めて解説する。 | 1.6k | 5k | 11 |  |
 
 <sub>スター数とインストール数は毎週更新しています。最終更新：2026-12-28。</sub>
 <!-- LIST:END -->

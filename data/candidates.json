@@ -35463,6 +35463,240 @@
       "first_seen": "2026-12-11",
       "status": "excluded",
       "reason": "mainly about brand messaging"
+    },
+    {
+      "id": "cloudai-x/threejs-skills/threejs-geometry",
+      "name": "threejs-geometry",
+      "url": "https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-geometry",
+      "repo": "https://github.com/cloudai-x/threejs-skills",
+      "install": "npx skills add https://github.com/cloudai-x/threejs-skills --skill threejs-geometry",
+      "description": {
+        "en": "Builds three.js geometry from built-in shapes, 3D text, custom vertex buffers, instanced and batched meshes, and point clouds.",
+        "zh": "使用 three.js 构建几何体，包括内置形状、3D 文字、自定义顶点缓冲区、实例化与批量网格以及点云。",
+        "ja": "組み込みの形状、3D テキスト、カスタム頂点バッファ、インスタンス化・バッチ化されたメッシュ、点群など、three.js のジオメトリを作成します。",
+        "es": "Crea geometría de three.js a partir de formas integradas, texto 3D, buffers de vértices personalizados, mallas instanciadas y por lotes, y nubes de puntos.",
+        "fr": "Crée la géométrie three.js à partir de formes intégrées, de texte 3D, de tampons de sommets personnalisés, de maillages instanciés et par lots, et de nuages de points.",
+        "ru": "Создаёт геометрию three.js: встроенные формы, 3D-текст, пользовательские буферы вершин, инстансированные и пакетные меши, а также облака точек."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 5774,
+      "installs": {
+        "skills_sh": 45949,
+        "skills_sh_prev": 45949,
+        "skills_sh_prev_at": "2026-12-28",
+        "skills_sh_week": 4435
+      },
+      "updated": "2026-12-23",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 62.8,
+      "path": "skills/threejs-geometry/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "3231ccc8ed0a1568dfa11b589b3be04cee9c5b56019ded3dd5ccdfb8c9ee0ae2",
+        "prompt": 4,
+        "fit": 0.94,
+        "wrapper": 0.02,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-28"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "three.js geometry API reference, not visual design",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "addyosmani/agent-skills/accessibility-engineering",
+      "name": "accessibility-engineering",
+      "url": "https://github.com/addyosmani/agent-skills/tree/HEAD/skills/accessibility-engineering",
+      "repo": "https://github.com/addyosmani/agent-skills",
+      "install": "npx skills add https://github.com/addyosmani/agent-skills --skill accessibility-engineering",
+      "description": {
+        "en": "Audits existing interfaces against WCAG 2.2 AA and fixes verified violations found by automated and manual testing.",
+        "zh": "依据 WCAG 2.2 AA 审核现有界面，并修复经自动化与人工测试确认的无障碍违规问题。",
+        "ja": "既存のインターフェースを WCAG 2.2 AA に照らして監査し、自動テストと手動テストで確認された違反を修正します。",
+        "es": "Audita interfaces existentes según WCAG 2.2 AA y corrige las infracciones verificadas mediante pruebas automáticas y manuales.",
+        "fr": "Audite les interfaces existantes selon WCAG 2.2 AA et corrige les non-conformités vérifiées par des tests automatisés et manuels.",
+        "ru": "Проверяет существующие интерфейсы на соответствие WCAG 2.2 AA и устраняет подтверждённые нарушения, выявленные автоматическими и ручными тестами."
+      },
+      "lists": [
+        "review"
+      ],
+      "primary": "review",
+      "stars": 127034,
+      "installs": {
+        "skills_sh": 17721,
+        "skills_sh_prev": 17721,
+        "skills_sh_prev_at": "2026-12-28"
+      },
+      "updated": "2026-11-24",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 50,
+      "path": "skills/accessibility-engineering/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe",
+        "prompt": 4,
+        "fit": 0.79,
+        "wrapper": 0.04,
+        "office": 0.02,
+        "list": "review",
+        "at": "2026-12-28"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "accessibility compliance engineering, not visual design",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "freshtechbro/claudedesignskills/threejs-webgl",
+      "name": "threejs-webgl",
+      "url": "https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/threejs-webgl",
+      "repo": "https://github.com/freshtechbro/claudedesignskills",
+      "install": "npx skills add https://github.com/freshtechbro/claudedesignskills --skill threejs-webgl",
+      "description": {
+        "en": "Guides building interactive 3D scenes with Three.js, covering cameras, lighting, materials, models, shadows, and performance tuning.",
+        "zh": "指导使用 Three.js 构建交互式 3D 场景，涵盖相机、光照、材质、模型、阴影和性能优化。",
+        "ja": "Three.js を使ったインタラクティブな 3D シーンの構築を支援し、カメラ、ライティング、マテリアル、モデル、影、パフォーマンス最適化を扱います。",
+        "es": "Guía la creación de escenas 3D interactivas con Three.js, abarcando cámaras, iluminación, materiales, modelos, sombras y optimización del rendimiento.",
+        "fr": "Guide la création de scènes 3D interactives avec Three.js, couvrant caméras, éclairage, matériaux, modèles, ombres et optimisation des performances.",
+        "ru": "Помогает создавать интерактивные 3D-сцены с Three.js, охватывая камеры, освещение, материалы, модели, тени и оптимизацию производительности."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 1593,
+      "installs": {
+        "skills_sh": 6245,
+        "skills_sh_prev": 6245,
+        "skills_sh_prev_at": "2026-12-28",
+        "skills_sh_week": 366
+      },
+      "updated": "2025-10-25",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 19.3,
+      "path": ".claude/skills/threejs-webgl/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "2fb912c851db124e212afdd2e80b5213f756ca62af6e2eb50de320f6f8ba4f9e",
+        "prompt": 4,
+        "fit": 0.95,
+        "wrapper": 0.02,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "general three.js API tutorial, not visual design",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "claude-office-skills/skills/html-to-ppt",
+      "name": "html-to-ppt",
+      "url": "https://github.com/claude-office-skills/skills/tree/HEAD/html-to-ppt",
+      "repo": "https://github.com/claude-office-skills/skills",
+      "install": "npx skills add https://github.com/claude-office-skills/skills --skill html-to-ppt",
+      "description": {
+        "en": "Converts Markdown or HTML content into PowerPoint slide decks using Marp themes and styling.",
+        "zh": "使用 Marp 将 Markdown 或 HTML 内容转换为 PowerPoint 演示文稿，并支持主题与样式设置。",
+        "ja": "Markdown または HTML の内容を、Marp のテーマとスタイルを用いて PowerPoint プレゼンテーションに変換します。",
+        "es": "Convierte contenido Markdown o HTML en presentaciones de PowerPoint usando temas y estilos de Marp.",
+        "fr": "Convertit du contenu Markdown ou HTML en présentations PowerPoint à l'aide des thèmes et styles de Marp.",
+        "ru": "Преобразует содержимое в формате Markdown или HTML в презентации PowerPoint с помощью тем и стилей Marp."
+      },
+      "lists": [
+        "slides"
+      ],
+      "primary": "slides",
+      "stars": 630,
+      "installs": {
+        "skills_sh": 5645,
+        "skills_sh_prev": 5645,
+        "skills_sh_prev_at": "2026-12-28",
+        "skills_sh_week": 135
+      },
+      "updated": "2026-01-30",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 12.8,
+      "path": "html-to-ppt/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "41d80137c17f97e84f4c6ef19590eb6b2c41308d3ee36cbbb9eb1a94986d3991",
+        "prompt": 4,
+        "fit": 0.82,
+        "wrapper": 0.39,
+        "office": 0.05,
+        "list": "slides",
+        "at": "2026-12-10"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "generates office files, no design guidance",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "freshtechbro/claudedesignskills/react-three-fiber",
+      "name": "react-three-fiber",
+      "url": "https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/react-three-fiber",
+      "repo": "https://github.com/freshtechbro/claudedesignskills",
+      "install": "npx skills add https://github.com/freshtechbro/claudedesignskills --skill react-three-fiber",
+      "description": {
+        "en": "Explains how to build declarative 3D scenes in React with React Three Fiber, covering Canvas, hooks, asset loading and instancing.",
+        "zh": "介绍如何使用 React Three Fiber 在 React 中构建声明式 3D 场景，涵盖 Canvas、钩子、资源加载和实例化。",
+        "ja": "React Three Fiber で React に宣言的な3Dシーンを構築する方法を、Canvas、フック、アセット読み込み、インスタンシングを含めて解説する。",
+        "es": "Explica cómo crear escenas 3D declarativas en React con React Three Fiber, incluyendo Canvas, hooks, carga de recursos e instanciado.",
+        "fr": "Explique comment construire des scènes 3D déclaratives dans React avec React Three Fiber, couvrant Canvas, hooks, chargement de ressources et instanciation.",
+        "ru": "Объясняет, как строить декларативные 3D-сцены в React с помощью React Three Fiber: Canvas, хуки, загрузка ресурсов и инстансинг."
+      },
+      "lists": [
+        "3d"
+      ],
+      "primary": "3d",
+      "stars": 1593,
+      "installs": {
+        "skills_sh": 5007,
+        "skills_sh_prev": 5007,
+        "skills_sh_prev_at": "2026-12-28",
+        "skills_sh_week": 82
+      },
+      "updated": "2025-10-25",
+      "license": "MIT",
+      "official": false,
+      "images": [],
+      "demo": null,
+      "score": 10.5,
+      "path": ".claude/skills/react-three-fiber/SKILL.md",
+      "judged": {
+        "model": "typesafe/jev-1.13-20260917",
+        "hash": "f9747e9e93bf939a1eff4a1c845146f38d8f9e06655be58653a9f95f36c342cc",
+        "prompt": 4,
+        "fit": 0.94,
+        "wrapper": 0.02,
+        "office": 0.01,
+        "list": "3d",
+        "at": "2026-12-14"
+      },
+      "service": false,
+      "status": "excluded",
+      "reason": "React Three Fiber API reference, not visual design",
+      "first_seen": "2026-12-14"
     }
   ]
 }

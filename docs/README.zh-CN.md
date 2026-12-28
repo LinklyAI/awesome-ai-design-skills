@@ -93,7 +93,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [unslop](https://github.com/heydamir/unslop/tree/HEAD/skills/unslop) | 将看起来像 AI 生成的 vibecoded 界面改造成有自身风格的设计界面，分九个步骤修复间距、配色、图标、文案、字体、布局和视觉细节。 | 34.5k | 16.1k | 61 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/unslop) |
 | [antislop-ui](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-ui) | 让配色、布局、组件和动效远离常见的 AI 生成风格。 | 12k | 16k | 52 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/antislop-ui) |
 | [antislop-human](https://github.com/miqdadbadjuber/anti-slop/tree/HEAD/skills/antislop-human) | 使界面可供视力、双手和使用环境各不相同的人使用，涵盖对比度、键盘操作、焦点、状态和交互提示。 | 12k | 14k | 50 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/antislop-human) |
-| [accessibility-engineering](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/accessibility-engineering) | 依据 WCAG 2.2 AA 审核现有界面，并修复经自动化与人工测试确认的无障碍违规问题。 | 127k | 17.7k | 50 |  |
 | [web-design-reviewer](https://github.com/github/awesome-copilot/tree/HEAD/skills/web-design-reviewer) | 通过视觉检查本地或远程运行的网站，并在源代码中修复响应式、无障碍和布局等设计问题。 | 42.5k | 15.2k | 45 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/web-design-reviewer) |
 | [design-critique](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/design/skills/design-critique) | 提供关于设计可用性、视觉层级、一致性和无障碍性的结构化反馈。 | 38.7k | 7.7k | 38 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/design-critique) |
 | [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) | 设计师视角的质检：发现并修复视觉、间距和层级问题；--build 在你构建界面时同步检查。 | 146k |  | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/design-review) |
@@ -168,7 +167,6 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/tree/HEAD/skills/codex-ppt) | 从文章、报告、论文、笔记或大纲生成视觉风格统一的图片式 PPT/PPTX 演示文稿。 | 8.7k | 5.9k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/codex-ppt) |
 | [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 生成单文件 HTML 幻灯片，带 WebGL 背景和演讲者视图，提供两种风格：电子杂志/电子墨水风格（衬线体、暖色调）和 Swiss International 风格（无衬线体、网格布局）。 | 31.8k |  | 23 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/guizang-ppt-skill) |
 | [frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 从零开始或通过转换 PowerPoint 文件，创建极具视觉冲击力、动画丰富的 HTML 演示文稿。 | 35.2k |  | 17 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/frontend-slides) |
-| [html-to-ppt](https://github.com/claude-office-skills/skills/tree/HEAD/html-to-ppt) | 使用 Marp 将 Markdown 或 HTML 内容转换为 PowerPoint 演示文稿，并支持主题与样式设置。 | 630 | 5.6k | 13 |  |
 | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | 创建多种风格、版式和动画的专业静态 HTML 演示文稿，全部由模板驱动。 | 9.6k |  | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/slides/html-ppt) |
 
 ## 图示与流程图
@@ -270,16 +268,13 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-animation](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-animation) | 为WebGL或WebGPU上的three.js场景添加关键帧、骨骼与变形目标动画、程序化运动以及动画片段混合功能。 | 5.8k | 54.9k | 65 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-animation) |
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | 帮助选择并配置 three.js 材质，涵盖无光照、PBR、卡通、点和线材质，以及 WebGPU 节点材质与 TSL 的对应写法。 | 5.8k | 48.1k | 64 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-materials) |
 | [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | 为 three.js 编写自定义 GLSL 顶点和片段着色器，涵盖 uniform、varying、实例化以及 WebGPU 上的 TSL 节点材质。 | 5.8k | 48.6k | 64 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-shaders) |
-| [threejs-geometry](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-geometry) | 使用 three.js 构建几何体，包括内置形状、3D 文字、自定义顶点缓冲区、实例化与批量网格以及点云。 | 5.8k | 45.9k | 63 |  |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 设计并编辑3D CAD模型，包括参数化零件、装配体、机构和2D切割轮廓，以build123d Python代码编写，并在text-to-cad查看器中实时显示。 | 29.4k | 16.9k | 52 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/cad) |
 | [threejs-aaa-graphics-builder](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-aaa-graphics-builder) | 通过美术评审、程序化模型、PBR材质、光照阴影、着色器、LOD与渲染预算以及视觉评分，提升Three.js游戏的画面效果。 | 4.1k | 7.4k | 37 |  |
 | [blender-core](https://github.com/el4cteo/blender-skills/tree/HEAD/skills/blender-core) | 为 Blender 5.2 LTS 和 5.3 提供入口，用于检查 .blend 文件、运行无界面工具、修复 bpy API 错误并规划资产项目。 | 7.9k | 5.1k | 36 |  |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图像通过生成器、Blender 清理和宿主模型相似度审查，转换为带纹理的 GLB 模型。 | 24k | 4.3k | 32 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/img2threejs) |
 | [threejs-game-director](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-game-director) | 协调 Three.js 浏览器游戏的构建、升级和交付，并将工作分派给九个相关的 threejs-* 技能。 | 4.1k | 6.8k | 32 |  |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | 使用 Claude Code 和 Three.js 以代码制作一段 8–15 秒的电影感 3D 片头，镜头穿行于灯光场景并以标题收尾。 | 1.2k | 6.7k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/title-sequence-3d) |
-| [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/threejs-webgl) | 指导使用 Three.js 构建交互式 3D 场景，涵盖相机、光照、材质、模型、阴影和性能优化。 | 1.6k | 6.2k | 19 |  |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Blender 核心建模专家，涵盖编辑模式、修改器、集合、精确建模与场景组织。 | 9.9k |  | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/blender) |
-| [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/react-three-fiber) | 介绍如何使用 React Three Fiber 在 React 中构建声明式 3D 场景，涵盖 Canvas、钩子、资源加载和实例化。 | 1.6k | 5k | 11 |  |
 
 <sub>星数和安装量每周更新，最近一次：2026-12-28。</sub>
 <!-- LIST:END -->
