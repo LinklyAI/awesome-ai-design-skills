@@ -72,16 +72,16 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/HEAD/cli/assets/skills/ui-styling) | 创建美观且无障碍的用户界面，使用基于 Radix UI + Tailwind 构建的 shadcn/ui 组件、Tailwind CSS 实用优先样式以及基于 canvas 的视觉… | 174k |  | 34 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/ui-styling) |
 | [design-shotgun](https://github.com/garrytan/gstack/tree/HEAD/design-shotgun) | 生成AI设计变体，打开对比看板，收集反馈并持续迭代。 | 146k |  | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/design-shotgun) |
 | [figma-generate-design](https://github.com/figma/mcp-server-guide/tree/HEAD/skills/figma-generate-design) | 基于设计系统的组件、变量和样式，构建或更新 Figma 页面与组合视图，而非使用硬编码值。 | 2.7k | 7.6k | 30 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/figma-generate-design) |
-| [extract-taste](https://github.com/ibelick/skills/tree/HEAD/skills/extract-taste) | 将任意视觉参考（网站、图片、视频或应用）转换为一张用真实代码呈现其风格的画布，包括配色、字体、字号层级、标志性瞬间和关键元素。 | 3.9k | 4.9k | 29 |  |
+| [extract-taste](https://github.com/ibelick/skills/tree/HEAD/skills/extract-taste) | 将任意视觉参考（网站、图片、视频或应用）转换为一张用真实代码呈现其风格的画布，包括配色、字体、字号层级、标志性瞬间和关键元素。 | 3.9k | 4.9k | 29 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/extract-taste) |
 | [frontend-skill](https://github.com/nexu-io/open-design/tree/HEAD/skills/frontend-skill) | OpenAI 的前端技能，已镜像到 Open Design 中，可用克制的版面构图打造出色的落地页和应用界面。 | 114k | 3.6k | 28 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/frontend-skill) |
-| [ui](https://github.com/tw93/waza/tree/HEAD/skills/ui) | 构建具有鲜明风格的生产级页面、组件与排版，并依据截图和渲染结果检查视觉修复。 | 7.8k | 5.3k | 27 |  |
+| [ui](https://github.com/tw93/waza/tree/HEAD/skills/ui) | 构建具有鲜明风格的生产级页面、组件与排版，并依据截图和渲染结果检查视觉修复。 | 7.8k | 5.3k | 27 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/ui) |
 | [bencium-innovative-ux-designer](https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-innovative-ux-designer/skills/bencium-innovative-ux-designer) | 通过仅用字体排版的十个独立方向，为品牌、网页或产品设计打造原创视觉语言，最终方向由人来决定。 | 517 | 9.4k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/bencium-innovative-ux-designer) |
 | [image-to-code](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/web-design/image-to-code) | 先生成网站设计图，再将其用代码实现。 | 14.4k |  | 22 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/image-to-code) |
 | [landing-page-design](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/landing-page-design) | 用于构建高转化率落地页的完整体系，涵盖需求访谈问题、页面结构、版式选择、转化文案、SEO，以及严格的视觉规则。 | 18k |  | 20 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/landing-page-design) |
 | [design-first-ui-prompting](https://github.com/MengTo/Skills/tree/HEAD/agent-skills/ui/design-first-ui-prompting) | 编写以设计为先、基于规格的 UI 生成提示词。 | 14.4k | 3.2k | 17 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/design-first-ui-prompting) |
 | [design-systems-slds-apply](https://github.com/forcedotcom/sf-skills/tree/HEAD/skills/design-systems-slds-apply) | 指导智能体使用正确的蓝图、样式钩子、实用类和图标来构建符合 SLDS 规范的界面。 | 1.8k | 6.4k | 16 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/design-systems-slds-apply) |
 | [frontend-app-builder](https://github.com/openai/plugins/tree/HEAD/plugins/build-web-apps/skills/frontend-app-builder) | OpenAI 推出的技能，用于从零开始构建新的前端应用、仪表盘、游戏和以视觉为主的用户界面。 | 13.4k | 627 | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/frontend-app-builder) |
-| [bencium-controlled-ux-designer](https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-controlled-ux-designer/skills/bencium-controlled-ux-designer) | 帮助智能体构建无障碍且独特的界面，在修改颜色、字体或布局前先提出设计方案并征求确认。 | 517 | 5.5k | 9 |  |
+| [bencium-controlled-ux-designer](https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-controlled-ux-designer/skills/bencium-controlled-ux-designer) | 帮助智能体构建无障碍且独特的界面，在修改颜色、字体或布局前先提出设计方案并征求确认。 | 517 | 5.5k | 9 | [查看](https://ai-design-skills.linklyai.page/zh-cn/frontend/bencium-controlled-ux-designer) |
 
 ## 设计评审与打磨
 
@@ -97,8 +97,8 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [design-critique](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/design/skills/design-critique) | 提供关于设计可用性、视觉层级、一致性和无障碍性的结构化反馈。 | 38.7k | 7.7k | 38 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/design-critique) |
 | [design-review](https://github.com/garrytan/gstack/tree/HEAD/design-review) | 设计师视角的质检：发现并修复视觉、间距和层级问题；--build 在你构建界面时同步检查。 | 146k |  | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/design-review) |
 | [agentation-self-driving](https://github.com/benjitaylor/agentation/tree/HEAD/skills/agentation-self-driving) | 自主为网页添加设计评审批注，通过 Agentation 工具栏在可见浏览器中完成。 | 5.8k | 7.4k | 23 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/agentation-self-driving) |
-| [unslop-ui](https://github.com/felipebasurto/unslop-ui/tree/HEAD/skills/unslop-ui) | 移除网页、应用、仪表盘和图表中的 AI 生成痕迹，包括套话文案、装饰元素、视觉噪音以及布局和交互上的惯用做法。 | 1.4k | 4.5k | 15 |  |
-| [ui-audit](https://clawhub.ai/tommygeoco/skills/ui-audit) | 依据久经验证的 UX 原则评估界面的视觉层级、无障碍、认知负荷和导航，基于 Making UX Decisions 一书。 |  | 10.6k (ClawHub) | 13 |  |
+| [unslop-ui](https://github.com/felipebasurto/unslop-ui/tree/HEAD/skills/unslop-ui) | 移除网页、应用、仪表盘和图表中的 AI 生成痕迹，包括套话文案、装饰元素、视觉噪音以及布局和交互上的惯用做法。 | 1.4k | 4.5k | 15 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/unslop-ui) |
+| [ui-audit](https://clawhub.ai/tommygeoco/skills/ui-audit) | 依据久经验证的 UX 原则评估界面的视觉层级、无障碍、认知负荷和导航，基于 Making UX Decisions 一书。 |  | 10.6k (ClawHub) | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/review/ui-audit) |
 
 ## 设计系统与品牌
 
@@ -115,8 +115,8 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [expo-design-system](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-design-system) | 为 Expo 应用创建或扩展设计令牌和可复用组件，并审计硬编码的颜色、间距和字体是否偏离体系。 | 4.5k | 30.3k | 50 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/expo-design-system) |
 | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 从知名品牌网站中提取的 DESIGN.md 文件；将其放入项目中即可借用该品牌的外观。 | 147k |  | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/awesome-design-md) |
 | [brand-intake](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/brand-intake) | 通过简短访谈和参考画面，生成 brand.md、MOTION.md 以及 CLAUDE.md 规则，使动效作品遵循你的品牌风格。 | 1.2k | 7k | 26 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/brand-intake) |
-| [figma-generate-library](https://github.com/figma/mcp-server-guide/tree/HEAD/skills/figma-generate-library) | 从代码构建或更新 Figma 设计系统，涵盖变量、组件变体、浅色与深色主题以及设计令牌绑定。 | 2.7k | 5.5k | 25 |  |
-| [figma-designer](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/figma-designer) | 通过绑定变量、文本样式、自动布局和组件，在基于 Tailwind 的固定设计令牌体系中构建 Figma 设计。 | 18k | 5.3k | 25 |  |
+| [figma-generate-library](https://github.com/figma/mcp-server-guide/tree/HEAD/skills/figma-generate-library) | 从代码构建或更新 Figma 设计系统，涵盖变量、组件变体、浅色与深色主题以及设计令牌绑定。 | 2.7k | 5.5k | 25 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/figma-generate-library) |
+| [figma-designer](https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/figma-designer) | 通过绑定变量、文本样式、自动布局和组件，在基于 Tailwind 的固定设计令牌体系中构建 Figma 设计。 | 18k | 5.3k | 25 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/figma-designer) |
 | [design.md](https://github.com/google-labs-code/design.md) | Google 推出的开放格式，用于向编码智能体描述视觉识别系统，并提供代码检查工具和令牌导出功能。 | 30.3k |  | 16 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/design-md-spec) |
 | [design-tokens](https://github.com/julianoczkowski/designer-skills/tree/HEAD/design-tokens) | 生成一个设计令牌文件，包含语义化颜色、间距、字体、动效以及浅色和深色配色，输出为 CSS 变量或 Tailwind 配置。 | 630 | 6.7k | 14 | [查看](https://ai-design-skills.linklyai.page/zh-cn/design-system/design-tokens) |
 
@@ -136,12 +136,12 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [motion-design](https://github.com/LottieFiles/motion-design-skill/tree/HEAD/skills/motion-design) | 应用动效设计原则，创建情感驱动、技术上可靠的动画和过渡效果。 | 5.2k | 40.3k | 55 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/motion-design) |
 | [expo-animation](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-animation) | 构建运行在 UI 线程上的 React Native 与 Expo 动画，涵盖手势、底部面板、页面转场和触觉反馈。 | 4.5k | 28.9k | 50 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/expo-animation) |
 | [microinteractions](https://github.com/wondelai/skills/tree/HEAD/microinteractions) | 设计切换开关、加载状态和表单校验等小型交互细节，涵盖触发方式、规则、反馈与循环模式。 | 4.3k | 9.9k | 41 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/microinteractions) |
-| [svg-character-animation](https://github.com/openmontageinc/openmontage/tree/HEAD/.agents/skills/svg-character-animation) | 使用 GSAP 时间线、CSS 变换以及与 Remotion 帧同步的 HyperFrames 预览，为 SVG 角色骨骼制作动画。 | 91.5k | 5k | 33 |  |
+| [svg-character-animation](https://github.com/openmontageinc/openmontage/tree/HEAD/.agents/skills/svg-character-animation) | 使用 GSAP 时间线、CSS 变换以及与 Remotion 帧同步的 HyperFrames 预览，为 SVG 角色骨骼制作动画。 | 91.5k | 5k | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/svg-character-animation) |
 | [design-motion-principles](https://github.com/kylezantos/design-motion-principles/tree/HEAD/skills/design-motion-principles) | 为界面动效提供目的明确的实现方案，并审查现有动画中的 AI 套路化动效模式，依据 Emil Kowalski、Jakub Krehel 和 Jhey Tompkins 的视角加权评估。 | 1.8k | 17.5k | 32 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/design-motion-principles) |
-| [reanimate](https://github.com/niazmorshed2007/reanimate/tree/HEAD/skills/reanimate) | 将网页区块、组件、视频或 canvas 动画逐帧克隆到你的代码库中，并与参考源逐帧比对验证。 | 4.4k | 10.6k | 29 |  |
+| [reanimate](https://github.com/niazmorshed2007/reanimate/tree/HEAD/skills/reanimate) | 将网页区块、组件、视频或 canvas 动画逐帧克隆到你的代码库中，并与参考源逐帧比对验证。 | 4.4k | 10.6k | 29 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/reanimate) |
 | [swiftui-animation](https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swiftui-animation) | 编写、诊断和审查 SwiftUI 动画，涵盖显式与隐式动画、弹簧、转场、关键帧，并支持 Reduce Motion 设置。 | 1.4k | 6.4k | 26 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/swiftui-animation) |
 | [motion-framer](https://github.com/freshtechbro/claudedesignskills/tree/HEAD/.claude/skills/motion-framer) | 为 React 和 JavaScript 界面添加声明式动画，涵盖手势交互、布局过渡、退出动画、弹簧物理效果和滚动效果。 | 1.6k | 8.1k | 23 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/motion-framer) |
-| [cinematic-gsap-lenis-motion-system](https://github.com/mengto/skills/tree/HEAD/agent-skills/web-design/cinematic-gsap-lenis-motion-system) | 使用 GSAP、ScrollTrigger 和 Lenis 构建一套连贯的电影感网页动效系统，涵盖平滑滚动、文字揭示、视差和光标效果。 | 14.4k | 5.3k | 22 |  |
+| [cinematic-gsap-lenis-motion-system](https://github.com/mengto/skills/tree/HEAD/agent-skills/web-design/cinematic-gsap-lenis-motion-system) | 使用 GSAP、ScrollTrigger 和 Lenis 构建一套连贯的电影感网页动效系统，涵盖平滑滚动、文字揭示、视差和光标效果。 | 14.4k | 5.3k | 22 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/cinematic-gsap-lenis-motion-system) |
 | [transitions](https://github.com/Jakubantalik/transitions.dev/tree/HEAD/skills/transitions-dev) | 面向生产环境的 Web 应用 CSS 过渡效果。 | 8.4k |  | 19 | [查看](https://ai-design-skills.linklyai.page/zh-cn/animation/transitions) |
 
 ## 幻灯片与文档
@@ -183,9 +183,9 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill) | 生成 .excalidraw JSON 图表，以视觉方式呈现关系与流程，而不只是带标签的方框。 | 5.5k | 9.6k | 27 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/excalidraw-diagram) |
 | [pr-walkthrough](https://github.com/warpdotdev/common-skills/tree/HEAD/.agents/skills/pr-walkthrough) | 生成可离线打开的静态 D3 拉取请求导览站点，提供四个可切换的画布视图，帮助评审者快速把握变更。 | 793 | 29.4k | 27 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/pr-walkthrough) |
 | [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 创建精确的 SVG 技术图表，导出 PNG 或离线 HTML，并将受支持的语义化 SVG 制作成 GIF 动画。 | 12.3k |  | 18 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/fireworks-tech-graph) |
-| [html-diagram](https://github.com/plannotator/effective-html/tree/HEAD/skills/html-diagram) | 构建独立的 HTML 图表，以最贴合主题的形式呈现关系、顺序、状态或层级。 | 4.5k | 4.9k | 15 |  |
-| [pretty-mermaid](https://github.com/imxv/pretty-mermaid-skills) | 生成并渲染 Mermaid 图表，输出为带主题的 SVG、PNG 或 ASCII/Unicode 文本，适用于文档、终端和 CI。 | 1.6k | 5k | 12 |  |
-| [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/mermaid-diagrams) | 指导使用 Mermaid 文本语法创建软件图表，涵盖类图、时序图、流程图、ERD、C4、状态图等多种图表类型。 | 2.8k | 5.4k | 12 |  |
+| [html-diagram](https://github.com/plannotator/effective-html/tree/HEAD/skills/html-diagram) | 构建独立的 HTML 图表，以最贴合主题的形式呈现关系、顺序、状态或层级。 | 4.5k | 4.9k | 15 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/html-diagram) |
+| [pretty-mermaid](https://github.com/imxv/pretty-mermaid-skills) | 生成并渲染 Mermaid 图表，输出为带主题的 SVG、PNG 或 ASCII/Unicode 文本，适用于文档、终端和 CI。 | 1.6k | 5k | 12 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/pretty-mermaid) |
+| [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/mermaid-diagrams) | 指导使用 Mermaid 文本语法创建软件图表，涵盖类图、时序图、流程图、ERD、C4、状态图等多种图表类型。 | 2.8k | 5.4k | 12 | [查看](https://ai-design-skills.linklyai.page/zh-cn/diagrams/mermaid-diagrams) |
 
 ## 图片、海报与 Logo
 
@@ -198,18 +198,17 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [higgsfield-youtube-thumbnail](https://github.com/higgsfield-ai/skills/tree/HEAD/higgsfield-youtube-thumbnail) | 通过 Higgsfield CLI 创建高点击率的 YouTube 缩略图和竖版视频封面。需要第三方服务的账号。 | 2.3k | 170k | 66 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/higgsfield-youtube-thumbnail) |
 | [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-infographic) | 生成专业信息图，提供21种布局类型和22种视觉风格。 | 28.8k | 35k | 55 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/baoyu-infographic) |
 | [baoyu-image-gen](https://github.com/jimliu/baoyu-skills/tree/HEAD/skills/baoyu-image-gen) | 通过多个 AI 服务商生成图片，支持参考图、宽高比，以及基于已保存提示词文件的批量生成。需要第三方服务的账号。 | 28.8k | 35.6k | 55 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/baoyu-image-gen) |
-| [story-cover](https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover) | 为小说构建封面提示词，并生成包含书名、笔名且匹配题材和平台尺寸的封面图。 | 10k | 20.9k | 54 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/story-cover) |
+| [story-cover](https://github.com/zenstory-ai/oh-story/tree/HEAD/skills/story-cover) | 构建小说封面提示词，并通过内置生图工具或 GPT-Image-2.6 生成带书名和笔名的封面图。 | 10k | 21.7k | 54 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/story-cover) |
 | [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-cover-image) | 生成文章封面图，从类型、配色、渲染、文字和情绪五个维度出发，结合11种配色方案和7种渲染风格。 | 28.8k | 33.8k | 53 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/baoyu-cover-image) |
 | [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/tree/HEAD/skills/baoyu-article-illustrator) | 分析文章结构，找出需要配图的位置，并通过 Type × Style × Palette 三维方法生成插图。 | 28.8k | 33.5k | 53 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/baoyu-article-illustrator) |
-| [story-cover](https://github.com/zenstory-ai/oh-story/tree/HEAD/skills/story-cover) | 构建小说封面提示词，并通过内置生图工具或 GPT-Image-2.6 生成带书名和笔名的封面图。 | 10k | 21.7k | 43 |  |
 | [logo-design](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | 为标志与品牌标识设计提供从需求简报到生产用SVG文件的全流程指导，包括测试、演示板和可检索的参考标志库。 | 10.1k | 7.8k | 38 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/logo-design) |
 | [imagegen](https://github.com/openai/skills/tree/HEAD/skills/.system/imagegen) | 生成或编辑位图图像，如照片、插图、纹理、精灵图和透明背景抠图，用于项目素材。 | 30.8k | 7.8k | 35 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/imagegen) |
 | [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | 根据文章、脚本、截图和用户视频，生成 Guizang 风格的社交卡片组、实况照片动态卡片和微信公众号封面组合。 | 8.7k | 6.1k | 26 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/guizang-social-card-skill) |
 | [poster-hero](https://github.com/nexu-io/open-design/tree/HEAD/skills/poster-hero) | 竖版海报或朋友圈风格的分享图片，具有强烈的视觉冲击力。 | 114k | 3.5k | 26 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/poster-hero) |
 | [image-generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 通过选择合适的模型、编写更有效的提示词并控制风格，提升 AI 图像的生成与编辑效果。 |  | 13.9k (ClawHub) | 26 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/image-generation) |
-| [threejs-image-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-image-generator) | 为 Three.js 游戏生成并编辑 2D 图像资产，如概念图、纹理、贴花、图标和天空背景板，基于 Gemini 图像 API。需要第三方服务的账号。 | 4.1k | 6.3k | 24 |  |
+| [threejs-image-generator](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-image-generator) | 为 Three.js 游戏生成并编辑 2D 图像资产，如概念图、纹理、贴花、图标和天空背景板，基于 Gemini 图像 API。需要第三方服务的账号。 | 4.1k | 6.3k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/threejs-image-generator) |
 | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/HEAD/skills/logo-design) | 专业的标志与品牌标识设计，从需求简报到生产文件。 | 10.1k |  | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/logo-design-skill) |
-| [logo-generator](https://github.com/op7418/logo-generator-skill) | 根据产品信息生成多种SVG标志方案，并使用Nano Banana（Gemini图像生成）制作12种背景风格的展示图。 | 2.5k | 4.7k | 9 |  |
+| [logo-generator](https://github.com/op7418/logo-generator-skill) | 根据产品信息生成多种SVG标志方案，并使用Nano Banana（Gemini图像生成）制作12种背景风格的展示图。 | 2.5k | 4.7k | 9 | [查看](https://ai-design-skills.linklyai.page/zh-cn/images/logo-generator) |
 
 ## 视频
 
@@ -238,12 +237,12 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [apple-design](https://github.com/emilkowalski/skills/tree/HEAD/skills/apple-design) | 将苹果公司的界面设计与流畅、贴近物理规律的动效方法移植到网页中。 | 68.8k | 405k | 88 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/apple-design) |
 | [swiftui-expert-skill](https://github.com/avdlee/swiftui-agent-skill/tree/HEAD/skills/swiftui-expert-skill) | 指导编写、审查和重构 iOS 与 macOS 的 SwiftUI 代码，涵盖状态管理、布局、性能、动画和 API 迁移。 | 4k | 39.2k | 50 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/swiftui-expert-skill) |
 | [mobile-ios-design](https://github.com/wshobson/agents/tree/HEAD/plugins/ui-design/skills/mobile-ios-design) | 指导使用 SwiftUI 构建符合 Apple Human Interface Guidelines 的原生 iOS 界面。 | 44.2k | 26.8k | 50 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/mobile-ios-design) |
-| [expo-native-ui](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-native-ui) | 构建具有原生质感的 Expo 界面，涵盖 Apple HIG 样式、语义颜色、原生控件、SF Symbols、媒体、视觉效果和响应式布局。 | 4.5k | 49.5k | 43 |  |
+| [expo-native-ui](https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-native-ui) | 构建具有原生质感的 Expo 界面，涵盖 Apple HIG 样式、语义颜色、原生控件、SF Symbols、媒体、视觉效果和响应式布局。 | 4.5k | 49.5k | 43 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/expo-native-ui) |
 | [ios-hig-design](https://github.com/wondelai/skills/tree/HEAD/ios-hig-design) | 依据 Apple Human Interface Guidelines 改进原生 iOS 界面，涵盖布局、导航、字体、颜色与控件。 | 4.3k | 11.5k | 42 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/ios-hig-design) |
 | [mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | 指导设计精良的移动应用界面、流程和组件，运用经过验证的 UI/UX 原则优化排版、间距与配色。 | 782 | 16.6k | 37 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/mobile-app-ui-design) |
 | [appllama-app-design-skill](https://github.com/appllama/appllama-skills/tree/HEAD/skills/appllama-app-design-skill) | 指导构建具有原生质感的 Expo 和 React Native 应用界面，涵盖平台规范、导航规则与动效设计。 | 6.5k | 8.5k | 33 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/appllama-app-design-skill) |
 | [swiftui-liquid-glass](https://github.com/dimillian/skills/tree/HEAD/swiftui-liquid-glass) | 指导使用 iOS 26+ Liquid Glass API 构建、重构和审查 SwiftUI 功能，使玻璃效果界面正确且性能良好。 | 4.1k | 7.5k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/swiftui-liquid-glass) |
-| [swiftui-layout-components](https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swiftui-layout-components) | 使用堆栈、网格、列表、滚动视图、表单、搜索和覆盖层构建 SwiftUI 布局，并包含 iOS 27 自适应排列。 | 1.4k | 4.9k | 18 |  |
+| [swiftui-layout-components](https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swiftui-layout-components) | 使用堆栈、网格、列表、滚动视图、表单、搜索和覆盖层构建 SwiftUI 布局，并包含 iOS 27 自适应排列。 | 1.4k | 4.9k | 18 | [查看](https://ai-design-skills.linklyai.page/zh-cn/apple/swiftui-layout-components) |
 
 ## 图表与数据可视化
 
@@ -251,13 +250,13 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | --- | --- | ---: | ---: | ---: | --- |
 | [data-visualization](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/data-visualization) | 指导图表类型选择、Python 绘图代码以及设计和无障碍实践，使数据可视化更清晰。 | 38.7k | 17.6k | 48 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/data-visualization) |
 | [build-dashboard](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/build-dashboard) | 生成一个自包含的交互式 HTML 仪表板，包含图表、筛选器和可排序表格，可直接在浏览器中打开。 | 38.7k | 10.8k | 40 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/build-dashboard) |
-| [power-bi-report-design-consultation](https://github.com/github/awesome-copilot/tree/HEAD/skills/power-bi-report-design-consultation) | 通过结构化问题指导 Power BI 报表设计，涵盖图表选择、版面布局、无障碍和移动端使用。 | 42.5k | 9.6k | 34 |  |
-| [create-viz](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/create-viz) | 使用 Python 从数据生成适合发表的图表，选择合适的图表类型并应用清晰的设计规范。 | 38.7k | 5.7k | 27 |  |
+| [power-bi-report-design-consultation](https://github.com/github/awesome-copilot/tree/HEAD/skills/power-bi-report-design-consultation) | 通过结构化问题指导 Power BI 报表设计，涵盖图表选择、版面布局、无障碍和移动端使用。 | 42.5k | 9.6k | 34 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/power-bi-report-design-consultation) |
+| [create-viz](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/create-viz) | 使用 Python 从数据生成适合发表的图表，选择合适的图表类型并应用清晰的设计规范。 | 38.7k | 5.7k | 27 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/create-viz) |
 | [frame-data-chart-nyt](https://github.com/nexu-io/open-design/tree/HEAD/skills/frame-data-chart-nyt) | NYT新闻编辑室排版、错落显现动画以及编辑级图表（折线图、柱状图或区间带）。 | 114k | 3.1k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/frame-data-chart-nyt) |
 | [animated-chart](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/animated-chart) | 用代码制作适用于领英或电子通讯的循环动画图表，所有数值保持原样。 | 1.2k | 6.7k | 23 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/animated-chart) |
 | [chart-designer](https://github.com/claude-office-skills/skills/tree/HEAD/chart-designer) | 推荐合适的图表类型，并生成 ECharts 或 Chart.js 配置，使数据可视化与仪表板更加清晰。 | 630 | 7.1k | 20 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/chart-designer) |
-| [kibana-dashboards](https://github.com/elastic/agent-skills/tree/HEAD/skills/kibana/kibana-dashboards) | 以声明式 JSON 创建和管理 Kibana 仪表板及 Lens 可视化，并改进其布局、控件与图表设计。 | 622 | 5.2k | 18 |  |
-| [swift-charts](https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swift-charts) | 使用 Swift Charts 构建和审查 Apple 应用中的数据可视化，涵盖二维图表、iOS 26+ 三维图表、选择交互和滚动。 | 1.4k | 4.6k | 18 |  |
+| [kibana-dashboards](https://github.com/elastic/agent-skills/tree/HEAD/skills/kibana/kibana-dashboards) | 以声明式 JSON 创建和管理 Kibana 仪表板及 Lens 可视化，并改进其布局、控件与图表设计。 | 622 | 5.2k | 18 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/kibana-dashboards) |
+| [swift-charts](https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swift-charts) | 使用 Swift Charts 构建和审查 Apple 应用中的数据可视化，涵盖二维图表、iOS 26+ 三维图表、选择交互和滚动。 | 1.4k | 4.6k | 18 | [查看](https://ai-design-skills.linklyai.page/zh-cn/dataviz/swift-charts) |
 
 ## 3D 与建模
 
@@ -269,10 +268,10 @@ npx skills add <owner>/<repo> --skill <skill-name>
 | [threejs-materials](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-materials) | 帮助选择并配置 three.js 材质，涵盖无光照、PBR、卡通、点和线材质，以及 WebGPU 节点材质与 TSL 的对应写法。 | 5.8k | 48.1k | 64 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-materials) |
 | [threejs-shaders](https://github.com/cloudai-x/threejs-skills/tree/HEAD/skills/threejs-shaders) | 为 three.js 编写自定义 GLSL 顶点和片段着色器，涵盖 uniform、varying、实例化以及 WebGPU 上的 TSL 节点材质。 | 5.8k | 48.6k | 64 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-shaders) |
 | [cad](https://github.com/earthtojake/text-to-cad/tree/HEAD/skills/cad) | 设计并编辑3D CAD模型，包括参数化零件、装配体、机构和2D切割轮廓，以build123d Python代码编写，并在text-to-cad查看器中实时显示。 | 29.4k | 16.9k | 52 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/cad) |
-| [threejs-aaa-graphics-builder](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-aaa-graphics-builder) | 通过美术评审、程序化模型、PBR材质、光照阴影、着色器、LOD与渲染预算以及视觉评分，提升Three.js游戏的画面效果。 | 4.1k | 7.4k | 37 |  |
-| [blender-core](https://github.com/el4cteo/blender-skills/tree/HEAD/skills/blender-core) | 为 Blender 5.2 LTS 和 5.3 提供入口，用于检查 .blend 文件、运行无界面工具、修复 bpy API 错误并规划资产项目。 | 7.9k | 5.1k | 36 |  |
+| [threejs-aaa-graphics-builder](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-aaa-graphics-builder) | 通过美术评审、程序化模型、PBR材质、光照阴影、着色器、LOD与渲染预算以及视觉评分，提升Three.js游戏的画面效果。 | 4.1k | 7.4k | 37 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-aaa-graphics-builder) |
+| [blender-core](https://github.com/el4cteo/blender-skills/tree/HEAD/skills/blender-core) | 为 Blender 5.2 LTS 和 5.3 提供入口，用于检查 .blend 文件、运行无界面工具、修复 bpy API 错误并规划资产项目。 | 7.9k | 5.1k | 36 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/blender-core) |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图像通过生成器、Blender 清理和宿主模型相似度审查，转换为带纹理的 GLB 模型。 | 24k | 4.3k | 32 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/img2threejs) |
-| [threejs-game-director](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-game-director) | 协调 Three.js 浏览器游戏的构建、升级和交付，并将工作分派给九个相关的 threejs-* 技能。 | 4.1k | 6.8k | 32 |  |
+| [threejs-game-director](https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-game-director) | 协调 Three.js 浏览器游戏的构建、升级和交付，并将工作分派给九个相关的 threejs-* 技能。 | 4.1k | 6.8k | 32 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/threejs-game-director) |
 | [title-sequence-3d](https://github.com/charlie947/motion-graphics-skills/tree/HEAD/skills/title-sequence-3d) | 使用 Claude Code 和 Three.js 以代码制作一段 8–15 秒的电影感 3D 片头，镜头穿行于灯光场景并以标题收尾。 | 1.2k | 6.7k | 24 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/title-sequence-3d) |
 | [blender](https://github.com/arjun988/blender-skills/tree/HEAD/.claude/skills/blender-modeler) | Blender 核心建模专家，涵盖编辑模式、修改器、集合、精确建模与场景组织。 | 9.9k |  | 13 | [查看](https://ai-design-skills.linklyai.page/zh-cn/3d/blender) |
 

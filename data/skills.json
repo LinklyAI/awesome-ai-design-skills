@@ -3270,19 +3270,19 @@
       "service": true
     },
     {
-      "id": "zenstory-ai/oh-story-claudecode/story-cover",
+      "id": "zenstory-ai/oh-story/story-cover",
       "name": "story-cover",
-      "url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/HEAD/skills/story-cover",
+      "url": "https://github.com/zenstory-ai/oh-story/tree/HEAD/skills/story-cover",
       "preview": "https://ai-design-skills.linklyai.page/images/story-cover",
-      "repo": "https://github.com/zenstory-ai/oh-story-claudecode",
-      "install": "npx skills add https://github.com/zenstory-ai/oh-story-claudecode --skill story-cover",
+      "repo": "https://github.com/zenstory-ai/oh-story",
+      "install": "npx skills add https://github.com/zenstory-ai/oh-story --skill story-cover",
       "description": {
-        "en": "Builds novel cover prompts and generates cover images with the title and pen name, matched to genre and platform size.",
-        "zh": "为小说构建封面提示词，并生成包含书名、笔名且匹配题材和平台尺寸的封面图。",
-        "ja": "書名と筆名を入れ、ジャンルと投稿先サイズに合わせた小説の表紙プロンプトと表紙画像を作成します。",
-        "es": "Crea indicaciones de portada para novelas y genera imágenes con el título y el seudónimo, ajustadas al género y la plataforma.",
-        "fr": "Crée des invites de couverture de roman et génère des images avec le titre et le nom d'auteur, adaptées au genre et à la plateforme.",
-        "ru": "Создаёт промпты для обложек романов и генерирует изображения с названием и псевдонимом автора, подобранные под жанр и формат платформы."
+        "en": "Builds novel cover prompts with title and author name, and generates cover images with built-in tools or GPT-Image-2.6.",
+        "zh": "构建小说封面提示词，并通过内置生图工具或 GPT-Image-2.6 生成带书名和笔名的封面图。",
+        "ja": "書名と筆名を含む小説の表紙プロンプトを組み立て、内蔵画像生成またはGPT-Image-2.6で表紙画像を作成する。",
+        "es": "Crea prompts para portadas de novelas con título y nombre de autor, y genera las imágenes con herramientas integradas o GPT-Image-2.6.",
+        "fr": "Construit les prompts de couverture de romans avec titre et nom d'auteur, et génère les images avec les outils intégrés ou GPT-Image-2.6.",
+        "ru": "Формирует промпты для обложек романов с названием и псевдонимом автора и создаёт изображения встроенными средствами или GPT-Image-2.6."
       },
       "lists": [
         "images"
@@ -3290,7 +3290,7 @@
       "primary": "images",
       "stars": 9966,
       "installs": {
-        "skills_sh": 20918,
+        "skills_sh": 21693,
         "skills_sh_prev": 20918,
         "skills_sh_prev_at": "2026-12-21",
         "skills_sh_week": 1020
@@ -3304,13 +3304,13 @@
       "path": "skills/story-cover/SKILL.md",
       "judged": {
         "model": "typesafe/jev-1.13-20260917",
-        "hash": "49f0767b7efb6f9355ccb2c72b94cc4e03997266a5c39b433f72a518a0585c7e",
+        "hash": "9a587e01e78609856718d86489890a0b964351e833d1c6522fa280d27fdb0b44",
         "prompt": 4,
         "fit": 0.97,
-        "wrapper": 0.22,
+        "wrapper": 0.23,
         "office": 0.02,
         "list": "images",
-        "at": "2026-12-10"
+        "at": "2026-12-28"
       },
       "service": false
     },
@@ -4333,52 +4333,10 @@
       "service": false
     },
     {
-      "id": "zenstory-ai/oh-story/story-cover",
-      "name": "story-cover",
-      "url": "https://github.com/zenstory-ai/oh-story/tree/HEAD/skills/story-cover",
-      "repo": "https://github.com/zenstory-ai/oh-story",
-      "install": "npx skills add https://github.com/zenstory-ai/oh-story --skill story-cover",
-      "description": {
-        "en": "Builds novel cover prompts with title and author name, and generates cover images with built-in tools or GPT-Image-2.6.",
-        "zh": "构建小说封面提示词，并通过内置生图工具或 GPT-Image-2.6 生成带书名和笔名的封面图。",
-        "ja": "書名と筆名を含む小説の表紙プロンプトを組み立て、内蔵画像生成またはGPT-Image-2.6で表紙画像を作成する。",
-        "es": "Crea prompts para portadas de novelas con título y nombre de autor, y genera las imágenes con herramientas integradas o GPT-Image-2.6.",
-        "fr": "Construit les prompts de couverture de romans avec titre et nom d'auteur, et génère les images avec les outils intégrés ou GPT-Image-2.6.",
-        "ru": "Формирует промпты для обложек романов с названием и псевдонимом автора и создаёт изображения встроенными средствами или GPT-Image-2.6."
-      },
-      "lists": [
-        "images"
-      ],
-      "primary": "images",
-      "stars": 9966,
-      "installs": {
-        "skills_sh": 21693,
-        "skills_sh_prev": 21693,
-        "skills_sh_prev_at": "2026-12-28"
-      },
-      "updated": "2026-12-21",
-      "license": "MIT",
-      "official": false,
-      "images": [],
-      "demo": null,
-      "score": 42.9,
-      "path": "skills/story-cover/SKILL.md",
-      "judged": {
-        "model": "typesafe/jev-1.13-20260917",
-        "hash": "9a587e01e78609856718d86489890a0b964351e833d1c6522fa280d27fdb0b44",
-        "prompt": 4,
-        "fit": 0.97,
-        "wrapper": 0.23,
-        "office": 0.02,
-        "list": "images",
-        "at": "2026-12-28"
-      },
-      "service": false
-    },
-    {
       "id": "expo/skills/expo-native-ui",
       "name": "expo-native-ui",
       "url": "https://github.com/expo/skills/tree/HEAD/plugins/expo/skills/expo-native-ui",
+      "preview": "https://ai-design-skills.linklyai.page/apple/expo-native-ui",
       "repo": "https://github.com/expo/skills",
       "install": "npx skills add https://github.com/expo/skills --skill expo-native-ui",
       "description": {
@@ -4950,6 +4908,7 @@
       "id": "majidmanzarpour/threejs-game-skills/threejs-aaa-graphics-builder",
       "name": "threejs-aaa-graphics-builder",
       "url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-aaa-graphics-builder",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-aaa-graphics-builder",
       "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
       "install": "npx skills add https://github.com/majidmanzarpour/threejs-game-skills --skill threejs-aaa-graphics-builder",
       "description": {
@@ -5039,6 +4998,7 @@
       "id": "el4cteo/blender-skills/blender-core",
       "name": "blender-core",
       "url": "https://github.com/el4cteo/blender-skills/tree/HEAD/skills/blender-core",
+      "preview": "https://ai-design-skills.linklyai.page/3d/blender-core",
       "repo": "https://github.com/el4cteo/blender-skills",
       "install": "npx skills add https://github.com/el4cteo/blender-skills --skill blender-core",
       "description": {
@@ -5269,6 +5229,7 @@
       "id": "github/awesome-copilot/power-bi-report-design-consultation",
       "name": "power-bi-report-design-consultation",
       "url": "https://github.com/github/awesome-copilot/tree/HEAD/skills/power-bi-report-design-consultation",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/power-bi-report-design-consultation",
       "repo": "https://github.com/github/awesome-copilot",
       "install": "npx skills add https://github.com/github/awesome-copilot --skill power-bi-report-design-consultation",
       "description": {
@@ -5478,6 +5439,7 @@
       "id": "openmontageinc/openmontage/svg-character-animation",
       "name": "svg-character-animation",
       "url": "https://github.com/openmontageinc/openmontage/tree/HEAD/.agents/skills/svg-character-animation",
+      "preview": "https://ai-design-skills.linklyai.page/animation/svg-character-animation",
       "repo": "https://github.com/openmontageinc/openmontage",
       "install": "npx skills add https://github.com/openmontageinc/openmontage --skill svg-character-animation",
       "description": {
@@ -5654,6 +5616,7 @@
       "id": "majidmanzarpour/threejs-game-skills/threejs-game-director",
       "name": "threejs-game-director",
       "url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-game-director",
+      "preview": "https://ai-design-skills.linklyai.page/3d/threejs-game-director",
       "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
       "install": "npx skills add https://github.com/majidmanzarpour/threejs-game-skills --skill threejs-game-director",
       "description": {
@@ -5839,6 +5802,7 @@
       "id": "niazmorshed2007/reanimate/reanimate",
       "name": "reanimate",
       "url": "https://github.com/niazmorshed2007/reanimate/tree/HEAD/skills/reanimate",
+      "preview": "https://ai-design-skills.linklyai.page/animation/reanimate",
       "repo": "https://github.com/niazmorshed2007/reanimate",
       "install": "npx skills add https://github.com/niazmorshed2007/reanimate --skill reanimate",
       "description": {
@@ -5882,6 +5846,7 @@
       "id": "ibelick/skills/extract-taste",
       "name": "extract-taste",
       "url": "https://github.com/ibelick/skills/tree/HEAD/skills/extract-taste",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/extract-taste",
       "repo": "https://github.com/ibelick/skills",
       "install": "npx skills add https://github.com/ibelick/skills --skill extract-taste",
       "description": {
@@ -6024,6 +5989,7 @@
       "id": "anthropics/knowledge-work-plugins/create-viz",
       "name": "create-viz",
       "url": "https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data/skills/create-viz",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/create-viz",
       "repo": "https://github.com/anthropics/knowledge-work-plugins",
       "install": "npx skills add https://github.com/anthropics/knowledge-work-plugins --skill create-viz",
       "description": {
@@ -6068,6 +6034,7 @@
       "id": "tw93/waza/ui",
       "name": "ui",
       "url": "https://github.com/tw93/waza/tree/HEAD/skills/ui",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/ui",
       "repo": "https://github.com/tw93/waza",
       "install": "npx skills add https://github.com/tw93/waza --skill ui",
       "description": {
@@ -6521,6 +6488,7 @@
       "id": "figma/mcp-server-guide/figma-generate-library",
       "name": "figma-generate-library",
       "url": "https://github.com/figma/mcp-server-guide/tree/HEAD/skills/figma-generate-library",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/figma-generate-library",
       "repo": "https://github.com/figma/mcp-server-guide",
       "install": "npx skills add https://github.com/figma/mcp-server-guide --skill figma-generate-library",
       "description": {
@@ -6565,6 +6533,7 @@
       "id": "elayadesign/ai-design-skills/figma-designer",
       "name": "figma-designer",
       "url": "https://github.com/elayadesign/ai-design-skills/tree/HEAD/skills/figma-designer",
+      "preview": "https://ai-design-skills.linklyai.page/design-system/figma-designer",
       "repo": "https://github.com/elayadesign/ai-design-skills",
       "install": "npx skills add https://github.com/elayadesign/ai-design-skills --skill figma-designer",
       "description": {
@@ -6706,6 +6675,7 @@
       "id": "majidmanzarpour/threejs-game-skills/threejs-image-generator",
       "name": "threejs-image-generator",
       "url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/HEAD/skills/threejs-image-generator",
+      "preview": "https://ai-design-skills.linklyai.page/images/threejs-image-generator",
       "repo": "https://github.com/majidmanzarpour/threejs-game-skills",
       "install": "npx skills add https://github.com/majidmanzarpour/threejs-game-skills --skill threejs-image-generator",
       "description": {
@@ -7219,6 +7189,7 @@
       "id": "mengto/skills/cinematic-gsap-lenis-motion-system",
       "name": "cinematic-gsap-lenis-motion-system",
       "url": "https://github.com/mengto/skills/tree/HEAD/agent-skills/web-design/cinematic-gsap-lenis-motion-system",
+      "preview": "https://ai-design-skills.linklyai.page/animation/cinematic-gsap-lenis-motion-system",
       "repo": "https://github.com/mengto/skills",
       "install": "npx skills add https://github.com/mengto/skills --skill cinematic-gsap-lenis-motion-system",
       "description": {
@@ -7444,6 +7415,7 @@
       "id": "dpearson2699/swift-ios-skills/swiftui-layout-components",
       "name": "swiftui-layout-components",
       "url": "https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swiftui-layout-components",
+      "preview": "https://ai-design-skills.linklyai.page/apple/swiftui-layout-components",
       "repo": "https://github.com/dpearson2699/swift-ios-skills",
       "install": "npx skills add https://github.com/dpearson2699/swift-ios-skills --skill swiftui-layout-components",
       "description": {
@@ -7488,6 +7460,7 @@
       "id": "elastic/agent-skills/kibana-dashboards",
       "name": "kibana-dashboards",
       "url": "https://github.com/elastic/agent-skills/tree/HEAD/skills/kibana/kibana-dashboards",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/kibana-dashboards",
       "repo": "https://github.com/elastic/agent-skills",
       "install": "npx skills add https://github.com/elastic/agent-skills --skill kibana-dashboards",
       "description": {
@@ -7583,6 +7556,7 @@
       "id": "dpearson2699/swift-ios-skills/swift-charts",
       "name": "swift-charts",
       "url": "https://github.com/dpearson2699/swift-ios-skills/tree/HEAD/skills/swift-charts",
+      "preview": "https://ai-design-skills.linklyai.page/dataviz/swift-charts",
       "repo": "https://github.com/dpearson2699/swift-ios-skills",
       "install": "npx skills add https://github.com/dpearson2699/swift-ios-skills --skill swift-charts",
       "description": {
@@ -7809,6 +7783,7 @@
       "id": "plannotator/effective-html/html-diagram",
       "name": "html-diagram",
       "url": "https://github.com/plannotator/effective-html/tree/HEAD/skills/html-diagram",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/html-diagram",
       "repo": "https://github.com/plannotator/effective-html",
       "install": "npx skills add https://github.com/plannotator/effective-html --skill html-diagram",
       "description": {
@@ -7853,6 +7828,7 @@
       "id": "felipebasurto/unslop-ui/unslop-ui",
       "name": "unslop-ui",
       "url": "https://github.com/felipebasurto/unslop-ui/tree/HEAD/skills/unslop-ui",
+      "preview": "https://ai-design-skills.linklyai.page/review/unslop-ui",
       "repo": "https://github.com/felipebasurto/unslop-ui",
       "install": "npx skills add https://github.com/felipebasurto/unslop-ui --skill unslop-ui",
       "description": {
@@ -7975,6 +7951,7 @@
       "id": "clawhub:tommygeoco/ui-audit",
       "name": "ui-audit",
       "url": "https://clawhub.ai/tommygeoco/skills/ui-audit",
+      "preview": "https://ai-design-skills.linklyai.page/review/ui-audit",
       "repo": null,
       "install": null,
       "description": {
@@ -8145,6 +8122,7 @@
       "id": "imxv/pretty-mermaid-skills/pretty-mermaid",
       "name": "pretty-mermaid",
       "url": "https://github.com/imxv/pretty-mermaid-skills",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/pretty-mermaid",
       "repo": "https://github.com/imxv/pretty-mermaid-skills",
       "install": "npx skills add https://github.com/imxv/pretty-mermaid-skills --skill pretty-mermaid",
       "description": {
@@ -8189,6 +8167,7 @@
       "id": "softaworks/agent-toolkit/mermaid-diagrams",
       "name": "mermaid-diagrams",
       "url": "https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/mermaid-diagrams",
+      "preview": "https://ai-design-skills.linklyai.page/diagrams/mermaid-diagrams",
       "repo": "https://github.com/softaworks/agent-toolkit",
       "install": "npx skills add https://github.com/softaworks/agent-toolkit --skill mermaid-diagrams",
       "description": {
@@ -8233,6 +8212,7 @@
       "id": "bencium/bencium-marketplace/bencium-controlled-ux-designer",
       "name": "bencium-controlled-ux-designer",
       "url": "https://github.com/bencium/bencium-marketplace/tree/HEAD/bencium-controlled-ux-designer/skills/bencium-controlled-ux-designer",
+      "preview": "https://ai-design-skills.linklyai.page/frontend/bencium-controlled-ux-designer",
       "repo": "https://github.com/bencium/bencium-marketplace",
       "install": "npx skills add https://github.com/bencium/bencium-marketplace --skill bencium-controlled-ux-designer",
       "description": {
@@ -8277,6 +8257,7 @@
       "id": "op7418/logo-generator-skill/logo-generator",
       "name": "logo-generator",
       "url": "https://github.com/op7418/logo-generator-skill",
+      "preview": "https://ai-design-skills.linklyai.page/images/logo-generator",
       "repo": "https://github.com/op7418/logo-generator-skill",
       "install": "npx skills add https://github.com/op7418/logo-generator-skill --skill logo-generator",
       "description": {
